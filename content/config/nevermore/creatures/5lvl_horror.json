@@ -57,7 +57,7 @@
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
 				"propagationBonus" : {
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"description" : "PLACEHOLDER"
 				},
 				"description" : "immunity to fear",

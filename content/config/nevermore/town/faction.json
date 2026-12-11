@@ -3,7 +3,7 @@
 		"name" : "Nevermore",
 		"alignment" : "evil",
 		"boat" : "boatFortress",
-		"nativeTerrain" : "darkdimensionLand",
+		"nativeTerrain" : ["darkdimensionLand"],
 		"creatureBackground" : {
 			"120px" : "nevermore/creaturebg120px",
 			"130px" : "nevermore/creaturebg130px"
