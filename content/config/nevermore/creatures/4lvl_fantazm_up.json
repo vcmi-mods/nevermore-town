@@ -33,7 +33,8 @@
 				"subtype" : "spellSchool.fire"
 			},
 			"fireShield" : {
-				"type" : "FIRE_SHIELD",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "fireShield",
 				"val" : 10
 			}
 		},

@@ -417,7 +417,7 @@
 					"description" : "The Dark Rift can triple the mana of one hero once a week.",
 					"configuration" : {
 						"resetParameters" : {
-							"period" : 7,
+							"days" : 7,
 							"visitors" : true
 						},
 						"visitMode" : "once",

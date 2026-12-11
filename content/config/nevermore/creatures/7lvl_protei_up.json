@@ -30,13 +30,17 @@
 		"doubleWide" : false,
 		"abilities" : {
 			"deathStare" : {
-				"type" : "DEATH_STARE",
-				"subtype" : "deathStareGorgon",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "deathStare",
 				"val" : 15,
-				"addInfo" : "spell.n_deathSight"
+				"addInfo" : {
+					"situation" : "melee",
+					"spell" : "nevermore-town:n_deathSight"
+				}
 			},
 			"drainsLife" : {
-				"type" : "LIFE_DRAIN",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "lifeDrain",
 				"val" : 50
 			},
 			"teleports" : {

@@ -9,7 +9,7 @@
 		"hota.interference"
 	],
 	"compatibility" : {
-		"min" : "1..70"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
 		"1.1.1" : [
