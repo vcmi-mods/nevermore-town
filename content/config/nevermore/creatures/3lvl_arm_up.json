@@ -1,8 +1,8 @@
 {
 	"n_3lvl_arm_up" : {
 		"name" : {
-			"singular" : "Devil's Hand",
-			"plural" : "Devil's hands"
+			"singular" : "Howler",
+			"plural" : "Howlers"
 		},
 		"level" : 3,
 		"special" : false,
@@ -15,8 +15,8 @@
 		"growth" : 6,
 		"attack" : 9,
 		"defense" : 8,
-		"hitPoints" : 22,
-		"speed" : 7,
+		"hitPoints" : 20,
+		"speed" : 9,
 		"damage" : {
 			"min" : 4,
 			"max" : 7
@@ -26,20 +26,31 @@
 			"max" : 18,
 			"min" : 12
 		},
-		"doubleWide" : true,
 		"abilities" : {
-			"slowness" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "spell.slow",
-				"val" : 100
+			"scream" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "n_Scream",
+				"val" : 0,
+				"icon" : "nevermore/icons/bonuses/lvl3Bonus",
+				"description" : "{Howling}\nCan scatter nearby enemy creatures."
+			},
+			"howlCasts" : {
+				"type" : "CASTS",
+				"val" : 99
+			},
+			"relatation" : {
+				"type" : "BLOCKS_RETALIATION"
+			},
+			"fly" : {
+				"type" : "FLYING",
+				"icon" : "nevermore/icons/bonuses/e_fly3"
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/3lvl_arm_up.def",
-			"map" : "nevermore/creatures/adventure/3lvl_arm_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/3lvl_arm_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/3lvl_arm_up.bmp",
+			"animation" : "nevermore/creatures/battle/3lvl_screamer_up.def",
+			"map" : "nevermore/creatures/adventure/3lvl_screamer_up_map.def",
+			"iconSmall" : "nevermore/creatures/icon/3lvl_screamer_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/3lvl_screamer_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -48,11 +59,11 @@
 			}
 		},
 		"sound" : {
-			"attack" : "nevermore/LVL3ATTK.wav",
-			"defend" : "nevermore/LVL3DFND.wav",
-			"killed" : "nevermore/LVL3KILL.wav",
+			"attack" : "nevermore/LVL2ATTK.wav",
+			"defend" : "GENIDFND.wav",
+			"killed" : "nevermore/LVL2KILL.wav",
 			"move" : "nevermore/LVL3MOVE.wav",
-			"wince" : "nevermore/LVL3WNCE.wav"
+			"wince" : "nevermore/LVL2WNCE.wav"
 		}
 	}
 }

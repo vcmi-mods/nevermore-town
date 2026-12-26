@@ -5,7 +5,7 @@
 				"name" : "Rocks",
 				"templates" : {
 					"darkDimensionrocks1" : {
-						"animation" : "DarkDimensionLand/decorations/rocks/BRock",
+						"animation" : "DarkDimensionLand/decorations/rocks/rock03",
 						"mask" : [
 							"VV",
 							"BB"
@@ -15,9 +15,18 @@
 						]
 					},
 					"darkDimensionrocks2" : {
-						"animation" : "DarkDimensionLand/decorations/rocks/SRock",
+						"animation" : "DarkDimensionLand/decorations/rocks/rock02",
 						"mask" : [
 							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						]
+					},
+					"darkDimensionrocks3" : {
+						"animation" : "DarkDimensionLand/decorations/rocks/rock01",
+						"mask" : [
 							"VB"
 						],
 						"allowedTerrains" : [

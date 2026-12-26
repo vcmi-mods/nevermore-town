@@ -1,0 +1,26 @@
+{
+	"darkKeeperArtifact" : {
+		"class" : "SPECIAL",
+		"slot" : "MISC",
+		"text" : {
+			"description" : "{Abyss Keeper}\r\n\r\nAllows the hero to use the {Dark Regeneration} spell, resurrecting all Rift creatures.",
+			"event" : "You discovered this mysterious amulet within the dark cavern—could it be a sign that you are destined never to escape this abyss? Yet, you choose to take it, believing it to be a gift from above—a safeguard to ensure you do not lose yourself forever in the darkness.",
+			"name" : "Abyss Keeper"
+		},
+		"bonuses" : {
+			"spell" : {
+				"type" : "SPELL",
+				"subtype" : "spell.n_RewindDark"
+			}
+		},
+		"graphics" : {
+			"image" : "nevermore/cadaver/darkkeeperIcon",
+			"scenarioBonus" : "nevermore/cadaver/darkkeeperBonus",
+			"map" : "nevermore/cadaver/darkkeeperMap.def"
+		},
+
+		"type" : [ "HERO" ],
+		"value" : 50000
+	}
+}
+

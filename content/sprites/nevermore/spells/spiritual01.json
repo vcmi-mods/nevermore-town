@@ -1,0 +1,80 @@
+{
+	"basepath" : "nevermore/spells/spiritual/",
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 0,
+			"file" : "sp01_01.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 1,
+			"file" : "sp01_02.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 2,
+			"file" : "sp01_03.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 3,
+			"file" : "sp01_04.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 4,
+			"file" : "sp01_05.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 5,
+			"file" : "sp01_06.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 6,
+			"file" : "sp01_07.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 7,
+			"file" : "sp01_08.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 8,
+			"file" : "sp01_09.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 9,
+			"file" : "sp01_10.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 10,
+			"file" : "sp01_11.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 11,
+			"file" : "sp01_12.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 12,
+			"file" : "sp01_13.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 13,
+			"file" : "sp01_14.png", 
+		},
+		{
+			"group" : 0,
+			"frame" : 14,
+			"file" : "sp01_15.png", 
+		}
+	]
+}

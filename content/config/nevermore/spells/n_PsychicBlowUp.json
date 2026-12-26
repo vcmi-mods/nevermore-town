@@ -1,7 +1,7 @@
 {
 	"n_PsychicBlowUp" : {
 		"type" : "ability",
-		"name" : "Psychic Blow",
+		"name" : "Psychic Blast",
 		"school" : {
 			"air" : false,
 			"earth" : false,
@@ -19,9 +19,7 @@
 		"targetType" : "CREATURE",
 
 		"animation" : {
-			"affect" : [
-				"nevermore/spells/magicEmpUp.def"
-			]
+			"hit" : [ {"defName" : "nevermore/spells/psyShot.def", "transparency" : 0.7} ]
 		},
 		"sounds" : {
 			"cast" : "nevermore/MEMP.wav"
@@ -33,7 +31,7 @@
 		"graphics" : {},
 		"levels" : {
 			"base" : {
-				"range" : "0",
+				"range" : "0-1",
 				"battleEffects" : {
 					"directDamage" : {
 						"type" : "core:damage"

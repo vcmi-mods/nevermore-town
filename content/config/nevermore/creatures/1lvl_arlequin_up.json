@@ -35,19 +35,23 @@
 			},
 			"limit_shooter" : {
 				"type" : "LIMITED_SHOOTING_RANGE",
-				"val" : 7
+				"val" : 9
 			},
 			"Grenade" : {
 				"type" : "SPELL_LIKE_ATTACK",
-				"subtype" : "spell.n_missieBomb"
+				"subtype" : "spell.n_missieBomb",
+				"hidden": true
+			},
+			"noMeleePenalty" :
+			{
+				"type" : "NO_MELEE_PENALTY"
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/1lvl_harlequin_up.def",
 			"map" : "nevermore/creatures/adventure/1lvl_harlequin_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/1lvl_harlequin_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/1lvl_harlequin_up.bmp",
+			"iconSmall" : "nevermore/creatures/icon/1lvl_harlequin_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/1lvl_harlequin_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -78,7 +82,7 @@
 			"attack" : "nevermore/Explosion.wav",
 			"defend" : "nevermore/LVL1DFND.wav",
 			"killed" : "nevermore/LVL1KILL.wav",
-			"move" : "nevermore/LVL1MOVE.wav",
+			"move" : "ROGUMOVE.wav",
 			"shoot" : "nevermore/LVL1SHOT.wav",
 			"wince" : "nevermore/LVL1WNCE.wav"
 		}

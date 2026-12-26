@@ -1,0 +1,27 @@
+{
+	"nn_art_mastermind" : {
+		"type" : [
+			"HERO"
+		],
+		"warMachine" : "nn_mastermind",
+		"class" : "SPECIAL",
+		"slot" : "MACH1",
+		"value" : 3500,
+		"text" : {
+			"name" : "Mastermind",
+			"description" : "{Mastermind}\r\n\r\nAllow hero to cast mind control spell on the battlefield by using Mastermind.",
+			"event" : "You are lucky to have discovered the Mastermind."
+		},
+		"graphics" : {
+			"image" : "nevermore/cadaver/mastermind_icon.png",
+			"scenarioBonus" : "nevermore/cadaver/mastermindLarge.png",
+			"map" : "nevermore/cadaver/mastermindA.def"
+		},
+		"fusedComponents" : true,
+		"components":
+		[
+			"pendantOfFreeWill",
+			"nn_art_cadaver"
+		],
+	}
+}

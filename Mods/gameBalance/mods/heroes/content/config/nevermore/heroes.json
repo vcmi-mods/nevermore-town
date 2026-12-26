@@ -1,0 +1,79 @@
+{
+	"nevermore:nn01_absorber" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of allied Horrors and Terrors by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
+			}
+		}
+	},
+	"nevermore:nn02_deja_vu" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of allied Fire Phantasms and Inferno Phantasms by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
+			}
+		}
+	},
+	"nevermore:nn05_morglin" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of allied Redcaps or Bloody Caps by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up)."
+			}
+		}
+	},
+	"nevermore:nn07_theodore" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of allied Star Eidolons and Night Eidolons by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
+			}
+		}
+	},
+	"nevermore:nn08_whisper" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of allied Screamers and Howlers by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up)."
+			}
+		}
+	},
+	"nevermore:nn09_aphelia" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of allied Empaths and Psions by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
+			}
+		}
+	},
+	"nevermore:nn11_jack" : {
+		"specialty" : {
+			"stepSize" : 10
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of allied Jesters and Harlequins by 1 and their Attack and Defense skills by 10% for every 1 levels (rounded up)."
+			}
+		}
+	},
+	"nevermore:nn12_jenny" : {
+		"specialty" : {
+			"bonuses" : {
+				"curse" : {
+					"val" : -10
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Decreases the Damage of units affected by Curse by 10% for every N hero levels, where N is the level of the target creature."
+			}
+		}
+	},
+	"nevermore:nn14_spark" : {
+		"specialty": 
+		{
+			"spellScalingVal": 10
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Casts Inferno with damage increased by 10% for every N hero levels, where N is the level of the target creature."
+			}
+		}
+	}
+}

@@ -11,6 +11,36 @@
 					"subtype" : "creature.nn_cadaver",
 					"type" : "BONUS_DAMAGE_PERCENTAGE",
 					"valueType" : "BASE_NUMBER"
+				},
+				"damageCapCadaver" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"val" : 40,
+					"propagator" : "ARMY",
+					"limiters" : [
+						{
+					"type" : "CREATURE_TYPE_LIMITER",
+					"creature" : "nn_cadaver"
+						}
+					],
+					"valueType" : "INDEPENDENT_MIN"
+				},
+				"ctrlCadaver" : {
+					"subtype" : "creature.nn_cadaver",
+					"type" : "MANUAL_CONTROL",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER"
+				},
+				"damageCapMastermind" : {
+					"type" : "DAMAGE_RECEIVED_CAP",
+					"val" : 40,
+					"propagator" : "ARMY",
+					"limiters" : [
+						{
+					"type" : "CREATURE_TYPE_LIMITER",
+					"creature" : "nn_mastermind"
+						}
+					],
+					"valueType" : "INDEPENDENT_MIN"
 				}
 			}
 		},

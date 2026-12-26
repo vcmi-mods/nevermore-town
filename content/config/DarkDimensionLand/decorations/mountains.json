@@ -66,8 +66,8 @@
 						"animation" : "DarkDimensionLand/decorations/mountains/SMountR",
 						"mask" : [
 							"VVVV",
-							"VVBB",
-							"VBBV"
+							"VBBV",
+							"VVBB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -77,30 +77,19 @@
 						"animation" : "DarkDimensionLand/decorations/mountains/SMountL",
 						"mask" : [
 							"VVVV",
-							"VBBV",
-							"VVBB"
-						],
-						"allowedTerrains" : [
-							"darkdimensionLand"
-						]
-					},
-					"DarkDimensionLand_reROC8" : {
-						"animation" : "DarkDimensionLand/decorations/mountains/MountWorm",
-						"mask" : [
-							"VVVVV",
-							"VVBBB",
-							"VBBBB"
+							"VVBB",
+							"VBBV"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
 					"DarkDimensionLand_reROC9" : {
-						"animation" : "DarkDimensionLand/decorations/mountains/BCrater",
+						"animation" : "DarkDimensionLand/decorations/mountains/crater02",
 						"mask" : [
-							"VVVV",
-							"VVBB",
-							"VBBB"
+							"VVV",
+							"VVV",
+							"VBB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -108,6 +97,26 @@
 					},
 					"DarkDimensionLand_reROC10" : {
 						"animation" : "DarkDimensionLand/decorations/mountains/SCrater",
+						"mask" : [
+							"VVV",
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						]
+					},
+					"DarkDimensionLand_reROC11" : {
+						"animation" : "DarkDimensionLand/decorations/mountains/crater03",
+						"mask" : [
+							"VVV",
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						]
+					},
+					"DarkDimensionLand_reROC12" : {
+						"animation" : "DarkDimensionLand/decorations/mountains/crater04",
 						"mask" : [
 							"VVV",
 							"VBB"

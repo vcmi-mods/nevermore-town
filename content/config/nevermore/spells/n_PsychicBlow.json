@@ -1,7 +1,7 @@
 {
 	"n_PsychicBlow" : {
 		"type" : "ability",
-		"name" : "Psychic Blow",
+		"name" : "Psychic Blast",
 		"school" : {
 			"air" : false,
 			"earth" : false,
@@ -19,9 +19,7 @@
 		"targetType" : "CREATURE",
 
 		"animation" : {
-			"affect" : [
-				"nevermore/spells/magicEmp.def"
-			]
+			"affect":[{ "defName" : "nevermore/spells/magicEmp.def", "transparency" : 0.5}]
 		},
 		"sounds" : {
 			"cast" : "nevermore/MEMP.wav"

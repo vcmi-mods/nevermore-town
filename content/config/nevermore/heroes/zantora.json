@@ -1,12 +1,13 @@
 {
-	"nn_zantora" : {
+	"nn16_zantora" : {
+		"compatibilityIdentifiers" : [ "nn_zantora" ],
 		"class" : "nn_illusionist",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Zantora/Zantora_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Zantora/Zantora_a.bmp",
-			"large" : "nevermore/heroes/Zantora/Zantora.bmp",
-			"small" : "nevermore/heroes/Zantora/Zantora_s.bmp"
+			"specialtySmall" : "nevermore/heroes/Zantora/skillS",
+			"specialtyLarge" : "nevermore/heroes/Zantora/skillL",
+			"large" : "nevermore/heroes/Zantora/portLarge.png",
+			"small" : "nevermore/heroes/Zantora/portSmall.png"
 		},
 		"army" : [
 			{
@@ -16,13 +17,13 @@
 			},
 			{
 				"creature" : "n_2lvl_screamer",
-				"max" : 10,
-				"min" : 5
+				"max" : 9,
+				"min" : 7
 			},
 			{
 				"creature" : "n_3lvl_arm",
-				"max" : 7,
-				"min" : 5
+				"max" : 6,
+				"min" : 4
 			}
 		],
 		"spellbook" : [
@@ -31,32 +32,24 @@
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "mysticism"
+				"skill" : "wisdom"
 			},
 			{
 				"level" : "basic",
-				"skill" : "learning"
+				"skill" : "sorcery"
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"mysticism" : {
-					"targetSourceType" : "SECONDARY_SKILL",
-					"type" : "MANA_REGENERATION",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_BASE",
-					"updater" : "TIMES_HERO_LEVEL"
-				}
-			}
+			"secondary" : "sorcery"
 		},
 
 		"texts" : {
-			"biography" : "Not long ago, Zantora terrified even her fellow necromancers from Shadow Peak with her research in the field of necromancy. Her obsession was turning bone dragons into absolute death machines. After the emergence of the Limits, her madness became so boundless that Sandro decided it was time to get rid of Zantora as far as possible. However, she left on her own and now serves the lords of madness and loves to travel the Dimension-between-dimensions, because the most terrible nightmares of people inspire her to new achievements.",
-			"name" : "Zantora",
+			"biography" : "Not long ago, Zanthora terrified even her fellow necromancers from Shadow Peak with her research in the field of necromancy. Her obsession was turning bone dragons into absolute death machines. After the emergence of the Limits, her madness became so boundless that Sandro decided it was time to get rid of Zantora as far as possible. However, she left on her own and now serves the lords of madness and loves to travel the Dimension-between-dimensions, because the most terrible nightmares of people inspire her to new achievements.",
+			"name" : "Zanthora",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Mysticism skill.",
-				"tooltip" : "Receives a 5% per level bonus to Mysticism skill.",
-				"name" : "Mysticism"
+				"description" : "Receives a 5% per level bonus to Sorcery skill.",
+				"tooltip" : "Receives a 5% per level bonus to Sorcery skill.",
+				"name" : "Sorcery"
 			}
 		}
 	}

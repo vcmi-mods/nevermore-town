@@ -1,0 +1,35 @@
+{
+	"name" : "Game balance",
+	"description" : "Balance from Rift faction.",
+	"modType" : "Mechanics",
+	"author" : "Ben Yan",
+	"contact" : "benyan9110@gmail.com",
+	"version" : "1.0",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"chinese" : {
+		"name" : "游戏平衡",
+		"description" : "裂隙种族中的平衡性改进。"
+	},
+	"czech" : {
+		"name" : "Vyvážení hry",
+		"description" : "Zůstatek z frakce Rift."
+	},
+	"french" : {
+		"name" : "Équilibre du jeu",
+		"description" : "Équilibre de la faction crevasse."
+	},
+	"polish" : {
+		"name" : "Balans gry",
+		"description" : "Saldo frakcji Rift."
+	},
+	"russian" : {
+		"name" : "Баланс игры",
+		"description" : "Баланс от фракции Предел."
+	},
+	"german" : {
+		"name" : "Spielbalance",
+		"description" : "Gleichgewicht der Riss Fraktion."
+	}
+}

@@ -1,0 +1,685 @@
+{
+	"basepath" : "nevermore/creatures/battle/psychicCannon/",
+	"images" : [
+		{
+			"group" : 2,
+			"frame" : 0,
+			"file" : "ps001.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 1,
+			"file" : "ps002.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 2,
+			"file" : "ps003.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 3,
+			"file" : "ps004.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 4,
+			"file" : "ps005.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 5,
+			"file" : "ps006.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 6,
+			"file" : "ps007.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 7,
+			"file" : "ps008.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 8,
+			"file" : "ps009.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 9,
+			"file" : "ps010.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 10,
+			"file" : "ps011.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 11,
+			"file" : "ps012.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 12,
+			"file" : "ps013.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 13,
+			"file" : "ps014.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},
+		{
+			"group" : 2,
+			"frame" : 14,
+			"file" : "ps015.png",
+			"generateShadow" : 1,
+			"generateOverlay" : 1
+		},	
+		{
+			"group" : 3,
+			"frame" : 0,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 1,
+			"file" : "ps026.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 2,
+			"file" : "ps027.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 3,
+			"file" : "ps028.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 4,
+			"file" : "ps027.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 5,
+			"file" : "ps026.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 3,
+			"frame" : 6,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 0,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 1,
+			"file" : "ps026.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 2,
+			"file" : "ps027.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 3,
+			"file" : "ps028.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 4,
+			"file" : "ps027.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 5,
+			"file" : "ps026.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 4,
+			"frame" : 6,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 0,
+			"file" : "ps021.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 1,
+			"file" : "ps029.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 2,
+			"file" : "ps030.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 3,
+			"file" : "ps031.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 4,
+			"file" : "ps032.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 5,
+			"file" : "ps033.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 6,
+			"file" : "ps034.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 7,
+			"file" : "ps035.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 8,
+			"file" : "ps036.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 5,
+			"frame" : 9,
+			"file" : "ps037.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 0,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 1,
+			"file" : "ps017.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 2,
+			"file" : "ps018.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 3,
+			"file" : "ps019.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 4,
+			"file" : "ps020.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 5,
+			"file" : "ps021.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 6,
+			"file" : "ps022.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 7,
+			"file" : "ps023.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 8,
+			"file" : "ps024.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 9,
+			"file" : "ps025.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 10,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 11,
+			"frame" : 11,
+			"file" : "ps013.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 0,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 1,
+			"file" : "ps017.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 2,
+			"file" : "ps018.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 3,
+			"file" : "ps019.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 4,
+			"file" : "ps020.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 5,
+			"file" : "ps021.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 6,
+			"file" : "ps022.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 7,
+			"file" : "ps023.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 8,
+			"file" : "ps024.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 9,
+			"file" : "ps025.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 10,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 12,
+			"frame" : 11,
+			"file" : "ps013.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 0,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 1,
+			"file" : "ps017.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 2,
+			"file" : "ps018.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 3,
+			"file" : "ps019.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 4,
+			"file" : "ps020.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 5,
+			"file" : "ps021.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 6,
+			"file" : "ps022.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 7,
+			"file" : "ps023.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 8,
+			"file" : "ps024.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 9,
+			"file" : "ps025.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 10,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 13,
+			"frame" : 11,
+			"file" : "ps013.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 0,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 1,
+			"file" : "ps017.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 2,
+			"file" : "ps018.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 3,
+			"file" : "ps019.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 4,
+			"file" : "ps020.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 5,
+			"file" : "ps021.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 6,
+			"file" : "ps022.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 7,
+			"file" : "ps023.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 8,
+			"file" : "ps024.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 9,
+			"file" : "ps025.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 10,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 14,
+			"frame" : 11,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 0,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 1,
+			"file" : "ps017.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 2,
+			"file" : "ps018.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 3,
+			"file" : "ps019.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 4,
+			"file" : "ps020.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 5,
+			"file" : "ps021.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 6,
+			"file" : "ps022.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 7,
+			"file" : "ps023.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 8,
+			"file" : "ps024.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 9,
+			"file" : "ps025.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 10,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 15,
+			"frame" : 11,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 0,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 1,
+			"file" : "ps017.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 2,
+			"file" : "ps018.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 3,
+			"file" : "ps019.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 4,
+			"file" : "ps020.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 5,
+			"file" : "ps021.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 6,
+			"file" : "ps022.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 7,
+			"file" : "ps023.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 8,
+			"file" : "ps024.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 9,
+			"file" : "ps025.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 10,
+			"file" : "ps015.png",
+			"generateShadow" : 1
+		},
+		{
+			"group" : 16,
+			"frame" : 11,
+			"file" : "ps016.png",
+			"generateShadow" : 1
+		}
+	]
+}

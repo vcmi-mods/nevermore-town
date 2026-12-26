@@ -1,32 +1,30 @@
 {
-	"nn_fortune" : {
+	"nn03_issac" : {
+		"compatibilityIdentifiers" : [ "nn_fortune" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
 				"max" : 25,
-				"min" : 20
+				"min" : 15
+			},
+			{
+				"creature" : "n_2lvl_screamer",
+				"max" : 9,
+				"min" : 7
 			},
 			{
 				"creature" : "n_3lvl_arm",
 				"max" : 6,
-				"min" : 3
-			},
-			{
-				"creature" : "n_3lvl_arm",
-				"max" : 6,
-				"min" : 3
+				"min" : 4
 			}
 		],
 		"class" : "nn_madman",
 		"female" : false,
-		"spellbook" : [
-			"fortune"
-		],
 		"images" : {
-			"large" : "nevermore/heroes/Fortune/Fortune.bmp",
-			"small" : "nevermore/heroes/Fortune/Fortune_s.bmp",
-			"specialtyLarge" : "nevermore/heroes/Fortune/Fortune_a.bmp",
-			"specialtySmall" : "nevermore/heroes/Fortune/Fortune_as.bmp"
+			"large" : "nevermore/heroes/Fortune/portLarge.png",
+			"small" : "nevermore/heroes/Fortune/portSmall.png",
+			"specialtyLarge" : "nevermore/heroes/Fortune/skillL",
+			"specialtySmall" : "nevermore/heroes/Fortune/skillS"
 		},
 		"skills" : [
 			{
@@ -34,26 +32,20 @@
 				"level" : "basic"
 			},
 			{
-				"skill" : "luck",
-				"level" : "advanced"
+				"skill" : "armorer",
+				"level" : "basic"
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"fortune" : {
-					"addInfo" : 3,
-					"subtype" : "spell.fortune",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
-				}
-			}
+			"secondary" : "armorer"
 		},
 		"texts" : {
-			"biography" : "This horror existed on Enroth even before the first rifts appeared. Fortune likes to play with her victims - She takes away the last hopes of some, others are incredibly lucky, but only so that in the end they too lose everything, including their sanity.",
-			"name" : "Fortune",
+			"biography" : "From birth, Issac was constantly plagued by a mental force, so he desired a perfect cage to imprison his mind. Even the best blacksmith couldn't forge such a mental cage, but in return, he obtained a sturdy helmet, which freed him from the influence of the mental force. Therefore, he never removed the helmet, even when he slept.",
+			"name" : "Issac",
 			"specialty" : {
-				"description" : "{Fortune}\r\n\rCasts Fortune always at expert effect.",
+				"description" : "Receives a 5% per level bonus to Armorer skill percentage.",
 				"tooltip" : "Spell Bonus: Fortune",
-				"name" : "Fortune"
+				"name" : "Armorer"
 			}
 		}
 	}

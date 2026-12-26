@@ -1,53 +1,59 @@
 {
 	"n_4lvln_slime" : {
 		"name" : {
-			"plural" : "Slugs of the Beyond",
-			"singular" : "Slug of the Beyond"
+			"plural" : "Demon's Hands",
+			"singular" : "Demon's Hand"
 		},
 		"advMapAmount" : {
-			"max" : 8,
-			"min" : 3
+			"max" : 16,
+			"min" : 10
 		},
-		"faction" : "nevermore",
-		"aiValue" : 400,
-		"attack" : 11,
+		"faction" : "neutral",
+		"aiValue" : 480,
+		"attack" : 12,
 		"cost" : {
-			"gold" : 260
+			"gold" : 450
 		},
 		"damage" : {
-			"max" : 7,
-			"min" : 5
+			"max" : 10,
+			"min" : 7
 		},
-		"defense" : 12,
-		"fightValue" : 400,
+		"defense" : 10,
+		"doubleWide" : true,
+		"fightValue" : 496,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/4lvln_slime.def",
+			"animation" : "nevermore/creatures/battle/spec_arm.def",
 			"animationTime" : {
 				"attack" : 1,
 				"idle" : 10,
 				"walk" : 1
 			},
-			"map" : "nevermore/creatures/adventure/4lvln_slime_map.def",
-			"iconSmall" : "nevermore/creatures/icon/4lvln_slime_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/4lvln_slime.bmp",
+			"map" : "nevermore/creatures/adventure/spec_arm_map.def",
+			"iconSmall" : "nevermore/creatures/icon/demonHandS.png",
+			"iconLarge" : "nevermore/creatures/portrait/demonHandL.png",
 			"timeBetweenFidgets" : 1
 		},
-		"growth" : 5,
-		"hitPoints" : 45,
+		"growth" : 4,
+		"hitPoints" : 40,
 		"level" : 4,
-		"doubleWide" : true,
 		"sound" : {
-			"attack" : "nevermore/SLIMEATTK.wav",
-			"defend" : "nevermore/SLIMEDFND.wav",
-			"killed" : "nevermore/SLIMEKILL.wav",
-			"move" : "nevermore/SLIMEMOVE.wav",
-			"wince" : "nevermore/SLIMEWNCE.wav"
+			"attack": "nevermore/CLAWATTK.wav",
+			"defend": "nevermore/CLAWDFND.wav",
+			"killed": "nevermore/CLAWKILL.wav",
+			"move": "nevermore/CLAWMOVE.wav",
+			"wince": "nevermore/CLAWWNCE.wav"
 		},
-		"speed" : 4,
+		"speed" : 7,
 		"abilities" : {
-			"fearless" : {
-				"type" : "DEFENSIVE_STANCE",
-				"val" : 3
+			"MindImmunity" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"castCurse" :
+			{
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.curse",
+				"val" : 50,
+				"icon" : "nevermore/icons/bonuses/curseattack",
 			}
 		}
 	}

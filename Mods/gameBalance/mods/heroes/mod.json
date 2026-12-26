@@ -1,0 +1,39 @@
+{
+	"name" : "Heroes",
+	"description" : "Change the HotA balance for Rift faction.",
+	"modType" : "Mechanics",
+	"author" : "Ben Yan",
+	"contact" : "http://forum.df2.ru/index.php?showtopic=32286",
+	"version" : "1.1",
+	"softDepends" : [
+		"nevermore"
+	],
+	"settings" : {
+		"heroes" : {
+			"specialtyCreatureGrowth" : 20
+		}
+	},
+	"heroes" : [
+		"config/nevermore/heroes.json"
+	],
+	"chinese" : {
+		"name" : "英雄",
+		"description" : "和HotA类似的英雄特长加成。"
+	},
+	"czech" : {
+		"name" : "Hrdinové",
+		"description" : "Změňte vyváženost HotA pro frakci Rift."
+	},
+	"german" : {
+		"name" : "Helden",
+		"description" : "Ändert die Balance in HotA für die Riss-Fraktion."
+	},
+	"french" : {
+		"name" : "Héros",
+		"description" : "Modifier l'équilibrage de HotA pour la faction des crevasse."
+	},
+	"russian" : {
+		"name" : "Герои",
+		"description" : "Измените баланс HotA для фракции Предел."
+	}
+}

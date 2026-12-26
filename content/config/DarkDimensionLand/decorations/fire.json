@@ -1,0 +1,40 @@
+{
+	"ddfires" : {
+		"handler" : "generic",
+		"name" : "Ghost Fire",
+		"types" : {
+			"bluefire" : {
+				"templates" : {
+					"bluefire1" : { "animation" : "DarkDimensionLand/decorations/fire/blueFire01", 
+						"mask" : [ "VVV","VBV", "VVV" ],
+						"allowedTerrains" : ["darkdimensionLand"]
+					},
+					"bluefire2" : { "animation" : "DarkDimensionLand/decorations/fire/blueFire02", 
+						"mask" : [ "VV","BB" ],
+						"allowedTerrains" : ["darkdimensionLand"]
+					},
+					"bluefire3" : { "animation" : "DarkDimensionLand/decorations/fire/blueFire03", 
+						"mask" : [ "VV","BB" ],
+						"allowedTerrains" : ["darkdimensionLand"]
+					},
+					"bluefire4" : { "animation" : "DarkDimensionLand/decorations/fire/blueFire04", 
+						"mask" : [ "VV","BB" ],
+						"allowedTerrains" : ["darkdimensionLand"]
+					},
+					"bluefire5" : { "animation" : "DarkDimensionLand/decorations/fire/blueFire05", 
+						"mask" : [ "VVVV","VVVV", "VVBV", "VVVV" ],
+						"allowedTerrains" : ["darkdimensionLand"]
+					},
+					"bluefire6" : { "animation" : "DarkDimensionLand/decorations/fire/blueFire06", 
+						"mask" : [ "VV","VV" ],
+						"allowedTerrains" : ["darkdimensionLand"]
+					},
+					"bluefire7" : { "animation" : "DarkDimensionLand/decorations/fire/blueFire07", 
+						"mask" : [ "V" ],
+						"allowedTerrains" : ["darkdimensionLand"]
+					}
+				}
+			}
+		}
+	}
+}

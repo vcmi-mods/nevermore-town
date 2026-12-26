@@ -1,13 +1,14 @@
 {
-	"nn_cornelius" : {
+	"nn10_cornelius" : {
+		"compatibilityIdentifiers" : [ "nn_cornelius" ],
 		"class" : "nn_illusionist",
 		"female" : false,
 
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Cornelius/Cornelius_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Cornelius/Cornelius_a.bmp",
-			"large" : "nevermore/heroes/Cornelius/Cornelius.png",
-			"small" : "nevermore/heroes/Cornelius/Cornelius_s.png"
+			"specialtySmall" : "nevermore/heroes/Cornelius/skillS",
+			"specialtyLarge" : "nevermore/heroes/Cornelius/skillL",
+			"large" : "nevermore/heroes/Cornelius/portLarge.png",
+			"small" : "nevermore/heroes/Cornelius/portSmall.png"
 		},
 
 		"army" : [
@@ -18,13 +19,13 @@
 			},
 			{
 				"creature" : "n_2lvl_screamer",
-				"max" : 10,
-				"min" : 5
+				"max" : 9,
+				"min" : 7
 			},
 			{
 				"creature" : "n_3lvl_arm",
-				"max" : 7,
-				"min" : 5
+				"max" : 6,
+				"min" : 4
 			}
 		],
 		"spellbook" : [
@@ -32,20 +33,15 @@
 		],
 		"skills" : [
 			{
-				"level" : "basic",
-				"skill" : "mysticism"
-			},
-			{
-				"level" : "basic",
+				"level" : "advanced",
 				"skill" : "wisdom"
 			}
 		],
 		"specialty" : {
 			"bonuses" : {
 				"clone" : {
-					"addInfo" : 3,
-					"subtype" : "spell.clone",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"type" : "RIFT_SPECIALTY_CLONE",
+					"val" : 1
 				}
 			}
 		},
@@ -54,7 +50,7 @@
 			"biography" : "In narrow circles, Cornelius is known as the Blind Mad Prophet, who prophesies of a coming era of chaos and madness. On this topic, he wrote a book called 101 Ways to Make Apple Jam. The content of the book is similar to a bunch of recipes, seasoned with all sorts of nonsense and delirium... that's what most people who have read it think. But there are those who don't think so, because the book reveals its true meaning to the chosen ones, and after reading it, the consciousness of these people changes forever.",
 			"name" : "Cornelius",
 			"specialty" : {
-				"description" : "{Clone}\r\n\rCasts Clone always at expert effect.",
+				"description" : "The first cast of Clone per combat summons 2 clones of the target unit. If only 1 clone can be created, then only 1 clone is created, and the next cast will not produce 2 clones.",
 				"tooltip" : "Spell Bonus: Clone",
 				"name" : "Clone"
 			}

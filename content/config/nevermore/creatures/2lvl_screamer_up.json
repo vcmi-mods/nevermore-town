@@ -1,53 +1,54 @@
 {
 	"n_2lvl_screamer_up" : {
 		"name" : {
-			"singular" : "Howler",
-			"plural" : "Howlers"
+			"singular" : "Bloody Cap",
+			"plural" : "Bloody Caps"
 		},
 		"level" : 2,
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 140
+			"gold" : 120
 		},
 		"fightValue" : 150,
 		"aiValue" : 190,
 		"growth" : 9,
-		"attack" : 5,
+		"attack" : 7,
 		"defense" : 5,
 		"hitPoints" : 15,
-		"speed" : 9,
+		"speed" : 6,
 		"damage" : {
-			"min" : 2,
+			"min" : 3,
 			"max" : 4
 		},
 		"advMapAmount" : {
-			"max" : 32,
+			"max" : 26,
 			"min" : 18
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"scream" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "spell.n_Scream",
-				"val" : 30
-			},
-			"relatation" : {
-				"type" : "NO_RETALIATION"
-			},
-			"threeArrack" : {
-				"type" : "THREE_HEADED_ATTACK"
-			},
-			"fly" : {
-				"type" : "FLYING"
+			"misfortuneAura" : {
+				"type" : "LUCK",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"val" : -2,
+				"limiters" : [
+					"allOf",
+					"OPPOSITE_SIDE",
+					{
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_2lvl_screamer_up"
+					}
+				],
+				"icon" : "nevermore/icons/bonuses/lvl2Bonus",
+				"description" : "{Misfortune Aura}\nReduces the luck of surrounding enemies by 2."
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/2lvl_screamer_up.def",
-			"map" : "nevermore/creatures/adventure/2lvl_screamer_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/2lvl_screamer_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/2lvl_screamer_up.bmp",
+			"animation" : "nevermore/creatures/battle/2lvl_redcap_up.def",
+			"map" : "nevermore/creatures/adventure/2lvl_redcap_up_map.def",
+			"iconSmall" : "nevermore/creatures/icon/2lvl_redcap_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/2lvl_redcap_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -56,11 +57,11 @@
 			}
 		},
 		"sound" : {
-			"attack" : "nevermore/LVL2ATTK.wav",
-			"defend" : "GENIDFND.wav",
-			"killed" : "nevermore/LVL2KILL.wav",
-			"move" : "GENIMOVE.wav",
-			"wince" : "nevermore/LVL2WNCE.wav"
+			"attack" : "nevermore/LVL3ATTK.wav",
+			"defend" : "GBLNDFND.wav",
+			"killed" : "GHDRKILL.wav",
+			"move" : "ROGUMOVE.wav",
+			"wince" : "nevermore/RDCPWNCE.wav"
 		}
 	}
 }

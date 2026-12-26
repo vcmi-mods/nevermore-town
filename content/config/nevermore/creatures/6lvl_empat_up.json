@@ -1,23 +1,23 @@
 {
 	"n_6lvl_empat_up" : {
 		"name" : {
-			"singular" : "Psycho-empath",
-			"plural" : "Psycho-empaths"
+			"singular" : "Psion",
+			"plural" : "Psions"
 		},
 		"level" : 6,
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 900
+			"gold" : 1100
 		},
-		"fightValue" : 1050,
-		"aiValue" : 1500,
+		"fightValue" : 1320,
+		"aiValue" : 1607,
 		"growth" : 2,
 		"attack" : 15,
 		"defense" : 11,
 		"shots" : 15,
 		"hitPoints" : 65,
-		"speed" : 6,
+		"speed" : 7,
 		"damage" : {
 			"min" : 17,
 			"max" : 22
@@ -36,21 +36,33 @@
 			"Shoot" : {
 				"type" : "SHOOTER"
 			},
+			"paradoxicalShots" : {
+				"type" : "PARADOXICAL_SHOTS",
+				"hidden": true
+			},
+			"noDistancePenalty" : {
+				"type" : "NO_DISTANCE_PENALTY"
+			},
+			"noWallPenalty" :
+			{
+				"type" : "NO_WALL_PENALTY"
+			},
 			"Emp" : {
 				"type" : "SPELL_LIKE_ATTACK",
-				"subtype" : "spell.n_PsychicBlowUp"
+				"subtype" : "spell.n_PsychicBlow",
+				"icon": "nevermore/icons/bonuses/lvl6Bonus",
+				"description" : "{Paradoxical Shot}\nDeals +10% damage for every square beyond the first 4 squares to the target when shooting.",
 			},
 			"drainsMana" : {
 				"type" : "MANA_DRAIN",
-				"val" : 4
+				"val" : 3
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/6lvl_empat_up.def",
 			"map" : "nevermore/creatures/adventure/6lvl_empat_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/6lvl_empat_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/6lvl_empat_up.bmp",
+			"iconSmall" : "nevermore/creatures/icon/6lvl_empat_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/6lvl_empat_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1.1,
@@ -59,14 +71,14 @@
 			},
 			"missile" : {
 				"attackClimaxFrame" : 5,
-				"projectile" : "nevermore/creatures/battle/missie/inv_shot.def",
+				"projectile" : "nevermore/creatures/battle/missie/PPSYX.def",
 				"offset" : {
-					"upperX" : 0,
-					"upperY" : 0,
-					"middleX" : 0,
-					"middleY" : 0,
-					"lowerX" : -5,
-					"lowerY" : 20
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
 				"frameAngles" : [
 					-90,

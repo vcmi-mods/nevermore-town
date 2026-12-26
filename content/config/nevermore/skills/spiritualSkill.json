@@ -1,0 +1,247 @@
+{
+	"spirituality" : {
+		"name" : "Spirituality",
+		"tags" : {
+			"bannedForWitchHut" : true,
+			"bannedForUniversity" : true,
+			"special" : true
+		},
+		"gainChance" : {
+			"might" : 0,
+			"magic" : 0
+		},
+		"specialty" : [],
+		"base" : {
+			"effects" : {
+				"spiritualCap" : {
+					"type" : "SPIRITUAL_LEVEL_CAP",
+
+					"limiters" : [
+						{
+							"type" : "FACTION_LIMITER",
+							"faction" : "nevermore"
+						}
+					],
+
+					"hidden" : true
+				},
+
+				"spiritualEffect" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "spiritual",
+
+					"limiters" : [
+						{
+							"type" : "FACTION_LIMITER",
+							"faction" : "nevermore"
+						}
+					]
+				},
+				"mastermindExtra": {
+					"type": "SPELLCASTER",
+					"subtype": "n_mindControl",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "nn_mastermind"
+						}
+					]
+				},
+				"mastermindCasts": {
+					"type": "CASTS",
+					"val": 1,
+					"limiters": [
+						{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "nn_mastermind"
+						}
+					]
+				},
+				"ctrlmastermind" : {
+					"subtype" : "creature.nn_mastermind",
+					"type" : "MANUAL_CONTROL",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER"
+				},
+			}
+		},
+		"basic" : {
+			"description" : "{Basic Spirituality}\n\nBasic Spirituality allows Rifts creatures to accumulate energy during combat.\nEach energy level increases a creature's Attack and Defense stats by 10%, and creatures gain one energy level at the end of every turn.\nThis effect can stack up to 4 times.\nWhen stationed in a town, Basic Spirituality increases the production of Tier 1 creatures by 3, Tier 2 creatures by 2, and Tier 3 creatures by 1.\nIf the Mastermind is also possessed, the player can cast a basic-level Mind Control spell once.",
+			"effects" : {
+				"spiritualCap" : {
+					"val" : 4
+				},
+				"creatureLevel1" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel1",
+					"val" : 3,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel2" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel2",
+					"val" : 2,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel3" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel3",
+					"val" : 1,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"mastermindExtra": {
+					"type": "SPELLCASTER",
+					"subtype": "n_mindControl",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "nn_mastermind"
+						}
+					]
+				},
+				"mastermindCasts": {
+					"type": "CASTS",
+					"val": 1,
+					"limiters": [
+						{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "nn_mastermind"
+						}
+					]
+				}
+			},
+			"images" : {
+				"small" : "nevermore/skills/small/s1basic",
+				"medium" : "nevermore/skills/medium/m1basic",
+				"large" : "nevermore/skills/large/l1basic",
+				"scenarioBonus" : "nevermore/skills/large/l1basic"
+			}
+		},
+		"advanced" : {
+			"description" : "{Advanced Spirituality}\n\nAdvanced Spirituality allows Rifts creatures to accumulate energy during combat.\nEach energy level increases a creature's Attack and Defense stats by 10%, and creatures gain one energy level at the end of every turn.\nThis effect can stack up to 5 times.\nWhen stationed in a town, Basic Spirituality increases the production of Tier 1 creatures by 4, Tier 2 creatures by 3, Tier 3 creatures by 2, and Tier 4 creatures by 1.\nIf the Mastermind is also possessed, the player can cast an advanced-level Mind Control spell twice.",
+			"effects" : {
+				"spiritualCap" : {
+					"val" : 5
+				},
+				"creatureLevel1" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel1",
+					"val" : 4,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel2" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel2",
+					"val" : 3,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel3" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel3",
+					"val" : 2,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel4" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel4",
+					"val" : 1,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"mastermindExtra": {
+					"type": "SPELLCASTER",
+					"subtype": "n_mindControl",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "nn_mastermind"
+						}
+					]
+				},
+				"mastermindCasts": {
+					"type": "CASTS",
+					"val": 2,
+					"limiters": [
+						{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "nn_mastermind"
+						}
+					]
+				}
+			},
+			"images" : {
+				"small" : "nevermore/skills/small/s2advanced",
+				"medium" : "nevermore/skills/medium/m2advanced",
+				"large" : "nevermore/skills/large/l2advanced",
+				"scenarioBonus" : "nevermore/skills/large/l2advanced"
+			}
+		},
+		"expert" : {
+			"description" : "{Expert Spirituality}\n\nExpert Spirituality allows Rifts creatures to accumulate energy during combat.\nEach energy level increases a creature's Attack and Defense stats by 10%, and creatures gain one energy level at the end of every turn.\nThis effect can stack up to 6 times.\nWhen stationed in a town, Basic Spirituality increases the production of Tier 1 creatures by 5, Tier 2 creatures by 4, Tier 3 creatures by 3, Tier 4 creatures by 2, and Tier 5 creatures by 1.\nIf the Mastermind is also possessed, the player can cast an expert-level Mind Control spell three times.",
+			"effects" : {
+				"spiritualCap" : {
+					"val" : 6
+				},
+				"creatureLevel1" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel1",
+					"val" : 5,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel2" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel2",
+					"val" : 4,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel3" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel3",
+					"val" : 3,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel4" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel4",
+					"val" : 2,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"creatureLevel5" : {
+					"type" : "CREATURE_GROWTH",
+					"subtype" : "creatureLevel5",
+					"val" : 1,
+					"propagator": "TOWN_AND_VISITOR"
+				},
+				"mastermindExtra": {
+					"type": "SPELLCASTER",
+					"subtype": "n_mindControl",
+					"val": 3,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "nn_mastermind"
+						}
+					]
+				},
+				"mastermindCasts": {
+					"type": "CASTS",
+					"val": 3,
+					"limiters": [
+						{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "nn_mastermind"
+						}
+					]
+				}
+			},
+			"images" : {
+				"small" : "nevermore/skills/small/s3expert",
+				"medium" : "nevermore/skills/medium/m3expert",
+				"large" : "nevermore/skills/large/l3expert",
+				"scenarioBonus" : "nevermore/skills/large/l3expert"
+			}
+		}
+	}
+}

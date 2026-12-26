@@ -47,7 +47,24 @@
 				"misfortune" : 25,
 				"protectEarth" : 13,
 				"protectWater" : 0,
-				"teleport" : 24
+				"teleport" : 24,
+				
+				// Level 4
+				"chainLightning" : 5,
+				"counterstrike" : 5,
+				"meteorShower" : 5,
+				"resurrection" : 10,
+				"frenzy" : 5,
+				"sorrow" : 5,
+				"townPortal" : 10,
+				"fireShield" : 5,
+				"berserk" : 15,
+				"inferno" : 5,
+				"slayer" : 5,
+				"armageddon" : 10,
+				"clone" : 10,
+				"prayer" : 5,
+				"waterWalk" : 0
 			}
 		}
 	}

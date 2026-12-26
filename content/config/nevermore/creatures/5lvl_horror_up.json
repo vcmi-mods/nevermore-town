@@ -8,7 +8,7 @@
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 440
+			"gold" : 600
 		},
 		"fightValue" : 775,
 		"aiValue" : 815,
@@ -16,69 +16,157 @@
 		"attack" : 12,
 		"defense" : 13,
 		"hitPoints" : 55,
-		"speed" : 4,
+		"speed" : 6,
 		"damage" : {
 			"min" : 11,
 			"max" : 16
 		},
-		"spellPoints" : 0,
+		"shots" : 0,
 		"advMapAmount" : {
 			"max" : 13,
 			"min" : 9
 		},
 		"doubleWide" : true,
 		"abilities" : {
-			"fearful" : {
-				"type" : "NONE",
+			"decayedAura1" : {
+				"type" : "MORALE",
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"propagationBonus" : {
-					"type" : "FEARFUL",
-					"valueType" : "ADDITIVE_VALUE",
-					"description" : "Has ${val}% chance to skip its turn.",
-					"val" : 10
-				},
-				"description" : "Induces fear in enemy units",
-				"icon" : "nevermore/icons/bonuses/e_fear",
+				"val" : -1,
 				"limiters" : [
+					"allOf",
 					"OPPOSITE_SIDE",
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "LIVING"
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_5lvl_horror_up"
 					}
-				]
+				],
+				"icon" : "nevermore/icons/bonuses/lvl5Bonus01",
+				"description" : "{Corrosion Aura}\nReduces the Attack and Defense of nearby enemies by 2, and their Morale by 1."
 			},
-			"fearless" : {
-				"type" : "NONE",
+			"decayedAura2" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "primarySkill.attack",
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"propagationBonus" : {
-					"type" : "FEARFUL",
-					"valueType" : "AT_MOST",
-					"description" : "PLACEHOLDER"
+				"val" : -2,
+				"limiters" : [
+					"allOf",
+					"OPPOSITE_SIDE",
+					{
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_5lvl_horror_up"
+					}
+				],
+				"hidden": true
+			},
+			"decayedAura3" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "primarySkill.defence",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"val" : -2,
+				"limiters" : [
+					"allOf",
+					"OPPOSITE_SIDE",
+					{
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_5lvl_horror_up"
+					}
+				],
+				"hidden": true
+			},
+			"castDevour" :
+			{
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.summonSlime",
+				"val" : 1,
+				"icon" : "nevermore/icons/bonuses/lvl5Bonus02",
+				"description" : "{Devour}\nCan destroy any corpse on the battlefield to gain projectiles."
+			},
+			"battleEvent": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "riftEventBonus",
+				"addInfo": {
+					"event": "onUnitSpellcast",
+					"effect": [
+						{
+							"action": "bonus",
+							"targetEnemy": false,
+							"cumulative": false,
+							"bonus": {
+								"type": "SHOOTER",
+								"duration": "ONE_BATTLE"
+							}
+						},
+						{
+							"action": "bonus",
+							"targetEnemy": false,
+							"cumulative": true,
+							"bonus": {
+								"type": "SHOTS",
+								"val": 3,
+								"valueType": "ADDITIVE_VALUE",
+								"duration": "ONE_BATTLE"
+							}
+						}
+					]
 				},
-				"description" : "Immunity to fear",
-				"icon" : "nevermore/icons/bonuses/e_fearl"
+				"hidden": true
+			},
+			"castsCount" :
+			{
+				"type" : "CASTS",
+				"val" : 50
+			},
+			"noMeleePenalty" :
+			{
+				"type" : "NO_MELEE_PENALTY",
+				"hidden": true
+			},
+			"acidSpit" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "spell.n_AcidSpit",
+				"hidden": true
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/5lvl_horror_up.def",
 			"map" : "nevermore/creatures/adventure/5lvl_horror_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/5lvl_horror_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/5lvl_horror_up.bmp",
+			"iconSmall" : "nevermore/creatures/icon/5lvl_horror_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/5lvl_horror_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1.4,
 				"idle" : 10.0,
 				"attack" : 1
-			}
+			},
+			"missile" : {
+				"attackClimaxFrame" : 10,
+				"projectile" : "nevermore/creatures/battle/missie/slimeShot.def",
+				"offset" : {
+					"upperX" : 0,
+					"upperY" : 0,
+					"middleX" : 0,
+					"middleY" : 0,
+					"lowerX" : -5,
+					"lowerY" : 20
+				},
+				"frameAngles" : [
+					-90,
+					-45,
+					0,
+					45,
+					90
+				]
+			},
 		},
 		"sound" : {
 			"attack" : "nevermore/LVL5ATTK.wav",
 			"defend" : "nevermore/LVL5DFND.wav",
 			"killed" : "nevermore/LVL5KILL.wav",
 			"move" : "nevermore/LVL5MOVE.wav",
+			"shoot" : "nevermore/acids2.wav",
 			"wince" : "nevermore/LVL5WNCE.wav"
 		}
 	}

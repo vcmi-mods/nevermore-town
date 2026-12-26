@@ -1,8 +1,8 @@
 {
 	"n_3lvl_arm" : {
 		"name" : {
-			"singular" : "Predatory hand",
-			"plural" : "Predatory hands"
+			"singular" : "Screamer",
+			"plural" : "Screamers"
 		},
 		"upgrades" : [
 			"n_3lvl_arm_up"
@@ -18,7 +18,7 @@
 		"growth" : 6,
 		"attack" : 8,
 		"defense" : 6,
-		"hitPoints" : 21,
+		"hitPoints" : 18,
 		"speed" : 7,
 		"damage" : {
 			"min" : 3,
@@ -29,20 +29,28 @@
 			"max" : 18,
 			"min" : 12
 		},
-		"doubleWide" : true,
 		"abilities" : {
-			"slowness" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "spell.slow",
-				"val" : 100
+			"fly" : {
+				"type" : "FLYING",
+				"icon" : "nevermore/icons/bonuses/e_fly3"
+			},
+			"scream" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "n_Scream",
+				"val" : 0,
+				"icon" : "nevermore/icons/bonuses/lvl3Bonus",
+				"description" : "{Howling}\nCan scatter nearby enemy creatures."
+			},
+			"howlCasts" : {
+				"type" : "CASTS",
+				"val" : 1
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/3lvl_arm.def",
-			"map" : "nevermore/creatures/adventure/3lvl_arm_map.def",
-			"iconSmall" : "nevermore/creatures/icon/3lvl_arm_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/3lvl_arm.bmp",
+			"animation" : "nevermore/creatures/battle/3lvl_screamer.def",
+			"map" : "nevermore/creatures/adventure/3lvl_screamer_map.def",
+			"iconSmall" : "nevermore/creatures/icon/3lvl_screamer_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/3lvl_screamer.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -51,11 +59,11 @@
 			}
 		},
 		"sound" : {
-			"attack" : "nevermore/LVL3ATTK.wav",
-			"defend" : "nevermore/LVL3DFND.wav",
-			"killed" : "nevermore/LVL3KILL.wav",
+			"attack" : "nevermore/LVL2ATTK.wav",
+			"defend" : "GENIDFND.wav",
+			"killed" : "nevermore/LVL2KILL.wav",
 			"move" : "nevermore/LVL3MOVE.wav",
-			"wince" : "nevermore/LVL3WNCE.wav"
+			"wince" : "nevermore/LVL2WNCE.wav"
 		}
 	}
 }

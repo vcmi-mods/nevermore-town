@@ -1,5 +1,6 @@
 {
-	"nn_poison" : {
+	"nn13_salvador" : {
+		"compatibilityIdentifiers" : [ "nn_poison" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
@@ -18,33 +19,36 @@
 			}
 		],
 		"female" : false,
-		"class" : "nn_madman",
+		"class" : "nn_illusionist",
 		"images" : {
-			"large" : "nevermore/heroes/Poison/Poison.bmp",
-			"small" : "nevermore/heroes/Poison/Poison_s.bmp",
-			"specialtyLarge" : "nevermore/heroes/Poison/Poison_a.bmp",
-			"specialtySmall" : "nevermore/heroes/Poison/Poison_as.bmp"
+			"large" : "nevermore/heroes/Poison/portLarge.png",
+			"small" : "nevermore/heroes/Poison/portSmall.png",
+			"specialtyLarge" : "nevermore/heroes/Poison/skillL",
+			"specialtySmall" : "nevermore/heroes/Poison/skillS"
 		},
+		"spellbook" : [
+			"haste"
+		],
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "offence"
+				"skill" : "wisdom"
 			},
 			{
 				"level" : "basic",
-				"skill" : "resistance"
+				"skill" : "intelligence"
 			}
 		],
 		"specialty" : {
-			"creature" : "n_5lvl_horror"
+			"secondary" : "intelligence"
 		},
 		"texts" : {
-			"biography" : "Poison has never been a good commander. However, his advantage over the enemy is the ability to be in several places at once. Brute force is useless against him - after a blow, he only falls apart in two, and each of them acts separately.",
-			"name" : "Poison",
+			"biography" : "Salvador was once a warlock in Nighon, possessing powerful magic but dissatisfied with his treatment. Naturally, the local lord dared not easily hire him due to his greedy nature and capricious temperament. When he left his homeland in search of a place to realize his ambitions, he stumbled upon a portal connecting to another dimension. Although it couldn't fulfill his dreams, he still felt it was a perfect place where he could freely do whatever he wanted.",
+			"name" : "Salvador",
 			"specialty" : {
-				"description" : "{Horrors and Terrors}\r\n\r\nIncreases the Attack and Defense skills of any Horrors and Terrors she commands for each level attainded after 4th level.",
+				"description" : "Receives a 5% per level bonus to Intelligence skill percentage.",
 				"tooltip" : "Creature bonus: Horrors",
-				"name" : "Horrors"
+				"name" : "Intelligence"
 			}
 		}
 	}

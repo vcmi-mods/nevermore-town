@@ -1,0 +1,186 @@
+{
+	"nn_mastermind" : {
+		"name" : {
+			"plural" : "Masterminds",
+			"singular" : "Mastermind"
+		},
+		"faction" : "nevermore",
+		"level" : 6,
+		"aiValue" : 1830,
+		"special" : true,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 3500
+		},
+		"damage" : {
+			"max" : 0,
+			"min" : 0
+		},
+		"defense" : 10,
+		"fightValue" : 1745,
+		"graphics" : {
+			"animation" : "nevermore/creatures/battle/mastermind.def",
+			"iconSmall" : "nevermore/creatures/icon/mastermind_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/mastermind.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 2.0,
+				"idle" : 10.0,
+				"attack" : 3.0
+			},
+			"missile" : {
+				"projectile" : "nevermore/creatures/battle/missie/inv_shot.def",
+				"attackClimaxFrame" : 10,
+				"offset" : {
+					"lowerX" : 62,
+					"lowerY" : -93,
+					"middleX" : 62,
+					"middleY" : -93,
+					"upperX" : 62,
+					"upperY" : -93
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 0,
+		"hitPoints" : 200,
+		"sound" : {
+			"killed" : "nevermore/GUNKILL.wav",
+			"shoot" : "nevermore/GUNMAGE.wav",
+			"wince" : "nevermore/GUNWNCE.wav"
+		},
+		"speed" : 0,
+		"abilities" : {
+			"warMachine" : {
+				"type" : "SIEGE_WEAPON"
+			},
+			"mastermind": 
+			{
+					"type": "SPELLCASTER",
+					"subtype": "n_mindControl",
+					"val": 0,
+					"icon": "nevermore/icons/bonuses/lvl6Bonus3",
+					"description" : "{Mind Control}\nMind-control spells can be used on enemies and can be enhanced by Spirituality.",
+			},
+			"mastermindCast": {
+				"type": "CASTS",
+				"val": 1,
+				},
+				"cpuControlled" :
+			{
+				"type" : "CPU_CONTROLLED",
+				"hidden": true
+			},
+			"noRetaliation" : {
+				"type" : "NO_RETALIATION",
+				"val" : 0
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.attack"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			}
+		]
+	}
+}

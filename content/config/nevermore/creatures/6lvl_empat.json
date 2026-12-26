@@ -11,16 +11,16 @@
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 800
+			"gold" : 900
 		},
-		"fightValue" : 1050,
-		"aiValue" : 1250,
+		"fightValue" : 1277,
+		"aiValue" : 1350,
 		"growth" : 2,
 		"attack" : 14,
 		"defense" : 11,
 		"shots" : 15,
-		"hitPoints" : 65,
-		"speed" : 5,
+		"hitPoints" : 60,
+		"speed" : 6,
 		"damage" : {
 			"min" : 16,
 			"max" : 21
@@ -39,17 +39,28 @@
 			"Shoot" : {
 				"type" : "SHOOTER"
 			},
+			"noDistancePenalty" : {
+				"type" : "NO_DISTANCE_PENALTY"
+			},
+			"noWallPenalty" :
+			{
+				"type" : "NO_WALL_PENALTY"
+			},
 			"Emp" : {
 				"type" : "SPELL_LIKE_ATTACK",
-				"subtype" : "spell.n_PsychicBlow"
+				"subtype" : "spell.n_PsychicBlow",
+				"hidden": true
+			},
+			"drainsMana" : {
+				"type" : "MANA_DRAIN",
+				"val" : 2
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/6lvl_empat.def",
 			"map" : "nevermore/creatures/adventure/6lvl_empat_map.def",
-			"iconSmall" : "nevermore/creatures/icon/6lvl_empat_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/6lvl_empat.bmp",
+			"iconSmall" : "nevermore/creatures/icon/6lvl_empat_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/6lvl_empat.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1.1,
@@ -57,15 +68,15 @@
 				"attack" : 1.3
 			},
 			"missile" : {
-				"attackClimaxFrame" : 5,
-				"projectile" : "nevermore/creatures/battle/missie/inv_shot.def",
+				"attackClimaxFrame" : 7,
+				"projectile" : "nevermore/creatures/battle/missie/PPSYX.def",
 				"offset" : {
-					"upperX" : 0,
-					"upperY" : 0,
-					"middleX" : 0,
-					"middleY" : 0,
-					"lowerX" : -5,
-					"lowerY" : 20
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
 				"frameAngles" : [
 					-90,
@@ -77,10 +88,10 @@
 			}
 		},
 		"sound" : {
-			"attack" : "nevermore/LVL6ATTK.wav",
+			"attack" : "nevermore/PSICATTK.wav",
 			"defend" : "nevermore/LVL6DFND.wav",
-			"killed" : "PHOEKILL.wav",
-			"move" : "nevermore/LVL6MOVE.wav",
+			"killed" : "nevermore/LVL6KILL.wav",
+			"move" : "LICHMOVE.wav",
 			"shoot" : "nevermore/LVL6SHOT.wav",
 			"wince" : "nevermore/LVL6WNCE.wav"
 		}

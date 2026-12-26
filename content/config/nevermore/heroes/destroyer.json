@@ -1,5 +1,6 @@
 {
-	"nn_destroyer" : {
+	"nn02_deja_vu" : {
+		"compatibilityIdentifiers" : [ "nn_destroyer" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
@@ -12,7 +13,7 @@
 				"min" : 7
 			},
 			{
-				"creature" : "n_3lvl_arm",
+				"creature" : "n_4lvl_fantazm",
 				"max" : 4,
 				"min" : 2
 			}
@@ -20,10 +21,10 @@
 		"female" : false,
 		"class" : "nn_madman",
 		"images" : {
-			"large" : "nevermore/heroes/Destroyer/Destroyer.bmp",
-			"small" : "nevermore/heroes/Destroyer/Destroyer_s.bmp",
-			"specialtyLarge" : "nevermore/heroes/Destroyer/Destroyer_a.bmp",
-			"specialtySmall" : "nevermore/heroes/Destroyer/Destroyer_as.bmp"
+			"large" : "nevermore/heroes/Destroyer/portLarge.png",
+			"small" : "nevermore/heroes/Destroyer/portSmall.png",
+			"specialtyLarge" : "nevermore/heroes/Destroyer/skillL",
+			"specialtySmall" : "nevermore/heroes/Destroyer/skillS"
 		},
 		"skills" : [
 			{
@@ -39,12 +40,12 @@
 			"creature" : "n_4lvl_fantazm"
 		},
 		"texts" : {
-			"biography" : "With the beginning of the rifts and the merging of the dark dimension with the mortal world, not only soulless nightmares feeding on emotions poured into the realm of life, but also real destroyers of all life in their path. This phantasm will make Antagarich burn more than once.",
-			"name" : "Destroyer",
+			"biography" : "It's difficult to understand the meaning behind the monster's name, Deja vu. Some say it has appeared on the continent of Antagraich several times. Perhaps people use this term to describe a memory illusion. This monster is shrouded in endless mysteries; sometimes it has one body, and sometimes it splits into two. It is said that the sudden appearance of the second individual is due to a distortion of spacetime.",
+			"name" : "Deja vu",
 			"specialty" : {
-				"description" : "{Fire Phantom and Phantasm}\r\n\r\nIncreases the Attack and Defense skills of any Fire Phantoms and Phantasms she commands for each level attainded after 3th level.",
+				"description" : "Increases the Speed of allied Fire Phantasms and Inferno Phantasms by 1 and their Attack and Defense skills by 5% for every 4 levels.",
 				"tooltip" : "Creature bonus: Fire Phantom",
-				"name" : "Fire Phantom"
+				"name" : "Fire Phantasms"
 			}
 		}
 	}

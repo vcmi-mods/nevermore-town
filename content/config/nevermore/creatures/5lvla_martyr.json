@@ -1,8 +1,8 @@
 {
 	"n_5lvla_martyr" : {
 		"name" : {
-			"singular" : "Martyr",
-			"plural" : "Martyrs"
+			"singular" : "Star Eidolon",
+			"plural" : "Star Eidolons"
 		},
 		"upgrades" : [
 			"n_5lvla_martyr_up"
@@ -11,17 +11,17 @@
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 370
+			"gold" : 550
 		},
 		"fightValue" : 750,
 		"aiValue" : 540,
 		"growth" : 3,
-		"attack" : 9,
+		"attack" : 10,
 		"defense" : 10,
 		"hitPoints" : 70,
-		"speed" : 12,
+		"speed" : 6,
 		"damage" : {
-			"min" : 8,
+			"min" : 10,
 			"max" : 12
 		},
 		"advMapAmount" : {
@@ -30,29 +30,26 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"teleports" : {
-				"type" : "FLYING",
-				"subtype" : "movementTeleporting"
+			"nonLiving" : 
+			{
+				"type" : "NON_LIVING",
+				"icon": "nevermore/icons/bonuses/lvl5Bonus03",
+				"description" : "{Elementals}\nThis creature belongs to Elementals.",
 			},
-			"scream" : {
-				"type" : "ADJACENT_SPELLCASTER",
-				"subtype" : "spell.n_Curse"
+			"noRetaliate" :
+			{
+				"type" : "BLOCKS_RETALIATION"
 			},
-			"spellPoints" : {
-				"type" : "CASTS",
-				"val" : 3
+			"attackAll" :
+			{
+				"type" : "ATTACKS_ALL_ADJACENT"
 			},
-			"curseImmun" : {
-				"type" : "SPELL_IMMUNITY",
-				"subtype" : "spell.n_Curse"
-			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/5lvla_martyr.def",
-			"map" : "nevermore/creatures/adventure/5lvla_martyr_map.def",
-			"iconSmall" : "nevermore/creatures/icon/5lvla_martyr_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/5lvla_martyr.bmp",
+			"animation" : "nevermore/creatures/battle/5lvla_eidolon.def",
+			"map" : "nevermore/creatures/adventure/5lvla_eidolon_map.def",
+			"iconSmall" : "nevermore/creatures/icon/5lvla_eidolon_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/5lvla_eidolon.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -61,13 +58,11 @@
 			}
 		},
 		"sound" : {
-			"attack" : "nevermore/LVL5AATTK.wav",
-			"defend" : "nevermore/LVL3DFND.wav",
-			"killed" : "nevermore/LVL5AKILL.wav",
-			"wince" : "nevermore/LVL5AWNCE.wav",
-			"shoot" : "nevermore/LVL5AMAGIC.wav",
-			"startMoving" : "nevermore/LVL5AEXT.wav",
-			"endMoving" : "nevermore/LVL5AFIN.wav"
+			"attack": "PSYCATTK.wav",
+			"defend": "PSYCDFND.wav",
+			"killed": "PSYCKILL.wav",
+			"move": "PSYCMOVE.wav",
+			"wince": "PSYCWNCE.wav"
 		}
 	}
 }

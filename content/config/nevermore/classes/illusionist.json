@@ -2,8 +2,8 @@
 	"nn_illusionist" : {
 		"animation" : {
 			"battle" : {
-				"female" : "nevermore/classes/illusionist/battle.def",
-				"male" : "nevermore/classes/illusionist/battle.def"
+				"female" : "nevermore/classes/illusionist/battleFemale.def",
+				"male" : "nevermore/classes/illusionist/battleMale.def"
 			}
 		},
 		"mapObject" : {
@@ -14,7 +14,7 @@
 				}
 			}
 		},
-		"name" : "Illusionist",
+		"name" : "Psion",
 		"faction" : "nevermore",
 		"commander" : "n_cmd_entity",
 		"affinity" : "magic",
@@ -64,7 +64,8 @@
 			"artillery" : 1,
 			"leadership" : 1,
 			"navigation" : 0,
-			"necromancy" : 0
+			"necromancy" : 0,
+			"spirituality": 6
 		},
 		"defaultTavern" : 3,
 		"tavern" : {

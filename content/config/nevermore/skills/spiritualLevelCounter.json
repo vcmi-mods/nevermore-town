@@ -1,0 +1,36 @@
+{
+	"SPIRITUAL_LEVEL_CAP" : {
+		"description" : "Maximum Spiritual Level.",
+		"hidden" : true
+	},
+	"SPIRITUAL_LEVEL_COUNTER" : {
+		"hidden" : false,
+		"description" : "%s gain %d Spiritual Level.",
+		"graphics" : {
+			"valueIcons" : {
+				"0" : "nevermore/skills/spiritualLevel/skillIcon1",
+				"1" : "nevermore/skills/spiritualLevel/skillIcon1",
+				"2" : "nevermore/skills/spiritualLevel/skillIcon1",
+				"3" : "nevermore/skills/spiritualLevel/skillIcon1",
+				"4" : "nevermore/skills/spiritualLevel/skillIcon1",
+				"5" : "nevermore/skills/spiritualLevel/skillIcon2",
+				"6" : "nevermore/skills/spiritualLevel/skillIcon3"
+			}
+		},
+		"valueDescriptions" : {
+			 "0" : "{Spirituality}\nUnits can gain the effects of Spirituality.",
+			 "1" : "{Spirituality}\nUnits gained the effects of Spirituality, +10% attack and defence.",
+            "2" : "{Spirituality}\nUnits gained the effects of Spirituality, +20% attack and defence.",
+			"3" : "{Spirituality}\nUnits gained the effects of Spirituality, +30% attack and defence.",
+            "4" : "{Spirituality}\nUnits gained the effects of Spirituality, +40% attack and defence.",
+			"5" : "{Spirituality}\nUnits gained the effects of Spirituality, +50% attack and defence.",
+            "6" : "{Spirituality}\nUnits gained the effects of Spirituality, +60% attack and defence."
+		},
+		"creatureNature" : false
+	},
+	"SPIRITUAL_ROUND_LOCK" : {
+		"hidden" : true,
+		"description" : "",
+		"creatureNature" : false
+	}
+}

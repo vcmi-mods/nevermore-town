@@ -1,21 +1,21 @@
 {
 	"n_7lvl_protei_up" : {
 		"name" : {
-			"singular" : "Dark Proteus",
-			"plural" : "Dark proteas"
+			"singular" : "Abyssal Proteus",
+			"plural" : "Abyssal Proteas"
 		},
 		"level" : 7,
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"crystal" : 2,
+			"crystal" : 3,
 			"gold" : 4500
 		},
 		"fightValue" : 6300,
 		"aiValue" : 8700,
 		"growth" : 1,
 		"attack" : 25,
-		"defense" : 26,
+		"defense" : 25,
 		"hitPoints" : 240,
 		"speed" : 15,
 		"damage" : {
@@ -35,31 +35,34 @@
 				"val" : 15,
 				"addInfo" : {
 					"situation" : "melee",
-					"spell" : "nevermore-town:n_deathSight"
-				}
+					"spell" : "n_deathSight"
+				},
+				"description" : "{Abyss Gaze}\nEach unit has a 15% chance to instantly kill an enemy.",
+				"icon" : "nevermore/icons/bonuses/lvl7Bonus03"
 			},
-			"drainsLife" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "lifeDrain",
-				"val" : 50
+			"MindImmunity" : {
+				"type" : "MIND_IMMUNITY"
 			},
 			"teleports" : {
 				"type" : "FLYING",
 				"subtype" : "movementTeleporting"
 			},
 			"twoHex" : {
-				"type" : "TWO_HEX_ATTACK_BREATH"
+				"type" : "TWO_HEX_ATTACK_BREATH",
+				"icon": "nevermore/icons/bonuses/lvl7Bonus02",
+				"description" : "{Piercing Attack}\nPerform a piercing attack (2 hexes)."
 			},
-			"castsCount" : {
-				"type" : "GARGOYLE"
-			}
+			"longWeapon" : {
+				"type" : "LONG_WEAPON"
+			},
+			"expertSlayer" : { "type" : "KING", "val": 3 }
 		},
 		"hasDoubleWeek" : false,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/7lvl_protei_up.def",
 			"map" : "nevermore/creatures/adventure/7lvl_protei_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/7lvl_protei_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/7lvl_protei_up.bmp",
+			"iconSmall" : "nevermore/creatures/icon/7lvl_protei_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/7lvl_protei_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -68,7 +71,7 @@
 			}
 		},
 		"sound" : {
-			"attack" : "BIND.wav",
+			"attack" : "nevermore/LVL7ATTK.wav",
 			"defend" : "nevermore/LVL7DFND.wav",
 			"killed" : "nevermore/LVL7KILL.wav",
 			"wince" : "nevermore/LVL7WNCE.wav",

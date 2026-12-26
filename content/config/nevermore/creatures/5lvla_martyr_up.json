@@ -1,25 +1,25 @@
 {
 	"n_5lvla_martyr_up" : {
 		"name" : {
-			"singular" : "Damned Martyr",
-			"plural" : "Damned Martyrs"
+			"singular" : "Night Eidolon",
+			"plural" : "Night Eidolons"
 		},
 		"level" : 5,
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 430
+			"gold" : 650
 		},
-		"fightValue" : 700,
+		"fightValue" : 800,
 		"aiValue" : 820,
 		"growth" : 3,
-		"attack" : 10,
-		"defense" : 10,
+		"attack" : 11,
+		"defense" : 11,
 		"hitPoints" : 75,
-		"speed" : 15,
+		"speed" : 8,
 		"damage" : {
-			"min" : 9,
-			"max" : 11
+			"min" : 11,
+			"max" : 13
 		},
 		"advMapAmount" : {
 			"max" : 13,
@@ -27,33 +27,43 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"teleports" : {
-				"type" : "FLYING",
-				"subtype" : "movementTeleporting"
+			"nonLiving" : 
+			{
+				"type" : "NON_LIVING",
+				"icon": "nevermore/icons/bonuses/lvl5Bonus03",
+			    "description" : "{Elementals}\nThis creature belongs to Elementals.",
 			},
-			"scream" : {
-				"type" : "ADJACENT_SPELLCASTER",
-				"subtype" : "spell.n_Curse"
+			"noRetaliate" :
+			{
+				"type" : "BLOCKS_RETALIATION"
 			},
-			"spellPoints" : {
-				"type" : "CASTS",
-				"val" : 6
+			"attackAll" :
+			{
+				"type" : "ATTACKS_ALL_ADJACENT"
 			},
-			"curseImmun" : {
-				"type" : "SPELL_IMMUNITY",
-				"subtype" : "spell.n_Curse"
-			},
-			"regenerate" : {
-				"type" : "HP_REGENERATION",
-				"val" : 40
+			"spellDamageIncreaseAura" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "spellSchool.any",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"val" : -25,
+				"limiters" : [
+					"allOf",
+					"OPPOSITE_SIDE",
+					{
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_5lvla_martyr_up"
+					}
+				],
+				"icon" : "nevermore/icons/bonuses/lvl5Bonus04",
+				"description" : "{Magic Destruction Aura}\nIncreases spell damage taken by nearby enemies by 25%."
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/5lvla_martyr_up.def",
-			"map" : "nevermore/creatures/adventure/5lvla_martyr_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/5lvla_martyr_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/5lvla_martyr_up.bmp",
+			"animation" : "nevermore/creatures/battle/5lvla_eidolon_up.def",
+			"map" : "nevermore/creatures/adventure/5lvla_eidolon_up_map.def",
+			"iconSmall" : "nevermore/creatures/icon/5lvla_eidolon_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/5lvla_eidolon_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -62,13 +72,11 @@
 			}
 		},
 		"sound" : {
-			"attack" : "nevermore/LVL5AATTK.wav",
-			"defend" : "nevermore/LVL3DFND.wav",
-			"killed" : "nevermore/LVL5AKILL.wav",
-			"wince" : "nevermore/LVL5AWNCE.wav",
-			"shoot" : "nevermore/LVL5AMAGIC.wav",
-			"startMoving" : "nevermore/LVL5AEXT.wav",
-			"endMoving" : "nevermore/LVL5AFIN.wav"
+			"attack": "PSYCATTK.wav",
+			"defend": "PSYCDFND.wav",
+			"killed": "PSYCKILL.wav",
+			"move": "PSYCMOVE.wav",
+			"wince": "PSYCWNCE.wav"
 		}
 	}
 }

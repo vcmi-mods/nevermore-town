@@ -45,7 +45,7 @@
 			"sawmill" : {
 				"templates" : {
 					"darkDimensionLandMines03" : {
-						"animation" : "DarkDimensionLand/special/mines/MWood",
+						"animation" : "AVMsawl0",
 						"mask" : [
 							"VVVVV",
 							"VVBBB",

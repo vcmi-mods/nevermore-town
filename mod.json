@@ -1,9 +1,9 @@
 {
-	"name" : "Nevermore-town",
-	"description" : "The city of Nevermore",
-	"author" : "Vovan1698",
-	"contact" : "discord: Vovan1698",
-	"version" : "1.1.1",
+	"name" : "Rift-town",
+	"description" : "The new city of Rift, now the name has been changed as Rift. That's the remade from HotA's cut concept Limit/Asylum. ",
+	"author" : "Vovan1698, Ben Yan",
+	"contact" : "discord: Vovan1698, benyan9110@gmail.com",
+	"version" : "1.2.0",
 	"modType" : "Town",
 	"depends" : [
 		"hota.interference"
@@ -12,6 +12,9 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"1.2.0" : [
+			"lua update"
+		],
 		"1.1.1" : [
 			"Dark Dimension terrain is not longer mod submod (may break saves)"
 		],
@@ -23,25 +26,19 @@
 			"Initial release"
 		]
 	},
-	"french" : {
-		"name" : "Jamais Plus",
-		"description" : "La ville « Jamais Plus », créée à partir des travaux de la hota-crew.",
-		"translations" : [
-			"translation/nevermore/french.json"
-		]
-	},
 	"russian" : {
 		"name" : "Предел",
 		"description" : "Новый город Предел, созданный по наработкам hota-crew.",
 		"translations" : [
-			"translation/nevermore/russian.json"
+			"translations/nevermore/russian.json"
 		]
 	},
-	"polish" : {
-		"name" : "Rubież",
-		"description" : "Nowe miasto Rubież, stworzone na podstawie pracy hota-crew.",
+	"chinese" : {
+		"name" : "裂隙 （Rift）",
+		"description" : "根据hota组的作品创建的新种族：裂隙。",
+		"skipValidation" : true,
 		"translations" : [
-			"translation/nevermore/polish.json"
+			"translations/nevermore/chinese.json"
 		]
 	},
 	"factions" : [
@@ -71,13 +68,31 @@
 		"config/nevermore/creatures/7lvl_protei_up.json",
 		"config/nevermore/creatures/cmd_entity.json",
 		"config/nevermore/creatures/4lvln_slime.json",
-		"config/nevermore/cadaver/cadaverCreature.json"
+		"config/nevermore/creatures/littleslime.json",
+		"config/nevermore/cadaver/cadaverCreature.json",
+		"config/nevermore/cadaver/mastermindCreature.json"
 	],
 	"artifacts" : [
-		"config/nevermore/cadaver/cadaverArtifact.json"
+		"config/nevermore/cadaver/cadaverArtifact.json",
+		"config/nevermore/cadaver/mastermindArtifact.json",
+		"config/nevermore/cadaver/darkKeeperArtifact.json"
+	],
+	"scripts" : [
+		"config/nevermore/skills/scripts.json",
+		"config/nevermore/skills/spiritualScriptBinding.json",
+		"config/nevermore/spells/howlScriptBinding.json",
+		"config/nevermore/spells/phantasmScriptBinding.json",
+		"config/nevermore/spells/paradoxicalShotsBindings.json",
+		"config/nevermore/heroes/specialties/specialtyClone.json"
 	],
 	"skills" : [
-		"config/nevermore/cadaver/artillery.json"
+		"config/nevermore/cadaver/artillery.json",
+		"config/nevermore/skills/spiritualSkill.json"
+	],
+	"bonuses" : [
+		"config/nevermore/skills/spiritualLevelCounter.json",
+		"config/nevermore/spells/paradoxicalShotsBonus.json",
+		"config/nevermore/heroes/specialties/specialtyCloneTrait.json"
 	],
 	"heroClasses" : [
 		"config/nevermore/classes/illusionist.json",
@@ -85,11 +100,16 @@
 	],
 	"spells" : [
 		"config/nevermore/spells/n_Explosion.json",
+		"config/nevermore/spells/n_AcidSpit.json",
 		"config/nevermore/spells/n_PsychicBlow.json",
 		"config/nevermore/spells/n_PsychicBlowUp.json",
+		"config/nevermore/spells/n_RewindDark.json",
 		"config/nevermore/spells/n_Scream.json",
 		"config/nevermore/spells/n_DeathSight",
-		"config/nevermore/spells/n_Curse"
+		"config/nevermore/spells/n_mindControl",
+		"config/nevermore/spells/n_Curse",
+		"config/nevermore/spells/summonSlime",
+		"config/nevermore/spells/slimeMelt"
 	],
 	"heroes" : [
 		"config/nevermore/heroes/absorber.json",
@@ -127,6 +147,7 @@
 		"config/DarkDimensionLand/decorations/fracture.json",
 		"config/DarkDimensionLand/decorations/hole.json",
 		"config/DarkDimensionLand/decorations/monsters.json",
+		"config/DarkDimensionLand/decorations/fire.json",
 		"config/DarkDimensionLand/decorations/mountains.json",
 		"config/DarkDimensionLand/decorations/rock.json",
 		"config/DarkDimensionLand/decorations/stone.json",
@@ -138,6 +159,7 @@
 		"config/DarkDimensionLand/objects/signs.json",
 		"config/DarkDimensionLand/objects/tavern.json",
 		"config/DarkDimensionLand/objects/treeOfKnowledge.json",
+		"config/DarkDimensionLand/objects/dragonUtopia.json",
 		"config/DarkDimensionLand/objects/deltas.json",
 		"config/DarkDimensionLand/special/obelisk.json",
 		"config/DarkDimensionLand/special/mines.json"

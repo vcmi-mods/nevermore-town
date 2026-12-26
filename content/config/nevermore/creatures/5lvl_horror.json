@@ -11,7 +11,7 @@
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 380
+			"gold" : 450
 		},
 		"fightValue" : 700,
 		"aiValue" : 530,
@@ -19,7 +19,7 @@
 		"attack" : 11,
 		"defense" : 13,
 		"hitPoints" : 50,
-		"speed" : 3,
+		"speed" : 4,
 		"damage" : {
 			"min" : 10,
 			"max" : 15
@@ -31,45 +31,60 @@
 		},
 		"doubleWide" : true,
 		"abilities" : {
-			"fearful" : {
-				"type" : "NONE",
+			"decayedAura1" : {
+				"type" : "MORALE",
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"propagationBonus" : {
-					"type" : "FEARFUL",
-					"valueType" : "ADDITIVE_VALUE",
-					"description" : "Has ${val}% chance to skip its turn.",
-					"val" : 10
-				},
-				"description" : "Induces fear in enemy units",
-				"icon" : "nevermore/icons/bonuses/e_fear",
+				"val" : -1,
 				"limiters" : [
+					"allOf",
 					"OPPOSITE_SIDE",
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "LIVING"
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_5lvl_horror"
 					}
-				]
+				],
+				"icon" : "nevermore/icons/bonuses/lvl5Bonus01",
+				"description" : "{Corrosion Aura}\nReduces the Attack and Defense of nearby enemies by 2, and their Morale by 1."
 			},
-			"fearless" : {
-				"type" : "NONE",
+			"decayedAura2" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "primarySkill.attack",
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"propagationBonus" : {
-					"type" : "FEARFUL",
-					"valueType" : "AT_MOST",
-					"description" : "PLACEHOLDER"
-				},
-				"description" : "immunity to fear",
-				"icon" : "nevermore/icons/bonuses/e_fearl"
+				"val" : -2,
+				"limiters" : [
+					"allOf",
+					"OPPOSITE_SIDE",
+					{
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_5lvl_horror"
+					}
+				],
+				"hidden": true
+			},
+			"decayedAura3" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "primarySkill.defence",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"val" : -2,
+				"limiters" : [
+					"allOf",
+					"OPPOSITE_SIDE",
+					{
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_5lvl_horror"
+					}
+				],
+				"hidden": true
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/5lvl_horror.def",
 			"map" : "nevermore/creatures/adventure/5lvl_horror_map.def",
-			"iconSmall" : "nevermore/creatures/icon/5lvl_horror_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/5lvl_horror.bmp",
+			"iconSmall" : "nevermore/creatures/icon/5lvl_horror_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/5lvl_horror.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1.4,

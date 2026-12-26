@@ -8,13 +8,13 @@
 		"slot" : "MACH1",
 		"value" : 3500,
 		"text" : {
-			"name" : "Cadaver",
-			"description" : "{Cadaver}\r\n\r\nUse this power to destroy fortifications and enemy armies.",
-			"event" : "You are lucky enough to be the owner of a soulless mass of flesh and bones that brings destruction."
+			"name" : "Psionic  Mortar",
+			"description" : "{Psionic Mortar}\r\n\r\nAllow hero to use Psionic Mortar to attack enemies on the battlefield.",
+			"event" : "You are lucky to have discovered the Psionic Mortar."
 		},
 		"graphics" : {
-			"image" : "nevermore/cadaver/Cadaver_icon.bmp",
-			"scenarioBonus" : "nevermore/cadaver/CadaverLarge.bmp",
+			"image" : "nevermore/cadaver/Cadaver_icon.png",
+			"scenarioBonus" : "nevermore/cadaver/CadaverLarge.png",
 			"map" : "nevermore/cadaver/cadaverA.def"
 		}
 	}

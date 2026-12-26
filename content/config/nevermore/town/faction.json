@@ -1,11 +1,10 @@
 {
 	"nevermore" : {
-		"name" : "Nevermore",
+		"name" : "Rift",
+		"description": "{Rift}\nRifts are malevolent forces that exist within warped space. Utilizing crystal shards of Escaton, they enter the realm of Jadame through portals that tear open the very air. It is said that the town of Asylum serves as a conduit for these rifts; however, they are also capable of manifesting directly into reality by rending the fabric of space itself. It appears that only the protective barrier of the Void Dome is sufficient to halt their incursions.",
 		"alignment" : "evil",
 		"boat" : "boatFortress",
-		"nativeTerrain" : [
-			"darkdimensionLand"
-		],
+		"nativeTerrain" : ["darkdimensionLand"],
 		"creatureBackground" : {
 			"120px" : "nevermore/creaturebg120px",
 			"130px" : "nevermore/creaturebg130px"
@@ -71,7 +70,7 @@
 				}
 			},
 			"musicTheme" : [
-				"music/factions/nevermore/NevermoreTown"
+				"music/factions/nevermore/riftTheme"
 			],
 			"creatures" : [
 				[
@@ -114,10 +113,15 @@
 				"Shadmor",
 				"Gargas",
 				"Zvad",
-				"Nevinal ",
+				"Nevinal",
 				"Illya",
 				"Morgad",
-				"Ensara"
+				"Ensara",
+				"Abyssinia",
+				"Nevermore",
+				"Darkglen",
+				"Trinity",
+				"Oneiromance"
 			],
 			"hallBackground" : "nevermore/town/hall",
 			"hallSlots" : [
@@ -158,6 +162,9 @@
 				[
 					[
 						"special2"
+					],
+					[
+						"special3"
 					],
 					[
 						"horde6"
@@ -208,22 +215,22 @@
 			"icons" : {
 				"fort" : {
 					"built" : {
-						"large" : "nevermore/icons/fortbuildedlarge.bmp",
-						"small" : "nevermore/icons/fortbuildedsmall.bmp"
+						"large" : "nevermore/icons/fortbuildedlarge.png",
+						"small" : "nevermore/icons/fortbuildedsmall.png"
 					},
 					"normal" : {
-						"large" : "nevermore/icons/fortlarge.bmp",
-						"small" : "nevermore/icons/fortsmall.bmp"
+						"large" : "nevermore/icons/fortlarge.png",
+						"small" : "nevermore/icons/fortsmall.png"
 					}
 				},
 				"village" : {
 					"built" : {
-						"large" : "nevermore/icons/hallbuildedlarge.bmp",
-						"small" : "nevermore/icons/hallbuildedsmall.bmp"
+						"large" : "nevermore/icons/hallbuildedlarge.png",
+						"small" : "nevermore/icons/hallbuildedsmall.png"
 					},
 					"normal" : {
-						"large" : "nevermore/icons/halllarge.bmp",
-						"small" : "nevermore/icons/hallsmall.bmp"
+						"large" : "nevermore/icons/halllarge.png",
+						"small" : "nevermore/icons/hallsmall.png"
 					}
 				}
 			},
@@ -249,7 +256,7 @@
 				"planeswalker" : 3,
 				"elementalist" : 4
 			},
-			"tavernVideo" : "TAVERN.BIK",
+			"tavernVideo" : "riftTavern.BIK",
 			"townBackground" : "nevermore/town/background",
 			"guildBackground" : "TPMAGE.bmp"
 		}

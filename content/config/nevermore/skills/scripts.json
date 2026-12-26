@@ -1,0 +1,46 @@
+{
+    "riftEventBonus": {
+        "implements": "battleEvent",
+        "script": "combat/eventBonus",
+        "patches": [],
+        "priority": 0,
+        "schema": {
+            "required": ["event", "effect"],
+            "properties": {
+                "event": {
+                    "type": "string"
+                },
+                "onlyAlive": {
+                    "type": "boolean"
+                },
+                "allowCounter": {
+                    "type": "boolean"
+                },
+                "effect": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "action": {
+                                "type": "string"
+                            },
+                            "targetEnemy": {
+                                "type": "boolean"
+                            },
+                            "cumulative": {
+                                "type": "boolean"
+                            },
+                            "bonus": {
+                                "type": "object"
+                            }
+                        },
+                        "required": ["action", "bonus"],
+                        "additionalProperties": false
+                    }
+                }
+            },
+            "additionalProperties": false
+        },
+        "description": ""
+    }
+}
