@@ -1,6 +1,8 @@
 {
 	"nn05_morglin" : {
-		"compatibilityIdentifiers" : [ "nn_morglin" ],
+		"compatibilityIdentifiers" : [
+			"nn_morglin"
+		],
 		"class" : "nn_madman",
 		"female" : false,
 		"images" : {
@@ -49,6 +51,6 @@
 		},
 		"specialty" : {
 			"creature" : "n_2lvl_screamer"
-		},
+		}
 	}
 }

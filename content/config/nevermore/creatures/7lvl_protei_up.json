@@ -49,13 +49,16 @@
 			},
 			"twoHex" : {
 				"type" : "TWO_HEX_ATTACK_BREATH",
-				"icon": "nevermore/icons/bonuses/lvl7Bonus02",
+				"icon" : "nevermore/icons/bonuses/lvl7Bonus02",
 				"description" : "{Piercing Attack}\nPerform a piercing attack (2 hexes)."
 			},
 			"longWeapon" : {
 				"type" : "LONG_WEAPON"
 			},
-			"expertSlayer" : { "type" : "KING", "val": 3 }
+			"expertSlayer" : {
+				"type" : "KING",
+				"val" : 3
+			}
 		},
 		"hasDoubleWeek" : false,
 		"graphics" : {

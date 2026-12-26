@@ -19,7 +19,12 @@
 		"targetType" : "CREATURE",
 
 		"animation" : {
-			"hit" : [ {"defName" : "nevermore/spells/sunShot.def", "transparency" : 0.7} ]
+			"hit" : [
+				{
+					"defName" : "nevermore/spells/sunShot.def",
+					"transparency" : 0.7
+				}
+			]
 		},
 		"sounds" : {
 			"cast" : "nevermore/sunshot.wav"

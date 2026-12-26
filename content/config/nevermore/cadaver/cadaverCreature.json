@@ -72,22 +72,24 @@
 			"shooter" : {
 				"type" : "SHOOTER"
 			},
-			"siegeMachine" :
-			{
+			"siegeMachine" : {
 				"type" : "CATAPULT",
 				"subtype" : "spell.n_PsychicBlowUp"
 			},
-			"cpuControlled" :
-			{
+			"cpuControlled" : {
 				"type" : "CPU_CONTROLLED",
-				"hidden": true
+				"hidden" : true
 			},
-			"heroAttackDamage" : { "type" : "BATTLE_EVENT_TRIGGER", "subtype" : "ballistaDamage", "val" : 1 },
+			"heroAttackDamage" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "ballistaDamage",
+				"val" : 1
+			},
 			"Emp" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.n_PsychicBlowUp",
-				"icon": "nevermore/icons/bonuses/lvl6Bonus2",
-				"description" : "{Psionic Blast}\nDeals ranged area-of-effect damage to enemies and will not cause friendly fire.",
+				"icon" : "nevermore/icons/bonuses/lvl6Bonus2",
+				"description" : "{Psionic Blast}\nDeals ranged area-of-effect damage to enemies and will not cause friendly fire."
 			},
 			"noRetaliation" : {
 				"type" : "NO_RETALIATION",

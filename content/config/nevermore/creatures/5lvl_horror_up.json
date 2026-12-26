@@ -58,7 +58,7 @@
 						"creature" : "n_5lvl_horror_up"
 					}
 				],
-				"hidden": true
+				"hidden" : true
 			},
 			"decayedAura3" : {
 				"type" : "PRIMARY_SKILL",
@@ -74,60 +74,57 @@
 						"creature" : "n_5lvl_horror_up"
 					}
 				],
-				"hidden": true
+				"hidden" : true
 			},
-			"castDevour" :
-			{
+			"castDevour" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.summonSlime",
 				"val" : 1,
 				"icon" : "nevermore/icons/bonuses/lvl5Bonus02",
 				"description" : "{Devour}\nCan destroy any corpse on the battlefield to gain projectiles."
 			},
-			"battleEvent": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "riftEventBonus",
-				"addInfo": {
-					"event": "onUnitSpellcast",
-					"effect": [
+			"battleEvent" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "riftEventBonus",
+				"addInfo" : {
+					"event" : "onUnitSpellcast",
+					"effect" : [
 						{
-							"action": "bonus",
-							"targetEnemy": false,
-							"cumulative": false,
-							"bonus": {
-								"type": "SHOOTER",
-								"duration": "ONE_BATTLE"
+							"action" : "bonus",
+							"targetEnemy" : false,
+							"cumulative" : false,
+							"bonus" : {
+								"type" : "SHOOTER",
+								"duration" : "ONE_BATTLE"
 							}
 						},
 						{
-							"action": "bonus",
-							"targetEnemy": false,
-							"cumulative": true,
-							"bonus": {
-								"type": "SHOTS",
-								"val": 3,
-								"valueType": "ADDITIVE_VALUE",
-								"duration": "ONE_BATTLE"
+							"action" : "bonus",
+							"targetEnemy" : false,
+							"cumulative" : true,
+							"bonus" : {
+								"type" : "SHOTS",
+								"val" : 3,
+								"valueType" : "ADDITIVE_VALUE",
+								"duration" : "ONE_BATTLE"
 							}
 						}
 					]
 				},
-				"hidden": true
+				"hidden" : true
 			},
-			"castsCount" :
-			{
+			"castsCount" : {
 				"type" : "CASTS",
 				"val" : 50
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY",
-				"hidden": true
+				"hidden" : true
 			},
 			"acidSpit" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.n_AcidSpit",
-				"hidden": true
+				"hidden" : true
 			}
 		},
 		"graphics" : {
@@ -159,7 +156,7 @@
 					45,
 					90
 				]
-			},
+			}
 		},
 		"sound" : {
 			"attack" : "nevermore/LVL5ATTK.wav",

@@ -4,8 +4,7 @@
 		"script" : "combat/spiritual.lua",
 		"patches" : [],
 		"schema" : {
-			"properties" : {
-			},
+			"properties" : {},
 			"additionalProperties" : false
 		},
 		"priority" : 500,

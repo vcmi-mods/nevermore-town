@@ -1,6 +1,8 @@
 {
 	"nn08_whisper" : {
-		"compatibilityIdentifiers" : [ "nn_whisper" ],
+		"compatibilityIdentifiers" : [
+			"nn_whisper"
+		],
 		"class" : "nn_madman",
 		"female" : false,
 		"images" : {

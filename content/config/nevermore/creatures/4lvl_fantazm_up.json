@@ -37,7 +37,7 @@
 				"val" : 50,
 				"icon" : "nevermore/icons/bonuses/lvl4Bonus",
 				"description" : "{Intimidate}\n50% chance to knock the enemy back upon attacking."
-				}
+			}
 		},
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/4lvl_fantazm_up.def",

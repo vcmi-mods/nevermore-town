@@ -1,174 +1,166 @@
 {
-	"n_mindControl":
-	{
-		"type": "ability", 
-		"name": "Mind Control",
-		"school":
-		{
-			"air": true,
-			"earth": false,
-			"fire": false,
-			"water": false
+	"n_mindControl" : {
+		"type" : "ability",
+		"name" : "Mind Control",
+		"school" : {
+			"air" : true,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 5,
-		"power": 10,
-		"defaultGainChance": 12, 
-		"gainChance":
-		{
-		},
- 
-		"animation":{
-			"affect":["C10SPA0"]
-		},
- 
-		"flags" : {"negative": true},
- 
-		"targetCondition" : {
-			"allOf" : {},
-			"anyOf" : {},			
-			"noneOf" : {
-				"bonus.MIND_IMMUNITY": "normal",
-				"bonus.NON_LIVING": "normal",
-				"bonus.MECHANICAL" : "normal",
-				"bonus.UNDEAD": "normal",
-				"bonus.HYPNOTIZED": "absolute",
-				"bonus.SIEGE_WEAPON" : "absolute"
-			}
-	},	
- 
-		"graphics":
-		{
-			
-			"iconEffect": "nevermore/spells/mastermindEffect",
+		"level" : 5,
+		"power" : 10,
+		"defaultGainChance" : 12,
+		"gainChance" : {},
+
+		"animation" : {
+			"affect" : [
+				"C10SPA0"
+			]
 		},
 
-		"sounds":
-		{
-			"cast":"HYPNOTIZ"
+		"flags" : {
+			"negative" : true
 		},
-		"targetType": "CREATURE",
- 
-		"levels":
-		{
-			"base":
-			{
-				"power": 10,
-				"range": "0",
-				"targetModifier":
-				{
-					"smart": true
+
+		"targetCondition" : {
+			"allOf" : {},
+			"anyOf" : {},
+			"noneOf" : {
+				"bonus.MIND_IMMUNITY" : "normal",
+				"bonus.NON_LIVING" : "normal",
+				"bonus.MECHANICAL" : "normal",
+				"bonus.UNDEAD" : "normal",
+				"bonus.HYPNOTIZED" : "absolute",
+				"bonus.SIEGE_WEAPON" : "absolute"
+			}
+		},
+
+		"graphics" : {
+			"iconEffect" : "nevermore/spells/mastermindEffect"
+		},
+
+		"sounds" : {
+			"cast" : "HYPNOTIZ"
+		},
+		"targetType" : "CREATURE",
+
+		"levels" : {
+			"base" : {
+				"power" : 10,
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
 				}
 			},
-			"none":
-			{
-				"description": "{Mind Control}\n\nPlaces an enemy unit under your control for 2 turns and reduces its speed by 50%. This effect ends if the unit is attacked.\n",
-	 
-				"cost": 30,
-	 
-				"battleEffects":
-				{
-					"mastermind":
-					{
-						"type": "timed",
-						"bonus":
-						{
-							"hypnotized":
-							{
-								"type": "HYPNOTIZED",
-								"duration": ["UNTIL_BEING_ATTACKED","N_TURNS"],
-								"turns": 2
+			"none" : {
+				"description" : "{Mind Control}\n\nPlaces an enemy unit under your control for 2 turns and reduces its speed by 50%. This effect ends if the unit is attacked.\n",
+
+				"cost" : 30,
+
+				"battleEffects" : {
+					"mastermind" : {
+						"type" : "timed",
+						"bonus" : {
+							"hypnotized" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 2
 							},
-							"speed":
-							{
-								"type": "STACKS_SPEED",
+							"speed" : {
+								"type" : "STACKS_SPEED",
 								"valueType" : "PERCENT_TO_ALL",
-								"val": -50,
-								"duration": ["UNTIL_BEING_ATTACKED","N_TURNS"],
-								"turns": 2
+								"val" : -50,
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 2
 							}
 						}
 					}
 				}
 			},
-			"basic":
-			{
-				"description": "{Mind Control}\n\nPlaces an enemy unit under your control for 2 turns and reduces its speed by 50%. This effect ends if the unit is attacked.\n",				
-				"cost": 25,
-	 
-				"battleEffects":
-				{
-					"mastermind":
-					{
-						"type": "timed",
-						"bonus":
-						{
-							"hypnotized":
-							{
-								"type": "HYPNOTIZED",
-								"duration": ["UNTIL_BEING_ATTACKED","N_TURNS"],
-								"turns": 2
+			"basic" : {
+				"description" : "{Mind Control}\n\nPlaces an enemy unit under your control for 2 turns and reduces its speed by 50%. This effect ends if the unit is attacked.\n",
+				"cost" : 25,
+
+				"battleEffects" : {
+					"mastermind" : {
+						"type" : "timed",
+						"bonus" : {
+							"hypnotized" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 2
 							},
-							"speed":
-							{
-								"type": "STACKS_SPEED",
+							"speed" : {
+								"type" : "STACKS_SPEED",
 								"valueType" : "PERCENT_TO_ALL",
-								"val": -50,
-								"duration": ["UNTIL_BEING_ATTACKED","N_TURNS"],
-								"turns": 2
+								"val" : -50,
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 2
 							}
 						}
 					}
 				}
 			},
-			"advanced":
-			{
-				"description": "{Advanced Mind Control}\n\nPlaces an enemy unit under your control for 2 turns and reduces its speed by 25%. This effect ends if the unit is attacked.\n",
-	 
-				"cost": 25,
-	 
-				"battleEffects":
-				{
-					"mastermind":
-					{
-						"type": "timed",
-						"bonus":
-						{
-							"hypnotized":
-							{
-								"type": "HYPNOTIZED",
-								"duration": ["UNTIL_BEING_ATTACKED","N_TURNS"],
-								"turns": 2
+			"advanced" : {
+				"description" : "{Advanced Mind Control}\n\nPlaces an enemy unit under your control for 2 turns and reduces its speed by 25%. This effect ends if the unit is attacked.\n",
+
+				"cost" : 25,
+
+				"battleEffects" : {
+					"mastermind" : {
+						"type" : "timed",
+						"bonus" : {
+							"hypnotized" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 2
 							},
-							"speed":
-							{
-								"type": "STACKS_SPEED",
+							"speed" : {
+								"type" : "STACKS_SPEED",
 								"valueType" : "PERCENT_TO_ALL",
-								"val": -25,
-								"duration": ["UNTIL_BEING_ATTACKED","N_TURNS"],
-								"turns": 2
+								"val" : -25,
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 2
 							}
 						}
 					}
 				}
 			},
-			"expert":
-			{
-				"description": "{Expert Mind Control}\n\nPlaces an enemy unit under your control for 3 turns. This effect ends if the unit is attacked.\n",
-	 
-				"cost": 25,
-	 
-				"battleEffects":
-				{
-					"mastermind":
-					{
-						"type": "timed",
-						"bonus":
-						{
-							"hypnotized":
-							{
-								"type": "HYPNOTIZED",
-								"duration": ["UNTIL_BEING_ATTACKED","N_TURNS"],
-								"turns": 3
+			"expert" : {
+				"description" : "{Expert Mind Control}\n\nPlaces an enemy unit under your control for 3 turns. This effect ends if the unit is attacked.\n",
+
+				"cost" : 25,
+
+				"battleEffects" : {
+					"mastermind" : {
+						"type" : "timed",
+						"bonus" : {
+							"hypnotized" : {
+								"type" : "HYPNOTIZED",
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 3
 							}
 						}
 					}
@@ -176,5 +168,4 @@
 			}
 		}
 	}
- 
 }

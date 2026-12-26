@@ -37,23 +37,22 @@
 		"hitPoints" : 40,
 		"level" : 4,
 		"sound" : {
-			"attack": "nevermore/CLAWATTK.wav",
-			"defend": "nevermore/CLAWDFND.wav",
-			"killed": "nevermore/CLAWKILL.wav",
-			"move": "nevermore/CLAWMOVE.wav",
-			"wince": "nevermore/CLAWWNCE.wav"
+			"attack" : "nevermore/CLAWATTK.wav",
+			"defend" : "nevermore/CLAWDFND.wav",
+			"killed" : "nevermore/CLAWKILL.wav",
+			"move" : "nevermore/CLAWMOVE.wav",
+			"wince" : "nevermore/CLAWWNCE.wav"
 		},
 		"speed" : 7,
 		"abilities" : {
 			"MindImmunity" : {
 				"type" : "MIND_IMMUNITY"
 			},
-			"castCurse" :
-			{
+			"castCurse" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.curse",
 				"val" : 50,
-				"icon" : "nevermore/icons/bonuses/curseattack",
+				"icon" : "nevermore/icons/bonuses/curseattack"
 			}
 		}
 	}

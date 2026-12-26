@@ -65,7 +65,7 @@
 			"sorcery" : 2,
 			"fireMagic" : 1,
 			"necromancy" : 0,
-			"spirituality": 6
+			"spirituality" : 6
 		},
 		"defaultTavern" : 5,
 		"tavern" : {

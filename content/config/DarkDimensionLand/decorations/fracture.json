@@ -7,9 +7,10 @@
 					"darkDimensionFaults1" : {
 						"animation" : "DarkDimensionLand/decorations/lakes/lake03",
 						"mask" : [
-							"VVVV","VBBB"
+							"VVVV",
+							"VBBB"
 						],
-						"zIndex": 100,
+						"zIndex" : 100,
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
@@ -21,7 +22,7 @@
 							"VBBBBB",
 							"VBBBBV"
 						],
-						"zIndex": 100,
+						"zIndex" : 100,
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
@@ -34,7 +35,7 @@
 							"BBBBB",
 							"BBBBB"
 						],
-						"zIndex": 100,
+						"zIndex" : 100,
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]

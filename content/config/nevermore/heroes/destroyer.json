@@ -1,6 +1,8 @@
 {
 	"nn02_deja_vu" : {
-		"compatibilityIdentifiers" : [ "nn_destroyer" ],
+		"compatibilityIdentifiers" : [
+			"nn_destroyer"
+		],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",

@@ -68,22 +68,20 @@
 			"warMachine" : {
 				"type" : "SIEGE_WEAPON"
 			},
-			"mastermind": 
-			{
-					"type": "SPELLCASTER",
-					"subtype": "n_mindControl",
-					"val": 0,
-					"icon": "nevermore/icons/bonuses/lvl6Bonus3",
-					"description" : "{Mind Control}\nMind-control spells can be used on enemies and can be enhanced by Spirituality.",
+			"mastermind" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "n_mindControl",
+				"val" : 0,
+				"icon" : "nevermore/icons/bonuses/lvl6Bonus3",
+				"description" : "{Mind Control}\nMind-control spells can be used on enemies and can be enhanced by Spirituality."
 			},
-			"mastermindCast": {
-				"type": "CASTS",
-				"val": 1,
-				},
-				"cpuControlled" :
-			{
+			"mastermindCast" : {
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"cpuControlled" : {
 				"type" : "CPU_CONTROLLED",
-				"hidden": true
+				"hidden" : true
 			},
 			"noRetaliation" : {
 				"type" : "NO_RETALIATION",

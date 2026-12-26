@@ -42,14 +42,13 @@
 			"noDistancePenalty" : {
 				"type" : "NO_DISTANCE_PENALTY"
 			},
-			"noWallPenalty" :
-			{
+			"noWallPenalty" : {
 				"type" : "NO_WALL_PENALTY"
 			},
 			"Emp" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.n_PsychicBlow",
-				"hidden": true
+				"hidden" : true
 			},
 			"drainsMana" : {
 				"type" : "MANA_DRAIN",

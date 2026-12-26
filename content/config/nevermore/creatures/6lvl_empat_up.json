@@ -38,20 +38,19 @@
 			},
 			"paradoxicalShots" : {
 				"type" : "PARADOXICAL_SHOTS",
-				"hidden": true
+				"hidden" : true
 			},
 			"noDistancePenalty" : {
 				"type" : "NO_DISTANCE_PENALTY"
 			},
-			"noWallPenalty" :
-			{
+			"noWallPenalty" : {
 				"type" : "NO_WALL_PENALTY"
 			},
 			"Emp" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.n_PsychicBlow",
-				"icon": "nevermore/icons/bonuses/lvl6Bonus",
-				"description" : "{Paradoxical Shot}\nDeals +10% damage for every square beyond the first 4 squares to the target when shooting.",
+				"icon" : "nevermore/icons/bonuses/lvl6Bonus",
+				"description" : "{Paradoxical Shot}\nDeals +10% damage for every square beyond the first 4 squares to the target when shooting."
 			},
 			"drainsMana" : {
 				"type" : "MANA_DRAIN",

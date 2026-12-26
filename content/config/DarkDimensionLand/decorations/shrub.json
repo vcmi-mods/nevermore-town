@@ -6,7 +6,8 @@
 					"darkDimensionSHR1" : {
 						"animation" : "DarkDimensionLand/decorations/shrub/aFlower01",
 						"mask" : [
-							"VV","VB"
+							"VV",
+							"VB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -24,7 +25,8 @@
 					"darkDimensionSHR4" : {
 						"animation" : "DarkDimensionLand/decorations/shrub/aFlower03",
 						"mask" : [
-							"VVV","VBB"
+							"VVV",
+							"VBB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -33,7 +35,8 @@
 					"darkDimensionSHR5" : {
 						"animation" : "DarkDimensionLand/decorations/shrub/aFlower04",
 						"mask" : [
-							"VVV","VBB"
+							"VVV",
+							"VBB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -60,7 +63,8 @@
 					"darkDimensionSHR9" : {
 						"animation" : "DarkDimensionLand/decorations/shrub/aFlower07",
 						"mask" : [
-							"VVVV","VBBB"
+							"VVVV",
+							"VBBB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -127,7 +131,8 @@
 					"darkDimensionSHR10" : {
 						"animation" : "DarkDimensionLand/decorations/shrub/spawn01",
 						"mask" : [
-							"VV","BB"
+							"VV",
+							"BB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -136,7 +141,8 @@
 					"darkDimensionSHR11" : {
 						"animation" : "DarkDimensionLand/decorations/shrub/spawn02",
 						"mask" : [
-							"VVV","VBB"
+							"VVV",
+							"VBB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -145,7 +151,8 @@
 					"darkDimensionSHR12" : {
 						"animation" : "DarkDimensionLand/decorations/shrub/spawn03",
 						"mask" : [
-							"VVV","BBB"
+							"VVV",
+							"BBB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"

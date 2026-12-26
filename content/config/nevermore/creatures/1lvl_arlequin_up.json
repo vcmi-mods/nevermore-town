@@ -40,10 +40,9 @@
 			"Grenade" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.n_missieBomb",
-				"hidden": true
+				"hidden" : true
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
 			}
 		},

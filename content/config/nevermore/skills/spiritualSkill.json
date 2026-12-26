@@ -37,24 +37,24 @@
 						}
 					]
 				},
-				"mastermindExtra": {
-					"type": "SPELLCASTER",
-					"subtype": "n_mindControl",
-					"val": 1,
-					"limiters": [
+				"mastermindExtra" : {
+					"type" : "SPELLCASTER",
+					"subtype" : "n_mindControl",
+					"val" : 1,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				},
-				"mastermindCasts": {
-					"type": "CASTS",
-					"val": 1,
-					"limiters": [
+				"mastermindCasts" : {
+					"type" : "CASTS",
+					"val" : 1,
+					"limiters" : [
 						{
-						"type": "CREATURE_TYPE_LIMITER",
-						"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				},
@@ -63,7 +63,7 @@
 					"type" : "MANUAL_CONTROL",
 					"val" : 100,
 					"valueType" : "BASE_NUMBER"
-				},
+				}
 			}
 		},
 		"basic" : {
@@ -76,38 +76,38 @@
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel1",
 					"val" : 3,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel2" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel2",
 					"val" : 2,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel3" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel3",
 					"val" : 1,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
-				"mastermindExtra": {
-					"type": "SPELLCASTER",
-					"subtype": "n_mindControl",
-					"val": 1,
-					"limiters": [
+				"mastermindExtra" : {
+					"type" : "SPELLCASTER",
+					"subtype" : "n_mindControl",
+					"val" : 1,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				},
-				"mastermindCasts": {
-					"type": "CASTS",
-					"val": 1,
-					"limiters": [
+				"mastermindCasts" : {
+					"type" : "CASTS",
+					"val" : 1,
+					"limiters" : [
 						{
-						"type": "CREATURE_TYPE_LIMITER",
-						"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				}
@@ -129,44 +129,44 @@
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel1",
 					"val" : 4,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel2" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel2",
 					"val" : 3,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel3" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel3",
 					"val" : 2,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel4" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel4",
 					"val" : 1,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
-				"mastermindExtra": {
-					"type": "SPELLCASTER",
-					"subtype": "n_mindControl",
-					"val": 2,
-					"limiters": [
+				"mastermindExtra" : {
+					"type" : "SPELLCASTER",
+					"subtype" : "n_mindControl",
+					"val" : 2,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				},
-				"mastermindCasts": {
-					"type": "CASTS",
-					"val": 2,
-					"limiters": [
+				"mastermindCasts" : {
+					"type" : "CASTS",
+					"val" : 2,
+					"limiters" : [
 						{
-						"type": "CREATURE_TYPE_LIMITER",
-						"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				}
@@ -188,50 +188,50 @@
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel1",
 					"val" : 5,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel2" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel2",
 					"val" : 4,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel3" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel3",
 					"val" : 3,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel4" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel4",
 					"val" : 2,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
 				"creatureLevel5" : {
 					"type" : "CREATURE_GROWTH",
 					"subtype" : "creatureLevel5",
 					"val" : 1,
-					"propagator": "TOWN_AND_VISITOR"
+					"propagator" : "TOWN_AND_VISITOR"
 				},
-				"mastermindExtra": {
-					"type": "SPELLCASTER",
-					"subtype": "n_mindControl",
-					"val": 3,
-					"limiters": [
+				"mastermindExtra" : {
+					"type" : "SPELLCASTER",
+					"subtype" : "n_mindControl",
+					"val" : 3,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				},
-				"mastermindCasts": {
-					"type": "CASTS",
-					"val": 3,
-					"limiters": [
+				"mastermindCasts" : {
+					"type" : "CASTS",
+					"val" : 3,
+					"limiters" : [
 						{
-						"type": "CREATURE_TYPE_LIMITER",
-						"creature": "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					]
 				}

@@ -2,12 +2,18 @@
 	"core:canyon" : {
 		"types" : {
 			"object" : {
-			"templates" : {
+				"templates" : {
 					"darkDimensionCanyon01" : {
 						"animation" : "DarkDimensionLand/decorations/stone/crack01",
-						"mask" : [ "BBBB", "BBBB", "VBBB" ],
-						"allowedTerrains": [ "darkdimensionLand" ],
-						"zIndex": 100
+						"mask" : [
+							"BBBB",
+							"BBBB",
+							"VBBB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						],
+						"zIndex" : 100
 					}
 				}
 			}
@@ -16,37 +22,53 @@
 	"core:crater" : {
 		"types" : {
 			"object" : {
-			"templates" : {
+				"templates" : {
 					"darkDimensionCrater01" : {
 						"animation" : "DarkDimensionLand/decorations/stone/crack02",
-						"mask" : [ "BB" ],
-						"allowedTerrains": [ "darkdimensionLand" ],
-						"zIndex": 100
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						],
+						"zIndex" : 100
 					},
 					"darkDimensionCrater02" : {
 						"animation" : "DarkDimensionLand/decorations/stone/crack03",
-						"mask" : [ "BB" ],
-						"allowedTerrains": [ "darkdimensionLand" ],
-						"zIndex": 100
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						],
+						"zIndex" : 100
 					},
 					"darkDimensionCrater03" : {
 						"animation" : "DarkDimensionLand/decorations/stone/crack04",
-						"mask" : [ "VBB","BBB" ],
-						"allowedTerrains": [ "darkdimensionLand" ],
-						"zIndex": 100
+						"mask" : [
+							"VBB",
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						],
+						"zIndex" : 100
 					},
 					"darkDimensionCrater04" : {
 						"animation" : "DarkDimensionLand/decorations/stone/crack05",
-						"mask" : [ "BBV","BBB" ],
-						"allowedTerrains": [ "darkdimensionLand" ],
-						"zIndex": 100
+						"mask" : [
+							"BBV",
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						],
+						"zIndex" : 100
 					}
 				}
 			}
 		}
-	}
-,
-
+	},
 	"core:rock" : {
 		"types" : {
 			"darkDimensionStone" : {

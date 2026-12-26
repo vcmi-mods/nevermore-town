@@ -18,10 +18,9 @@
 			"map" : "nevermore/cadaver/mastermindA.def"
 		},
 		"fusedComponents" : true,
-		"components":
-		[
+		"components" : [
 			"pendantOfFreeWill",
 			"nn_art_cadaver"
-		],
+		]
 	}
 }

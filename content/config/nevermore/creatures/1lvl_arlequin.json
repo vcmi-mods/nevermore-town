@@ -43,7 +43,7 @@
 			"Grenade" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.n_missieBomb",
-				"hidden": true
+				"hidden" : true
 			}
 		},
 		"graphics" : {

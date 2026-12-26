@@ -66,9 +66,8 @@
 		}
 	},
 	"nevermore:nn14_spark" : {
-		"specialty": 
-		{
-			"spellScalingVal": 10
+		"specialty" : {
+			"spellScalingVal" : 10
 		},
 		"texts" : {
 			"specialty" : {

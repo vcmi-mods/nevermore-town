@@ -18,8 +18,8 @@
 					"propagator" : "ARMY",
 					"limiters" : [
 						{
-					"type" : "CREATURE_TYPE_LIMITER",
-					"creature" : "nn_cadaver"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_cadaver"
 						}
 					],
 					"valueType" : "INDEPENDENT_MIN"
@@ -36,8 +36,8 @@
 					"propagator" : "ARMY",
 					"limiters" : [
 						{
-					"type" : "CREATURE_TYPE_LIMITER",
-					"creature" : "nn_mastermind"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "nn_mastermind"
 						}
 					],
 					"valueType" : "INDEPENDENT_MIN"

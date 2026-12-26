@@ -3,59 +3,91 @@
 		"types" : {
 			"object" : {
 				"templates" : {
-					"drakland03": {
-						"animation": "AVLDEAD2",
-						"mask": ["VVVV", "VBBV", "VVBB"],
-						"allowedTerrains": [
-							"darkdimensionLand"
-						]
-					},		
-					"drakland04": {
-						"animation": "AVLDEAD3",
-						"mask": ["VVVV", "VVBB", "VBBV"],
-						"allowedTerrains": [
+					"drakland03" : {
+						"animation" : "AVLDEAD2",
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"VVBB"
+						],
+						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
-					"drakland05": {
-						"animation": "AVLDEAD4",
-						"mask": ["VVVV", "VBBV", "VVBB"],
-						"allowedTerrains": [
+					"drakland04" : {
+						"animation" : "AVLDEAD3",
+						"mask" : [
+							"VVVV",
+							"VVBB",
+							"VBBV"
+						],
+						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
-					"drakland06": {
-						"animation": "AVLDEAD5",
-						"mask": ["VVVV", "VVBB", "VBBV"],
-						"allowedTerrains": [
+					"drakland05" : {
+						"animation" : "AVLDEAD4",
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"VVBB"
+						],
+						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
-					"drakland07": {
-						"animation": "AVLDEAD7",
-						"mask": ["VVVV", "VVBB", "VBBB","VBBV"],
-						"allowedTerrains": [
+					"drakland06" : {
+						"animation" : "AVLDEAD5",
+						"mask" : [
+							"VVVV",
+							"VVBB",
+							"VBBV"
+						],
+						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
-					"drakland08": {
-						"animation": "AVLDEAD6",
-						"mask": ["VVVV", "VBBV", "VBBB","VVBB"],
-						"allowedTerrains": [
+					"drakland07" : {
+						"animation" : "AVLDEAD7",
+						"mask" : [
+							"VVVV",
+							"VVBB",
+							"VBBB",
+							"VBBV"
+						],
+						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
-					"drakland01": {
-						"animation": "AVLDEAD0",
-						"mask": ["VV", "VB"],
-						"allowedTerrains": [
+					"drakland08" : {
+						"animation" : "AVLDEAD6",
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"VBBB",
+							"VVBB"
+						],
+						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
-					"drakland02": {
-						"animation": "AVLDEAD1",
-						"mask": ["VV", "VB"],
-						"allowedTerrains": [
+					"drakland01" : {
+						"animation" : "AVLDEAD0",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						]
+					},
+					"drakland02" : {
+						"animation" : "AVLDEAD1",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					}

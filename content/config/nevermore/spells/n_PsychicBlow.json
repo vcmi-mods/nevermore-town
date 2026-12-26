@@ -19,7 +19,12 @@
 		"targetType" : "CREATURE",
 
 		"animation" : {
-			"affect":[{ "defName" : "nevermore/spells/magicEmp.def", "transparency" : 0.5}]
+			"affect" : [
+				{
+					"defName" : "nevermore/spells/magicEmp.def",
+					"transparency" : 0.5
+				}
+			]
 		},
 		"sounds" : {
 			"cast" : "nevermore/MEMP.wav"

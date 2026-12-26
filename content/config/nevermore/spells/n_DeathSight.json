@@ -28,7 +28,7 @@
 		},
 		"flags" : {
 			"damage" : true,
-			"nonMagical":true,
+			"nonMagical" : true,
 			"negative" : true
 		},
 		"targetCondition" : {

@@ -19,8 +19,9 @@
 			"map" : "nevermore/cadaver/darkkeeperMap.def"
 		},
 
-		"type" : [ "HERO" ],
+		"type" : [
+			"HERO"
+		],
 		"value" : 50000
 	}
 }
-

@@ -19,7 +19,12 @@
 		"targetType" : "CREATURE",
 
 		"animation" : {
-			"affect":[{ "defName" : "nevermore/spells/acid.def", "transparency" : 0.7}]
+			"affect" : [
+				{
+					"defName" : "nevermore/spells/acid.def",
+					"transparency" : 0.7
+				}
+			]
 		},
 		"sounds" : {
 			"cast" : "nevermore/acids2.wav"

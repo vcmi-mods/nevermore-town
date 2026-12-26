@@ -27,18 +27,15 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"nonLiving" : 
-			{
+			"nonLiving" : {
 				"type" : "NON_LIVING",
-				"icon": "nevermore/icons/bonuses/lvl5Bonus03",
-			    "description" : "{Elementals}\nThis creature belongs to Elementals.",
+				"icon" : "nevermore/icons/bonuses/lvl5Bonus03",
+				"description" : "{Elementals}\nThis creature belongs to Elementals."
 			},
-			"noRetaliate" :
-			{
+			"noRetaliate" : {
 				"type" : "BLOCKS_RETALIATION"
 			},
-			"attackAll" :
-			{
+			"attackAll" : {
 				"type" : "ATTACKS_ALL_ADJACENT"
 			},
 			"spellDamageIncreaseAura" : {
@@ -72,11 +69,11 @@
 			}
 		},
 		"sound" : {
-			"attack": "PSYCATTK.wav",
-			"defend": "PSYCDFND.wav",
-			"killed": "PSYCKILL.wav",
-			"move": "PSYCMOVE.wav",
-			"wince": "PSYCWNCE.wav"
+			"attack" : "PSYCATTK.wav",
+			"defend" : "PSYCDFND.wav",
+			"killed" : "PSYCKILL.wav",
+			"move" : "PSYCMOVE.wav",
+			"wince" : "PSYCWNCE.wav"
 		}
 	}
 }

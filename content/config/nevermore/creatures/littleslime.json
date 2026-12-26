@@ -26,23 +26,21 @@
 			"min" : 9
 		},
 		"abilities" : {
-			"noMorale": {
-				"type": "NO_MORALE"
+			"noMorale" : {
+				"type" : "NO_MORALE"
 			},
-			"ephemeral" :
-				{
-					"type" : "BATTLE_EVENT_TRIGGER",
-					"subtype" : "enchanted",
-					"addInfo" : {
-						"spell" : "slimeEphemeral",
-						"level" : 1
-					}
-				},
-				"blockRetaliation" :
-				{
-					"type" : "NOT_ACTIVE"
+			"ephemeral" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "slimeEphemeral",
+					"level" : 1
 				}
 			},
+			"blockRetaliation" : {
+				"type" : "NOT_ACTIVE"
+			}
+		},
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/littleslime.def",
 			"map" : "nevermore/creatures/adventure/5lvl_horror_map.def",

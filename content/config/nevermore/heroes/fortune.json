@@ -1,6 +1,8 @@
 {
 	"nn03_issac" : {
-		"compatibilityIdentifiers" : [ "nn_fortune" ],
+		"compatibilityIdentifiers" : [
+			"nn_fortune"
+		],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",

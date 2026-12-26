@@ -65,7 +65,7 @@
 			"leadership" : 1,
 			"navigation" : 0,
 			"necromancy" : 0,
-			"spirituality": 6
+			"spirituality" : 6
 		},
 		"defaultTavern" : 3,
 		"tavern" : {

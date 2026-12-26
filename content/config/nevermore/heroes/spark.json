@@ -1,6 +1,8 @@
 {
 	"nn14_spark" : {
-		"compatibilityIdentifiers" : [ "nn_Spark" ],
+		"compatibilityIdentifiers" : [
+			"nn_Spark"
+		],
 		"class" : "nn_illusionist",
 		"female" : true,
 
@@ -40,10 +42,9 @@
 				"skill" : "fireMagic"
 			}
 		],
-		"specialty": 
-		{
-			"spellScalingPercentage": "inferno",
-			"spellScalingVal": 3
+		"specialty" : {
+			"spellScalingPercentage" : "inferno",
+			"spellScalingVal" : 3
 		},
 
 		"texts" : {

@@ -1,10 +1,12 @@
 {
 	"nevermore" : {
 		"name" : "Rift",
-		"description": "{Rift}\nRifts are malevolent forces that exist within warped space. Utilizing crystal shards of Escaton, they enter the realm of Jadame through portals that tear open the very air. It is said that the town of Asylum serves as a conduit for these rifts; however, they are also capable of manifesting directly into reality by rending the fabric of space itself. It appears that only the protective barrier of the Void Dome is sufficient to halt their incursions.",
+		"description" : "{Rift}\nRifts are malevolent forces that exist within warped space. Utilizing crystal shards of Escaton, they enter the realm of Jadame through portals that tear open the very air. It is said that the town of Asylum serves as a conduit for these rifts; however, they are also capable of manifesting directly into reality by rending the fabric of space itself. It appears that only the protective barrier of the Void Dome is sufficient to halt their incursions.",
 		"alignment" : "evil",
 		"boat" : "boatFortress",
-		"nativeTerrain" : ["darkdimensionLand"],
+		"nativeTerrain" : [
+			"darkdimensionLand"
+		],
 		"creatureBackground" : {
 			"120px" : "nevermore/creaturebg120px",
 			"130px" : "nevermore/creaturebg130px"

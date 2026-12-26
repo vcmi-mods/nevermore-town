@@ -61,7 +61,7 @@
 						"creature" : "n_5lvl_horror"
 					}
 				],
-				"hidden": true
+				"hidden" : true
 			},
 			"decayedAura3" : {
 				"type" : "PRIMARY_SKILL",
@@ -77,7 +77,7 @@
 						"creature" : "n_5lvl_horror"
 					}
 				],
-				"hidden": true
+				"hidden" : true
 			}
 		},
 		"graphics" : {

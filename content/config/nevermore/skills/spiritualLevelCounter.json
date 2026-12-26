@@ -18,13 +18,13 @@
 			}
 		},
 		"valueDescriptions" : {
-			 "0" : "{Spirituality}\nUnits can gain the effects of Spirituality.",
-			 "1" : "{Spirituality}\nUnits gained the effects of Spirituality, +10% attack and defence.",
-            "2" : "{Spirituality}\nUnits gained the effects of Spirituality, +20% attack and defence.",
+			"0" : "{Spirituality}\nUnits can gain the effects of Spirituality.",
+			"1" : "{Spirituality}\nUnits gained the effects of Spirituality, +10% attack and defence.",
+			"2" : "{Spirituality}\nUnits gained the effects of Spirituality, +20% attack and defence.",
 			"3" : "{Spirituality}\nUnits gained the effects of Spirituality, +30% attack and defence.",
-            "4" : "{Spirituality}\nUnits gained the effects of Spirituality, +40% attack and defence.",
+			"4" : "{Spirituality}\nUnits gained the effects of Spirituality, +40% attack and defence.",
 			"5" : "{Spirituality}\nUnits gained the effects of Spirituality, +50% attack and defence.",
-            "6" : "{Spirituality}\nUnits gained the effects of Spirituality, +60% attack and defence."
+			"6" : "{Spirituality}\nUnits gained the effects of Spirituality, +60% attack and defence."
 		},
 		"creatureNature" : false
 	},

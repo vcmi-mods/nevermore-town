@@ -311,7 +311,7 @@
 							"propagator" : "GLOBAL_EFFECT",
 							"limiters" : [
 								{
-									"type": "CREATURE_FACTION_LIMITER",
+									"type" : "CREATURE_FACTION_LIMITER",
 									"faction" : "nevermore"
 								}
 							]
@@ -502,11 +502,21 @@
 					},
 					"description" : "The Tower of Grotesque can increase the Attack and Defense of Garrisoned heroes by 1.",
 					"name" : "Tower of Grotesque",
-					"bonuses": [
-						{ "type": "PRIMARY_SKILL", "subtype": "primarySkill.attack", "val": 1 },
-						{ "type": "PRIMARY_SKILL", "subtype": "primarySkill.defence", "val": 1 }
+					"bonuses" : [
+						{
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.attack",
+							"val" : 1
+						},
+						{
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.defence",
+							"val" : 1
+						}
 					],
-					"requires" : [ "fort" ]
+					"requires" : [
+						"fort"
+					]
 				},
 				"tavern" : {
 					"cost" : {

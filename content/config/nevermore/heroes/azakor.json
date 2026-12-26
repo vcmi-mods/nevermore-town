@@ -1,6 +1,8 @@
 {
 	"nn09_aphelia" : {
-		"compatibilityIdentifiers" : [ "nn_azakor" ],
+		"compatibilityIdentifiers" : [
+			"nn_azakor"
+		],
 		"class" : "nn_illusionist",
 		"female" : true,
 
@@ -20,7 +22,7 @@
 			"large" : "nevermore/heroes/Azakor/portLarge.png",
 			"small" : "nevermore/heroes/Azakor/portSmall.png"
 		},
-		
+
 		"spellbook" : [
 			"precision"
 		],

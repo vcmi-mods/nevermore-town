@@ -10,18 +10,21 @@
 		"targetType" : "NO_TARGET",
 		"targetCondition" : {},
 		"animation" : {
-			"affect":[{ "defName" : "nevermore/spells/magScream.def", "transparency" : 0.7}]
+			"affect" : [
+				{
+					"defName" : "nevermore/spells/magScream.def",
+					"transparency" : 0.7
+				}
+			]
 		},
-		"sounds" : {
-		},
+		"sounds" : {},
 		"flags" : {
 			"negative" : true,
 			"nonMagical" : true,
 			"special" : true
 		},
-		"graphics":
-		{
-			"iconEffect": "nevermore/spells/howl"
+		"graphics" : {
+			"iconEffect" : "nevermore/spells/howl"
 		},
 		"levels" : {
 			"base" : {
