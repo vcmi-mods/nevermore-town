@@ -1,47 +1,47 @@
 {
-	"nevermore:nn01_absorber" : {
+	"nevermore-town:nn01_absorber" : {
 		"texts" : {
 			"specialty" : {
 				"description" : "Increases the Speed of allied Horrors and Terrors by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
 			}
 		}
 	},
-	"nevermore:nn02_deja_vu" : {
+	"nevermore-town:nn02_deja_vu" : {
 		"texts" : {
 			"specialty" : {
 				"description" : "Increases the Speed of allied Fire Phantasms and Inferno Phantasms by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
 			}
 		}
 	},
-	"nevermore:nn05_morglin" : {
+	"nevermore-town:nn05_morglin" : {
 		"texts" : {
 			"specialty" : {
 				"description" : "Increases the Speed of allied Redcaps or Bloody Caps by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up)."
 			}
 		}
 	},
-	"nevermore:nn07_theodore" : {
+	"nevermore-town:nn07_theodore" : {
 		"texts" : {
 			"specialty" : {
 				"description" : "Increases the Speed of allied Star Eidolons and Night Eidolons by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
 			}
 		}
 	},
-	"nevermore:nn08_whisper" : {
+	"nevermore-town:nn08_whisper" : {
 		"texts" : {
 			"specialty" : {
 				"description" : "Increases the Speed of allied Screamers and Howlers by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up)."
 			}
 		}
 	},
-	"nevermore:nn09_aphelia" : {
+	"nevermore-town:nn09_aphelia" : {
 		"texts" : {
 			"specialty" : {
 				"description" : "Increases the Speed of allied Empaths and Psions by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
 			}
 		}
 	},
-	"nevermore:nn11_jack" : {
+	"nevermore-town:nn11_jack" : {
 		"specialty" : {
 			"stepSize" : 10
 		},
@@ -51,7 +51,7 @@
 			}
 		}
 	},
-	"nevermore:nn12_jenny" : {
+	"nevermore-town:nn12_jenny" : {
 		"specialty" : {
 			"bonuses" : {
 				"curse" : {
@@ -65,7 +65,7 @@
 			}
 		}
 	},
-	"nevermore:nn14_spark" : {
+	"nevermore-town:nn14_spark" : {
 		"specialty" : {
 			"spellScalingVal" : 10
 		},

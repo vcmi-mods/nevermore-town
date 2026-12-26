@@ -33,7 +33,7 @@
 			},
 			"knockback" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "nevermore:phantasmKnockback",
+				"subtype" : "nevermore-town:phantasmKnockback",
 				"val" : 50,
 				"icon" : "nevermore/icons/bonuses/lvl4Bonus",
 				"description" : "{Intimidate}\n50% chance to knock the enemy back upon attacking."
