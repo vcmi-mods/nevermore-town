@@ -1,0 +1,13 @@
+{
+	"howl" : {
+		"implements" : "spellEffect",
+		"script" : "combat/howl.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {}
+			},
+			"additionalProperties" : false
+		}
+	}
+}

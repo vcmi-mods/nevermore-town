@@ -1,19 +1,19 @@
 {
-	"nn_absorber" : {
+	"nn01_absorber" : {
 		"class" : "nn_madman",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Absorber/Absorber_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Absorber/Absorber_a.bmp",
-			"large" : "nevermore/heroes/Absorber/Absorber.bmp",
-			"small" : "nevermore/heroes/Absorber/Absorber_s.bmp"
+			"specialtySmall" : "nevermore/heroes/Absorber/skillS",
+			"specialtyLarge" : "nevermore/heroes/Absorber/skillL",
+			"large" : "nevermore/heroes/Absorber/portLarge.png",
+			"small" : "nevermore/heroes/Absorber/portSmall.png"
 		},
 
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
-				"min" : 9,
-				"max" : 15
+				"min" : 15,
+				"max" : 25
 			},
 			{
 				"creature" : "n_2lvl_screamer",
@@ -22,7 +22,7 @@
 			},
 			{
 				"creature" : "n_3lvl_arm",
-				"min" : 3,
+				"min" : 4,
 				"max" : 6
 			}
 		],
@@ -33,30 +33,20 @@
 			},
 			{
 				"level" : "basic",
-				"skill" : "leadership"
+				"skill" : "logistics"
 			}
 		],
 		"texts" : {
 			"name" : "Absorber",
 			"biography" : "The Absorber was one of the first inhabitants of the Dimensions-between-Dimensions to set foot on the land of Enroth. He was also one of the first to taste the pain and despair of the inhabitants of this land. Eventually, he became so sated that he had to periodically return to his home world and give his surplus energy to his fellows.",
 			"specialty" : {
-				"description" : "All enemies -1 morale during battle.",
+				"description" : "Increases the Speed of allied Horrors and Terrors by 1 and their Attack and Defense skills by 5% for every 5 levels.",
 				"tooltip" : "Bonus: -1 Morale",
-				"name" : "-1 Morale"
+				"name" : "Horrors"
 			}
 		},
 		"specialty" : {
-			"bonuses" : {
-				"badLuck" : {
-					"propagator" : "BATTLE_WIDE",
-					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"limiters" : [
-						"OPPOSITE_SIDE"
-					],
-					"type" : "MORALE",
-					"val" : -1
-				}
-			}
+			"creature" : "n_5lvl_horror"
 		}
 	}
 }

@@ -53,68 +53,43 @@
 				"cost" : 5,
 				"power" : 5,
 				"battleEffects" : {
-					"timed" : {
-						"type" : "core:timed",
-						"bonus" : {
-							"alwaysMinimumDamage" : {
-								"val" : 0,
-								"type" : "ALWAYS_MINIMUM_DAMAGE",
-								"valueType" : "AT_LEAST",
-								"duration" : "N_TURNS"
-							}
-						}
+					"alwaysMinimumDamage" : {
+						"val" : 0,
+						"type" : "ALWAYS_MINIMUM_DAMAGE",
+						"valueType" : "INDEPENDENT_MAX",
+						"duration" : "N_TURNS"
 					}
 				}
 			},
 			"none" : {
 				"description" : "{Curse of the Martyr}\n\nUses a curse spell on the area.",
 				"battleEffects" : {
-					"timed" : {
-						"type" : "core:timed",
-						"bonus" : {
-							"alwaysMinimumDamage" : {
-								"val" : 1
-							}
-						}
+					"alwaysMinimumDamage" : {
+						"val" : 1
 					}
 				}
 			},
 			"basic" : {
 				"description" : "{Curse of the Martyr}\n\nUses a curse spell on the area.",
 				"battleEffects" : {
-					"timed" : {
-						"type" : "core:timed",
-						"bonus" : {
-							"alwaysMinimumDamage" : {
-								"val" : 1
-							}
-						}
+					"alwaysMinimumDamage" : {
+						"val" : 1
 					}
 				}
 			},
 			"advanced" : {
 				"description" : "{Curse of the Martyr}\n\nUses a curse spell on the area.",
 				"battleEffects" : {
-					"timed" : {
-						"type" : "core:timed",
-						"bonus" : {
-							"alwaysMinimumDamage" : {
-								"val" : 1
-							}
-						}
+					"alwaysMinimumDamage" : {
+						"val" : 1
 					}
 				}
 			},
 			"expert" : {
 				"description" : "{Curse of the Martyr}\n\nUses a curse spell on the area.",
 				"battleEffects" : {
-					"timed" : {
-						"type" : "core:timed",
-						"bonus" : {
-							"alwaysMinimumDamage" : {
-								"val" : 1
-							}
-						}
+					"alwaysMinimumDamage" : {
+						"val" : 1
 					}
 				}
 			}

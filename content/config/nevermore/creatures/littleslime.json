@@ -1,0 +1,66 @@
+{
+	"littleSlime" : {
+		"name" : {
+			"singular" : "Slime",
+			"plural" : "Slimes"
+		},
+		"level" : 1,
+		"special" : true,
+		"faction" : "nevermore",
+		"cost" : {
+			"gold" : 10
+		},
+		"fightValue" : 50,
+		"aiValue" : 50,
+		"growth" : 10,
+		"attack" : 1,
+		"defense" : 1,
+		"hitPoints" : 1,
+		"speed" : 4,
+		"damage" : {
+			"min" : 1,
+			"max" : 2
+		},
+		"advMapAmount" : {
+			"max" : 13,
+			"min" : 9
+		},
+		"abilities" : {
+			"noMorale": {
+				"type": "NO_MORALE"
+			},
+			"ephemeral" :
+				{
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "slimeEphemeral",
+						"level" : 1
+					}
+				},
+				"blockRetaliation" :
+				{
+					"type" : "NOT_ACTIVE"
+				}
+			},
+		"graphics" : {
+			"animation" : "nevermore/creatures/battle/littleslime.def",
+			"map" : "nevermore/creatures/adventure/5lvl_horror_map.def",
+			"iconSmall" : "nevermore/creatures/icon/slimesmall.png",
+			"iconLarge" : "nevermore/creatures/portrait/littleSlimeL.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.4,
+				"idle" : 10.0,
+				"attack" : 1
+			}
+		},
+		"sound" : {
+			"attack" : "nevermore/LVL5ATTK.wav",
+			"defend" : "nevermore/LVL5DFND.wav",
+			"killed" : "nevermore/LVL5KILL.wav",
+			"move" : "nevermore/LVL5MOVE.wav",
+			"wince" : "nevermore/LVL5WNCE.wav"
+		}
+	}
+}

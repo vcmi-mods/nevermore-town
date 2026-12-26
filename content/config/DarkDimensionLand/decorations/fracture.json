@@ -2,34 +2,39 @@
 	"core:lavaFlow" : {
 		"types" : {
 			"darkDimensionFaults" : {
-				"name" : "Reality Fracture",
+				"name" : "Spawning Pool",
 				"templates" : {
 					"darkDimensionFaults1" : {
-						"animation" : "DarkDimensionLand/decorations/lakes/SLake",
+						"animation" : "DarkDimensionLand/decorations/lakes/lake03",
 						"mask" : [
-							"VBBB"
+							"VVVV","VBBB"
 						],
+						"zIndex": 100,
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
 					"darkDimensionFaults2" : {
-						"animation" : "DarkDimensionLand/decorations/lakes/ALake",
+						"animation" : "DarkDimensionLand/decorations/lakes/lake01",
 						"mask" : [
-							"VVV",
-							"BBB",
-							"BBB"
+							"VBBBBV",
+							"VBBBBB",
+							"VBBBBV"
 						],
+						"zIndex": 100,
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
 					"darkDimensionFaults3" : {
-						"animation" : "DarkDimensionLand/decorations/lakes/BLake",
+						"animation" : "DarkDimensionLand/decorations/lakes/lake02",
 						"mask" : [
-							"VBBBB",
-							"VBBBB"
+							"VVVVV",
+							"BBBBB",
+							"BBBBB",
+							"BBBBB"
 						],
+						"zIndex": 100,
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]

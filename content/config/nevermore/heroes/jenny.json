@@ -1,5 +1,5 @@
 {
-	"nn_jenny" : {
+	"nn12_jenny" : {
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
@@ -20,40 +20,46 @@
 		"female" : true,
 		"class" : "nn_illusionist",
 		"spellbook" : [
-			"hypnotize"
+			"curse"
 		],
 		"images" : {
-			"large" : "nevermore/heroes/Jenny/Jenny.bmp",
-			"small" : "nevermore/heroes/Jenny/Jenny_s.bmp",
-			"specialtyLarge" : "nevermore/heroes/Jenny/Jenny_a.bmp",
-			"specialtySmall" : "nevermore/heroes/Jenny/Jenny_as.bmp"
+			"large" : "nevermore/heroes/Jenny/portLarge.png",
+			"small" : "nevermore/heroes/Jenny/portSmall.png",
+			"specialtyLarge" : "nevermore/heroes/Jenny/skillL",
+			"specialtySmall" : "nevermore/heroes/Jenny/skillS"
 		},
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "mysticism"
+				"skill" : "wisdom"
 			},
 			{
 				"level" : "basic",
-				"skill" : "airMagic"
+				"skill" : "diplomacy"
 			}
 		],
 		"specialty" : {
 			"bonuses" : {
-				"hypnotize" : {
-					"subtype" : "spell.hypnotize",
-					"type" : "SPELL",
-					"val" : 3,
-					"valueType" : "AT_LEAST"
+				"curse" : {
+					"type" : "GENERAL_DAMAGE_PREMY",
+					"limiters" : [
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "spell.curse"
+						}
+					],
+					"updater" : "TIMES_HERO_LEVEL_DIVIDE_STACK_LEVEL",
+					"val" : -3
 				}
 			}
 		},
 		"texts" : {
-			"biography" : "As a child, Jenny had a home and a large family. Even then, they noticed that the girl suffered from sleepwalking, but they could not imagine that one day she would cut out her entire family in her sleep. So she found herself alone with her teddy bear... When the first Limits appeared, Jenny began to see terrible images of that night that she had been trying to forget all these years. This led to the fact that one day in her sleep she released such a powerful flow of magical energy that she burned down the entire monastery along with its inhabitants. That same night, she left. Jenny walked without making out the road, her head was in confusion. Coincidence or not, but she came to one of the Limits.",
-			"name" : "Jenny",
+			"biography" : "As a child, Jennie had a home and a large family. Even then, they noticed that the girl suffered from sleepwalking, but they could not imagine that one day she would cut out her entire family in her sleep. So she found herself alone with her teddy bear... When the first dimension rift appeared, Jennie began to see terrible images of that night that she had been trying to forget all these years. This led to the fact that one day in her sleep she released such a powerful flow of magical energy that she burned down the entire monastery along with its inhabitants. That same night, she left. Jennie walked without making out the road, her head was in confusion. Coincidence or not, but she came to one of the psychic dimensions.",
+			"name" : "Jennie",
 			"specialty" : {
-				"description" : "Cast Hypnotize with maxed power.",
-				"name" : "Hypnotize",
+				"description" : "Decreases the Damage of units affected by Curse by 3% for every N hero levels, where N is the level of the target creature.",
+				"name" : "Curse",
 				"tooltip" : "{Hypnotize}\r\n\r\nCasts Hypnotize with expert effects. Starts with Hypnotize spell."
 			}
 		}

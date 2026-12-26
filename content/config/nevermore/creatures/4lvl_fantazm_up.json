@@ -1,14 +1,14 @@
 {
 	"n_4lvl_fantazm_up" : {
 		"name" : {
-			"singular" : "Phantasm",
-			"plural" : "Phantasms"
+			"singular" : "Inferno Phantasm",
+			"plural" : "Inferno Phantasms"
 		},
 		"level" : 4,
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 340
+			"gold" : 400
 		},
 		"fightValue" : 485,
 		"aiValue" : 485,
@@ -21,7 +21,6 @@
 			"min" : 7,
 			"max" : 9
 		},
-		"spellPoints" : 50,
 		"advMapAmount" : {
 			"max" : 16,
 			"min" : 12
@@ -32,18 +31,19 @@
 				"type" : "SPELL_SCHOOL_IMMUNITY",
 				"subtype" : "spellSchool.fire"
 			},
-			"fireShield" : {
+			"knockback" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "fireShield",
-				"val" : 10
-			}
+				"subtype" : "nevermore:phantasmKnockback",
+				"val" : 50,
+				"icon" : "nevermore/icons/bonuses/lvl4Bonus",
+				"description" : "{Intimidate}\n50% chance to knock the enemy back upon attacking."
+				}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/4lvl_fantazm_up.def",
 			"map" : "nevermore/creatures/adventure/4lvl_fantazm_up_map.def",
-			"iconSmall" : "nevermore/creatures/icon/4lvl_fantazm_up_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/4lvl_fantazm_up.bmp",
+			"iconSmall" : "nevermore/creatures/icon/4lvl_fantazm_up_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/4lvl_fantazm_up.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,

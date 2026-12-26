@@ -2,12 +2,13 @@
 	"core:creatureGeneratorCommon" : {
 		"types" : {
 			"nevermore_creature_lvl1_dwelling" : {
-				"name" : "Joker Tent",
+				"name" : "Dark Circus",
 				"creatures" : [
 					[
 						"n_1lvl_arlequin"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport01.def",
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl1",
@@ -20,12 +21,13 @@
 				}
 			},
 			"nevermore_creature_lvl2_dwelling" : {
-				"name" : "Cave Scream",
+				"name" : "Cursed Swamp",
 				"creatures" : [
 					[
 						"n_2lvl_screamer"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport02.def",
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl2",
@@ -38,12 +40,13 @@
 				}
 			},
 			"nevermore_creature_lvl3_dwelling" : {
-				"name" : "Flesh Tearers' lair",
+				"name" : "Screaming Cave",
 				"creatures" : [
 					[
 						"n_3lvl_arm"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport03.def",
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl3",
@@ -56,19 +59,20 @@
 				}
 			},
 			"nevermore_creature_lvl4_dwelling" : {
-				"name" : "Living Rocks",
+				"name" : "Crematorium",
 				"creatures" : [
 					[
 						"n_4lvl_fantazm"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport04.def",
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl4",
 						"mask" : [
 							"VVV",
 							"VBV",
-							"VAB"
+							"VBA"
 						]
 					}
 				}
@@ -80,6 +84,8 @@
 						"n_5lvl_horror"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport05.def",
+				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl5",
@@ -92,30 +98,34 @@
 				}
 			},
 			"nevermore_creature_lvl5a_dwelling" : {
-				"name" : "Cage of Suffering",
+				"name" : "Star Portal",
 				"creatures" : [
 					[
 						"n_5lvla_martyr"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport05-1.def",
+				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl5a",
 						"mask" : [
 							"VVV",
 							"VVV",
-							"VAB"
+							"VBA"
 						]
 					}
 				}
 			},
 			"nevermore_creature_lvl6_dwelling" : {
-				"name" : "Psycho Tower",
+				"name" : "Psychic Tower",
 				"creatures" : [
 					[
 						"n_6lvl_empat"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport06.def",
+				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl6",
@@ -123,42 +133,45 @@
 							"VVV",
 							"VVV",
 							"VBB",
-							"VAB"
+							"VBA"
 						]
 					}
 				}
 			},
 			"nevermore_creature_lvl7_dwelling" : {
-				"name" : "Portal of the Abyss",
+				"name" : "Abyssal Cave",
 				"creatures" : [
 					[
 						"n_7lvl_protei"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport07.def",
+				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "nevermore/map/lvl7",
 						"mask" : [
 							"VVV",
 							"VBB",
-							"VAB"
+							"VBA"
 						]
 					}
 				}
 			},
 			"nevermore_creature_slime_dwelling" : {
-				"name" : "Slug Den",
+				"name" : "Flesh Tearers' lair",
 				"creatures" : [
 					[
 						"n_4lvln_slime"
 					]
 				],
+				"kingdomOverviewImage" : "nevermore/map/flagport/flagport04-1.def",
 				"templates" : {
 					"default" : {
-						"animation" : "nevermore/map/dwlslime",
+						"animation" : "nevermore/map/lvl4-2",
 						"mask" : [
 							"VVV",
-							"VBB",
+							"VVV",
 							"VAB"
 						]
 					}

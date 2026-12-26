@@ -1,19 +1,19 @@
 {
-	"nn_morglin" : {
-		"class" : "nn_illusionist",
+	"nn05_morglin" : {
+		"class" : "nn_madman",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Morglin/Morglin_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Morglin/Morglin_a.bmp",
-			"large" : "nevermore/heroes/Morglin/Morglin.bmp",
-			"small" : "nevermore/heroes/Morglin/Morglin_s.bmp"
+			"specialtySmall" : "nevermore/heroes/Morglin/skillS",
+			"specialtyLarge" : "nevermore/heroes/Morglin/skillL",
+			"large" : "nevermore/heroes/Morglin/portLarge.png",
+			"small" : "nevermore/heroes/Morglin/portSmall.png"
 		},
 
 		"army" : [
 			{
-				"creature" : "n_1lvl_arlequin",
-				"min" : 9,
-				"max" : 15
+				"creature" : "n_2lvl_screamer",
+				"min" : 6,
+				"max" : 9
 			},
 			{
 				"creature" : "n_2lvl_screamer",
@@ -21,41 +21,33 @@
 				"max" : 9
 			},
 			{
-				"creature" : "n_3lvl_arm",
-				"min" : 3,
-				"max" : 6
+				"creature" : "n_2lvl_screamer",
+				"min" : 6,
+				"max" : 8
 			}
 		],
 
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "mysticism"
+				"skill" : "offence"
 			},
 			{
 				"level" : "basic",
-				"skill" : "resistance"
+				"skill" : "interference"
 			}
 		],
 		"texts" : {
 			"name" : "Morglin",
 			"biography" : "Do you hear the clatter and clanking of buckets and kitchen utensils? That means the famous King of Enroth, Morglin Ironfist, is coming for your soul! But since he died long ago, he is most likely one of those people with great imagination who have a short circuit in their heads... In any case, this Morglin turned out to be a much better commander than the previous seven.",
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Resistance skill.",
-				"tooltip" : "Resistance(unused)",
-				"name" : "Resistance"
+				"description" : "Increases the Speed of allied Redcaps and Bloody Caps by 1 and their Attack and Defense skills by 5% for every 2 levels.",
+				"tooltip" : "Redcaps",
+				"name" : "Redcaps"
 			}
 		},
 		"specialty" : {
-			"bonuses" : {
-				"resistance" : {
-					"targetSourceType" : "SECONDARY_SKILL",
-					"type" : "MAGIC_RESISTANCE",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_BASE",
-					"updater" : "TIMES_HERO_LEVEL"
-				}
-			}
-		}
+			"creature" : "n_2lvl_screamer"
+		},
 	}
 }

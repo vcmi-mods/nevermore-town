@@ -1,40 +1,37 @@
 {
-	"nn_nehmar" : {
+	"nn06_ornella" : {
 		"class" : "nn_madman",
-		"female" : false,
+		"female" : true,
 		"texts" : {
-			"name" : "Nehmar",
-			"biography" : "It so happened that one of the most powerful entities penetrated through the rift into the mortal world and, having saturated himself with the local magic, was able to discover the power to materialize his phantom body. Now he bears the name Nehmar",
+			"name" : "Ornella",
+			"biography" : "Ornella is a descendant of the Jasper Dancer clan. As the Temple of the Sun gradually extended its control over Jadame, her clan underwent significant changes, and many dark elves lost their original ancestral lineage. Nevertheless, Ornella still considers herself a true heir to the pure dark elf bloodline. In order to restore her clan’s standing, she is willing to collaborate with any evil force.",
 			"specialty" : {
-				"description" : "Casts Chain Lightning with increased effect, based on hero level.",
+				"description" : "Increases Scouting radius by 1 for every 6 levels.",
 				"tooltip" : "Spell Bonus: Chain Lightning",
-				"name" : "Chain Lightning"
+				"name" : "Scouting"
 			}
 		},
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Nehmar/Nehmar_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Nehmar/Nehmar_a.bmp",
-			"large" : "nevermore/heroes/Nehmar/Nehmar.bmp",
-			"small" : "nevermore/heroes/Nehmar/Nehmar_s.bmp"
+			"specialtySmall" : "nevermore/heroes/Nehmar/skillS",
+			"specialtyLarge" : "nevermore/heroes/Nehmar/skillL",
+			"large" : "nevermore/heroes/Nehmar/portLarge.png",
+			"small" : "nevermore/heroes/Nehmar/portSmall.png"
 		},
-		"spellbook" : [
-			"chainLightning"
-		],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
-				"min" : 10,
-				"max" : 15
+				"max" : 25,
+				"min" : 15
 			},
 			{
 				"creature" : "n_2lvl_screamer",
-				"min" : 6,
-				"max" : 9
+				"max" : 9,
+				"min" : 7
 			},
 			{
 				"creature" : "n_3lvl_arm",
-				"min" : 4,
-				"max" : 6
+				"max" : 6,
+				"min" : 4
 			}
 		],
 		"skills" : [
@@ -44,17 +41,11 @@
 			},
 			{
 				"level" : "basic",
-				"skill" : "wisdom"
+				"skill" : "scouting"
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"chainLightning" : {
-					"subtype" : "spell.chainLightning",
-					"type" : "SPECIAL_SPELL_SCALING",
-					"val" : 3
-				}
-			}
+			"secondary" : "scouting"
 		}
 	}
 }

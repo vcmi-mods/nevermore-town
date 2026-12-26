@@ -1,8 +1,8 @@
 {
 	"n_4lvl_fantazm" : {
 		"name" : {
-			"singular" : "Fire Phantom",
-			"plural" : "Fire Phantoms"
+			"singular" : "Fire Phantasm",
+			"plural" : "Fire Phantasms"
 		},
 		"upgrades" : [
 			"n_4lvl_fantazm_up"
@@ -11,7 +11,7 @@
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 250
+			"gold" : 300
 		},
 		"fightValue" : 440,
 		"aiValue" : 440,
@@ -24,7 +24,6 @@
 			"min" : 6,
 			"max" : 8
 		},
-		"spellPoints" : 50,
 		"advMapAmount" : {
 			"max" : 16,
 			"min" : 12
@@ -36,12 +35,11 @@
 				"subtype" : "spellSchool.fire"
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/4lvl_fantazm.def",
 			"map" : "nevermore/creatures/adventure/4lvl_fantazm_map.def",
-			"iconSmall" : "nevermore/creatures/icon/4lvl_fantazm_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/4lvl_fantazm.bmp",
+			"iconSmall" : "nevermore/creatures/icon/4lvl_fantazm_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/4lvl_fantazm.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,

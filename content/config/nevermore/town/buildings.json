@@ -8,7 +8,7 @@
 						"gold" : 1000,
 						"wood" : 5
 					},
-					"description" : "The Blacksmith provides your armies with Supply Carts.",
+					"description" : "The Blacksmith provides your armies with Psionic Mortars.",
 					"warMachine" : "nn_art_cadaver",
 					"name" : "Blacksmith"
 				},
@@ -67,8 +67,8 @@
 						"gold" : 500,
 						"ore" : 10
 					},
-					"description" : "The Joker Tent allows you to recruit Jesters.",
-					"name" : "Joker Tent",
+					"description" : "The Dark Circus allows you to recruit Jesters.",
+					"name" : "Dark Circus",
 					"requires" : [
 						"fort"
 					]
@@ -79,19 +79,19 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					"description" : "The Cave Scream allow you to recruit Screamers.",
-					"name" : "Cave Scream",
+					"description" : "The Cursed Swamp allows you to recruit Redcaps.",
+					"name" : "Cursed Swamp",
 					"requires" : [
 						"dwellingLvl1"
 					]
 				},
 				"dwellingLvl3" : {
 					"cost" : {
-						"gold" : 1000,
+						"gold" : 1500,
 						"ore" : 10
 					},
-					"description" : "The Flesh Tearers' lair allows you to recruit Predatory hands.",
-					"name" : "Flesh Tearers' lair",
+					"description" : "The Screaming Cave allows you to recruit Screamers.",
+					"name" : "Screaming Cave",
 					"requires" : [
 						"allOf",
 						[
@@ -103,10 +103,10 @@
 					]
 				},
 				"dwellingLvl4" : {
-					"description" : "The Living Rocks allows you to recruit Fire Phantoms.",
-					"name" : "Living Rocks",
+					"description" : "The Crematorium allows you to recruit Fire Phantasms.",
+					"name" : "Crematorium",
 					"cost" : {
-						"gold" : 1000,
+						"gold" : 2000,
 						"ore" : 5
 					},
 					"requires" : [
@@ -115,7 +115,7 @@
 				},
 				"dwellingLvl5" : {
 					"cost" : {
-						"gems" : 4,
+						"sulfur" : 5,
 						"gold" : 2500,
 						"ore" : 5
 					},
@@ -136,12 +136,12 @@
 				},
 				"dwellingLvl5B" : {
 					"cost" : {
-						"gems" : 4,
-						"gold" : 2500,
+						"gems" : 5,
+						"gold" : 3000,
 						"ore" : 5
 					},
-					"description" : "The Cage of Suffering allows you to recruit Martyrs.",
-					"name" : "Cage of Suffering",
+					"description" : "The Star Portal allows you to recruit Star Eidolons.",
+					"name" : "Star Portal",
 					"id" : 48,
 					"requires" : [
 						"allOf",
@@ -158,52 +158,41 @@
 				},
 				"dwellingLvl6" : {
 					"cost" : {
-						"gold" : 3000,
-						"ore" : 5,
-						"wood" : 5
+						"gold" : 4000,
+						"ore" : 10,
+						"crystal" : 5
 					},
-					"description" : "The Psycho Tower allow you to recruit Empaths.",
-					"name" : "Psycho Tower",
+					"description" : "The Psychic Tower allows you to recruit Empaths.",
+					"name" : "Psychic Tower",
 					"requires" : [
 						"allOf",
 						[
 							"mageGuild1"
 						],
 						[
-							"anyOf",
-							[
-								"dwellingLvl5"
-							],
-							[
-								"dwellingLvl5B"
-							]
+							"dwellingLvl4"
 						]
 					]
 				},
 				"dwellingLvl7" : {
 					"cost" : {
-						"gold" : 7500,
+						"gold" : 10000,
 						"ore" : 10,
-						"mercury" : 5,
-						"crystal" : 5,
+						"crystal" : 10,
 						"wood" : 10
 					},
-					"description" : "The Portal of the Abyss allows you to recruit Proteas.",
-					"name" : "Portal of the Abyss",
+					"description" : "The Abyssal Cave allows you to recruit Proteas.",
+					"name" : "Abyssal Cave",
 					"requires" : [
 						"dwellingLvl6"
 					]
 				},
 				"dwellingUpLvl1" : {
 					"cost" : {
-						"gold" : 1000,
-						"ore" : 5
+						"gold" : 1000
 					},
-					"description" : "The Joker Tent allows you to recruit Harlequins.",
-					"name" : "Upg. Joker Tent",
-					"requires" : [
-						"tavern"
-					],
+					"description" : "The Upg. Dark Circus allows you to recruit Harlequins.",
+					"name" : "Upg. Dark Circus",
 					"upgrades" : "dwellingLvl1"
 				},
 				"dwellingUpLvl2" : {
@@ -211,8 +200,8 @@
 						"gold" : 1000,
 						"wood" : 10
 					},
-					"description" : "The Cave Scream allow you to recruit Howlers.",
-					"name" : "Upg. Cave Scream",
+					"description" : "The Upg. Cursed Swamp allows you to recruit Bloody Caps.",
+					"name" : "Upg. Cursed Swamp",
 					"requires" : [
 						"blacksmith"
 					],
@@ -223,13 +212,13 @@
 						"gold" : 1000,
 						"sulfur" : 5
 					},
-					"description" : "The Flesh Tearers' lair allows you to recruit Devil's hands.",
-					"name" : "Upg. Flesh Tearers' lair",
+					"description" : "Upg. Screaming Cave allows you to recruit Howlers.",
+					"name" : "Upg. Screaming Cave",
 					"upgrades" : "dwellingLvl3"
 				},
 				"dwellingUpLvl4" : {
-					"description" : "The Living Rocks allows you to recruit Phantasms.",
-					"name" : "Upg. Living Rocks",
+					"description" : "The Upg. Crematorium allows you to recruit Inferno Phantasms.",
+					"name" : "Upg. Crematorium",
 					"cost" : {
 						"crystal" : 5,
 						"gold" : 1500
@@ -241,11 +230,11 @@
 				},
 				"dwellingUpLvl5" : {
 					"cost" : {
-						"crystal" : 5,
-						"gold" : 2000,
+						"sulfur" : 5,
+						"gold" : 2500,
 						"ore" : 5
 					},
-					"description" : "The Devouring Maw allows you to recruite Terrors.",
+					"description" : "The Upg. Devouring Maw allows you to recruit Terrors.",
 					"name" : "Upg. Devouring Maw",
 					"upgrades" : "dwellingLvl5"
 				},
@@ -255,8 +244,8 @@
 						"ore" : 5,
 						"gems" : 5
 					},
-					"description" : "The Cage of Suffering allows you to recruit Damned martyrs.",
-					"name" : "Upg. Cage of Suffering",
+					"description" : "The Upg. Star Portal allows you to recruit Night Eidolons.",
+					"name" : "Upg. Star Portal",
 					"upgrades" : "dwellingLvl5B",
 					"id" : 55,
 					"requires" : [
@@ -265,13 +254,12 @@
 				},
 				"dwellingUpLvl6" : {
 					"cost" : {
-						"crystal" : 5,
-						"gold" : 2000,
+						"gold" : 3000,
 						"ore" : 5,
-						"wood" : 5
+						"crystal" : 5
 					},
-					"description" : "The Psycho Tower allow you to recruit Psycho-empaths.",
-					"name" : "Upg. Psycho Tower",
+					"description" : "The Upg. Psychic Tower allows you to recruit Psions.",
+					"name" : "Upg. Psychic Tower",
 					"requires" : [
 						"mageGuild2"
 					],
@@ -282,11 +270,10 @@
 						"crystal" : 15,
 						"gold" : 20000,
 						"ore" : 5,
-						"mercury" : 5,
 						"wood" : 5
 					},
-					"description" : "The Portal of the Abyss allows you to recruit Dark proteas.",
-					"name" : "Upg. Portal of the Abyss",
+					"description" : "The Upg. Abyssal Cave allows you to recruit Abyssal Proteas.",
+					"name" : "Upg. Abyssal Cave",
 					"upgrades" : "dwellingLvl7"
 				},
 				"fort" : {
@@ -299,7 +286,7 @@
 					"name" : "Fort"
 				},
 				"grail" : {
-					"description" : "The Lord of the Abyss increases the weekly generation of creatures by 50% and provides your kingdom with an additional 5000 gold each day, Increases Attack skill by 5 points and increases Spellpower by 6 points for the garrison",
+					"description" : "The Lord of the Abyss increases the weekly creature growth rate by 50%, provides an additional 5,000 gold per day to your kingdom, and grants heroes stationed there +5 Attack, +5 Defense, and +6 Power. Furthermore, possessing the Lord of the Abyss grants all Rift creatures the Mind Immunity ability.",
 					"produce" : {
 						"gold" : 5000
 					},
@@ -318,6 +305,16 @@
 							"type" : "PRIMARY_SKILL",
 							"subtype" : "spellpower",
 							"val" : 6
+						},
+						{
+							"type" : "MIND_IMMUNITY",
+							"propagator" : "GLOBAL_EFFECT",
+							"limiters" : [
+								{
+									"type": "CREATURE_FACTION_LIMITER",
+									"faction" : "nevermore"
+								}
+							]
 						}
 					],
 					"mode" : "grail",
@@ -325,11 +322,11 @@
 				},
 				"horde6" : {
 					"cost" : {
-						"gold" : 5000
+						"gold" : 2500
 					},
-					"description" : "The Psychic Radiance increases Empaths production by 1 per week.",
+					"description" : "Dark Crevice increases Empaths production by 1 per week.",
 					"id" : 24,
-					"name" : "Psychic Radiance",
+					"name" : "Dark Crevice",
 					"requires" : [
 						"dwellingLvl6"
 					]
@@ -414,52 +411,109 @@
 						"gems" : 3,
 						"gold" : 2000
 					},
-					"description" : "The Dark Rift can triple the mana of one hero once a week.",
+					"description" : "Spiritual Realm allows heroes from the Rift or those who have mastered the Scholar to learn Spirituality.",
+					"manualHeroVisit" : true,
 					"configuration" : {
-						"resetParameters" : {
-							"days" : 7,
-							"visitors" : true
+						"visitMode" : "limiter",
+						"visitLimiter" : {
+							"secondary" : {
+								"spirituality" : 1
+							}
 						},
-						"visitMode" : "once",
+						"onVisitedMessage" : "Entering the Spiritual Realm allows your hero to learn Spirituality.",
+						"selectMode" : "selectFirst",
+						"canRefuse" : true,
 						"rewards" : [
 							{
 								"limiter" : {
-									"noneOf" : [
+									"anyOf" : [
 										{
-											"manaPercentage" : 300
+											"heroClasses" : [
+												"nn_illusionist",
+												"nn_madman"
+											],
+											"canLearnSkills" : true
+										},
+										{
+											"secondary" : {
+												"scholar" : 1
+											},
+											"canLearnSkills" : true
 										}
 									]
 								},
-								"message" : "@core.genrltxt.579",
-								"manaPercentage" : 300
+								"message" : "As you draw near to the Spiritual Realm, you can feel every inch of your skin begin to tremble. Do you intend to enter this place and study spirituality?",
+								"secondary" : [
+									{
+										"type" : "spirituality",
+										"amount" : 1
+									}
+								]
+							}
+						],
+						"onEmpty" : [
+							{
+								"limiter" : {
+									"anyOf" : [
+										{
+											"heroClasses" : [
+												"nn_illusionist",
+												"nn_madman"
+											]
+										},
+										{
+											"secondary" : {
+												"learning" : 1
+											}
+										}
+									]
+								},
+								"message" : "As you draw near to the Spiritual Realm, you can feel every inch of your skin begin to tremble. Yet, it seems your skills have already reached their limit; there is nothing more you can master from this mysterious place.。"
+							},
+							{
+								"message" : "As you draw near to the Spiritual Realm, it feels as though every inch of your skin is trembling. Yet, that is all—you are unable to forge any deeper resonance with this place."
 							}
 						]
 					},
-					"name" : "Dark Rift",
+					"name" : "Spiritual Realm",
 					"requires" : [
 						"mageGuild1"
 					]
 				},
 				"special2" : {
 					"cost" : {
-						"gold" : 9000
+						"gold" : 5000,
+						"wood" : 10,
+						"ore" : 10
 					},
-					"description" : "Sanctuary of the cultists can exchange resources for artifacts.",
-					"name" : "Sanctuary of the cultists",
-					"requires" : [
-						"mageGuild2"
-					],
+					"description" : "The Ritual Pit allows you to exchange creatures for experience points or resources. (Only Evil and Neutral heroes can sacrifice creatures; Good-aligned heroes cannot perform creature sacrifices and are limited to exchanging resources.)",
+					"name" : "Ritual Pit",
 					"marketModes" : [
-						"resource-artifact",
-						"artifact-resource"
+						"creature-experience",
+						"creature-resource"
+					],
+					"requires" : [
+						"marketplace"
 					]
+				},
+				"special3" : {
+					"cost" : {
+						"gold" : 1000
+					},
+					"description" : "The Tower of Grotesque can increase the Attack and Defense of Garrisoned heroes by 1.",
+					"name" : "Tower of Grotesque",
+					"bonuses": [
+						{ "type": "PRIMARY_SKILL", "subtype": "primarySkill.attack", "val": 1 },
+						{ "type": "PRIMARY_SKILL", "subtype": "primarySkill.defence", "val": 1 }
+					],
+					"requires" : [ "fort" ]
 				},
 				"tavern" : {
 					"cost" : {
 						"gold" : 500,
 						"wood" : 5
 					},
-					"description" : "The Tavern increases morale for troops defending the city.",
+					"description" : "The Tavern allows hiring heroes, hearing the latest gossip and visiting the Thieves' Guild. It also increases morale for troops defending the city.",
 					"name" : "Tavern"
 				},
 				"townHall" : {

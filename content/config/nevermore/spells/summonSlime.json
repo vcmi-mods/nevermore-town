@@ -1,0 +1,52 @@
+{
+	"summonSlime" : {
+		"type": "ability",
+		"targetType" : "CREATURE",
+		"name": "Devour Corpses",
+		"school" : {},
+		"level": 2,
+		"power": 1,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"animation":{
+			"affect":["CSGRCK"]
+		},
+		"graphics":
+		{
+			"iconEffect": "nevermore/spells/devour.png"
+		},
+		"sounds": {
+			"cast": "DISEASE"
+		},
+		"levels" : {
+			"base": {
+				"description" : "{Devour Corpses}\n\nDevouring a corpse produces a mass of slime and grants three shots for ranged attacks.\n",
+				"power" : 1,
+				"cost" : 1,
+				"targetModifier":{"smart":false},
+				"range" : "0",
+				"battleEffects":{
+					"demonSummon":{
+						"id":"littleSlime",
+						"permanent":false,
+						"type":"core:demonSummon"
+					}
+				}
+			},
+			"none" :{},
+			"basic" :{},
+			"advanced" :{},
+			"expert" :{}
+		},
+		"flags" : {
+			"rising": true,
+			"nonMagical":true,
+			"positive": true
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.SIEGE_WEAPON" : "absolute"
+			}
+		}
+	}
+}

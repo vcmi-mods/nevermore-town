@@ -1,5 +1,5 @@
 {
-	"nn_theodore" : {
+	"nn07_theodore" : {
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
@@ -7,44 +7,44 @@
 				"min" : 15
 			},
 			{
-				"creature" : "n_1lvl_arlequin",
-				"max" : 25,
-				"min" : 15
+				"creature" : "n_2lvl_screamer",
+				"max" : 9,
+				"min" : 7
 			},
 			{
-				"creature" : "n_1lvl_arlequin",
-				"max" : 25,
-				"min" : 15
+				"creature" : "n_3lvl_arm",
+				"max" : 6,
+				"min" : 4
 			}
 		],
-		"class" : "nn_illusionist",
+		"class" : "nn_madman",
 		"female" : false,
 		"images" : {
-			"large" : "nevermore/heroes/Theodore/Theodore.bmp",
-			"small" : "nevermore/heroes/Theodore/Theodore_s.bmp",
-			"specialtyLarge" : "nevermore/heroes/Theodore/Theodore_a.bmp",
-			"specialtySmall" : "nevermore/heroes/Theodore/Theodore_as.bmp"
+			"large" : "nevermore/heroes/Theodore/portLarge.png",
+			"small" : "nevermore/heroes/Theodore/portSmall.png",
+			"specialtyLarge" : "nevermore/heroes/Theodore/skillL",
+			"specialtySmall" : "nevermore/heroes/Theodore/skillS"
 		},
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "estates"
+				"skill" : "offence"
 			},
 			{
 				"level" : "basic",
-				"skill" : "mysticism"
+				"skill" : "estates"
 			}
 		],
 		"specialty" : {
-			"creature" : "n_1lvl_arlequin"
+			"creature" : "n_5lvla_martyr"
 		},
 		"texts" : {
-			"biography" : "Theodore was born on Regna and was a pretty ordinary pirate until he fell off the mast, hitting his head hard. After that, he began to hear voices that he could only drown out with booze and drugs... When the Limits arose, the voices turned into screams, escaping from which he smoked so much that he lost all connection with reality... Having come to his senses a little, Theodore found himself one of the commanders of the Limit armies. A lot of time has passed, but he still cannot understand whether this is a hallucination or reality.",
+			"biography" : "Theodore was born on Regna and was a pretty ordinary pirate until he fell off the mast, hitting his head hard. After that, he began to hear voices that he could only drown out with booze and drugs... When the Rifts arose, the voices turned into screams, escaping from which he smoked so much that he lost all connection with reality... Having come to his senses a little, Theodore found himself one of the commanders of the Rift armies. A lot of time has passed, but he still cannot understand whether this is a hallucination or reality.",
 			"name" : "Theodore",
 			"specialty" : {
-				"description" : "{Jesters and Harlequins}\r\n\r\nIncreases the Attack and Defense skills of any Jesters and Harlequins he commands for each level attainded after 1st level.",
+				"description" : "Increases the Speed of allied Star Eidolons and Night Eidolons by 1 and their Attack and Defense skills by 5% for every 5 levels.",
 				"tooltip" : "Creature bonus: Jesters",
-				"name" : "Jesters"
+				"name" : "Star Eidolons"
 			}
 		}
 	}

@@ -1,21 +1,21 @@
 {
-	"nn_jack" : {
+	"nn11_jack" : {
 		"class" : "nn_illusionist",
 		"female" : false,
 		"texts" : {
 			"name" : "Jack",
 			"biography" : "Jack is unpredictability itself. One minute he is cheerful and good-natured. The next he is wrapping your intestines around your neck or sawing off your head with a blunt knife... although, most of all he loves to tickle to death. Jack is an inspiration for many harlequins, because he is the only one who was able to dance for 25 hours on the grave of King Gryphonheart... and would have continued dancing, if the guard had not woken up...",
 			"specialty" : {
-				"description" : "{Sorrow}\r\n\r\nCasts Sorrow spell with expert effects but not expert range.",
+				"description" : "Increases the Speed of allied Jesters and Harlequins by 1 and their Attack and Defense skills by 5% for every 1 levels.",
 				"tooltip" : "Spell Bonus: Sorrow",
-				"name" : "Sorrow"
+				"name" : "Jesters"
 			}
 		},
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Jack/Jack_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Jack/Jack_a.bmp",
-			"large" : "nevermore/heroes/Jack/Jack.bmp",
-			"small" : "nevermore/heroes/Jack/Jack_s.bmp"
+			"specialtySmall" : "nevermore/heroes/Jack/skillS",
+			"specialtyLarge" : "nevermore/heroes/Jack/skillL",
+			"large" : "nevermore/heroes/Jack/portLarge.png",
+			"small" : "nevermore/heroes/Jack/portSmall.png"
 		},
 
 		"spellbook" : [
@@ -24,24 +24,24 @@
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
-				"min" : 10,
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "n_1lvl_arlequin",
+				"min" : 15,
 				"max" : 20
 			},
 			{
 				"creature" : "n_1lvl_arlequin",
-				"min" : 10,
+				"min" : 15,
 				"max" : 20
-			},
-			{
-				"creature" : "n_2lvl_screamer",
-				"min" : 6,
-				"max" : 10
 			}
 		],
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "offence"
+				"skill" : "wisdom"
 			},
 			{
 				"level" : "basic",
@@ -49,13 +49,7 @@
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"sorrow" : {
-					"addInfo" : 3,
-					"subtype" : "spell.sorrow",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
-				}
-			}
+			"creature" : "n_1lvl_arlequin"
 		}
 	}
 }

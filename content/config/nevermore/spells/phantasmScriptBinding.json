@@ -1,0 +1,13 @@
+{
+	"phantasmKnockback" : {
+		"implements" : "battleEvent",
+		"script" : "combat/phantasmKnockback",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : "The nightmare's overwhelming presence knocks %s back."
+	}
+}

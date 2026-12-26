@@ -1,56 +1,60 @@
 {
-	"nn_azakor" : {
-		"class" : "nn_madman",
-		"female" : false,
+	"nn09_aphelia" : {
+		"class" : "nn_illusionist",
+		"female" : true,
 
 		"texts" : {
-			"name" : "Azakor",
-			"biography" : "The Dark Dimension is teeming with unknown and dangerous creatures, but few of them are likely to compare to the Flesh Lord Azakor. No one in Antagarich knows of his nature, and no one knows what exactly to expect when meeting him.",
+			"name" : "Aphelia",
+			"biography" : "Aphelia is always fiddling with her mirror; perhaps she has been using psychic powers to alter her appearance. No one knows what she looked like before; rumors say she was originally a monster who became beautiful through constantly enhanced psychic powers.",
 			"specialty" : {
-				"description" : "{Cadaver}\r\n\r\nIncreses the Attack and Defense skill of any Cadaver for each level attained after 4th level.",
+				"description" : "Increases the Speed of allied Empaths and Psions by 1 and their Attack and Defense skills by 5% for every 6 levels.",
 				"tooltip" : "Specialty bonus: Cadaver",
-				"name" : "Cadaver"
+				"name" : "Empaths"
 			}
 		},
 
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Azakor/Azakor_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Azakor/Azakor_a.bmp",
-			"large" : "nevermore/heroes/Azakor/Azakor.bmp",
-			"small" : "nevermore/heroes/Azakor/Azakor_s.bmp"
+			"specialtySmall" : "nevermore/heroes/Azakor/skillS",
+			"specialtyLarge" : "nevermore/heroes/Azakor/skillL",
+			"large" : "nevermore/heroes/Azakor/portLarge.png",
+			"small" : "nevermore/heroes/Azakor/portSmall.png"
 		},
+		
+		"spellbook" : [
+			"precision"
+		],
 
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
-				"max" : 20,
-				"min" : 10
-			},
-			{
-				"creature" : "nn_cadaver",
-				"max" : 1,
-				"min" : 1
+				"min" : 15,
+				"max" : 25
 			},
 			{
 				"creature" : "n_2lvl_screamer",
-				"max" : 4,
-				"min" : 2
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "n_3lvl_arm",
+				"min" : 3,
+				"max" : 6
 			}
 		],
 
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "offence"
+				"skill" : "wisdom"
 			},
 			{
 				"level" : "basic",
-				"skill" : "artillery"
+				"skill" : "archery"
 			}
 		],
 
 		"specialty" : {
-			"creature" : "nn_cadaver"
+			"creature" : "n_6lvl_empat"
 		}
 	}
 }

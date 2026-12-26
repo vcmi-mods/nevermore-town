@@ -1,0 +1,17 @@
+{
+	"core:dragonUtopia" : 
+	{
+		"types" : {
+			"dragonUtopia" : {
+				"templates" : {
+					"darkLand" : {
+						"animation" : "DarkDimensionLand/objects/dragonUtopia/dragonUtopia", 
+						"visitableFrom" :  [ "---", "-+-", "+++" ], 
+						"mask" : [ "VVVVVVV", "VVVVVV", "VVBBBB","BBBBBV","VVBBAV"],
+						"allowedTerrains":["darkdimensionLand"] 							
+					}
+				}
+			}
+		}
+	}
+}

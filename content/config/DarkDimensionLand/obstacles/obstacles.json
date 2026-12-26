@@ -28,8 +28,9 @@
 			-13,
 			-12
 		],
-		"animation" : "DarkDimensionLand/battlefields/Rocks.def",
-		"absolute" : false
+		"animation" : "DarkDimensionLand/battlefields/Rocks2.def",
+		"absolute" : false,
+		"foreground": true
 	},
 	"dd_fog4" : {
 		"allowedTerrains" : [
@@ -42,7 +43,8 @@
 			1
 		],
 		"animation" : "DarkDimensionLand/battlefields/Tentacle.def",
-		"absolute" : false
+		"absolute" : false,
+		"foreground": true
 	},
 	"dd_fog5" : {
 		"allowedTerrains" : [
@@ -56,7 +58,8 @@
 			1
 		],
 		"animation" : "DarkDimensionLand/battlefields/Eye.def",
-		"absolute" : false
+		"absolute" : false,
+		"foreground": true
 	},
 	"dd_fog6" : {
 		"allowedTerrains" : [
@@ -71,6 +74,7 @@
 			-16
 		],
 		"animation" : "DarkDimensionLand/battlefields/Stone.def",
-		"absolute" : false
+		"absolute" : false,
+		"foreground": true
 	}
 }

@@ -1,45 +1,45 @@
 {
-	"core:rock" : {
+	"core:canyon" : {
 		"types" : {
-			"darkDimensionStone" : {
-				"name" : "Stone",
-				"templates" : {
-					"darkDimensionStone01" : {
-						"animation" : "DarkDimensionLand/decorations/stone/BStones",
-						"mask" : [
-							"VBB",
-							"VBB"
-						],
-						"allowedTerrains" : [
-							"darkdimensionLand"
-						]
+			"object" : {
+			"templates" : {
+					"darkDimensionCanyon01" : {
+						"animation" : "DarkDimensionLand/decorations/stone/crack01",
+						"mask" : [ "BBBB", "BBBB", "VBBB" ],
+						"allowedTerrains": [ "darkdimensionLand" ],
+						"zIndex": 100
+					}
+				}
+			}
+		}
+	},
+	"core:crater" : {
+		"types" : {
+			"object" : {
+			"templates" : {
+					"darkDimensionCrater01" : {
+						"animation" : "DarkDimensionLand/decorations/stone/crack02",
+						"mask" : [ "BB" ],
+						"allowedTerrains": [ "darkdimensionLand" ],
+						"zIndex": 100
 					},
-					"darkDimensionStone02" : {
-						"animation" : "DarkDimensionLand/decorations/stone/ManyStones",
-						"mask" : [
-							"VB"
-						],
-						"allowedTerrains" : [
-							"darkdimensionLand"
-						]
+					"darkDimensionCrater02" : {
+						"animation" : "DarkDimensionLand/decorations/stone/crack03",
+						"mask" : [ "BB" ],
+						"allowedTerrains": [ "darkdimensionLand" ],
+						"zIndex": 100
 					},
-					"darkDimensionStone03" : {
-						"animation" : "DarkDimensionLand/decorations/stone/Stone1",
-						"mask" : [
-							"VB"
-						],
-						"allowedTerrains" : [
-							"darkdimensionLand"
-						]
+					"darkDimensionCrater03" : {
+						"animation" : "DarkDimensionLand/decorations/stone/crack04",
+						"mask" : [ "VBB","BBB" ],
+						"allowedTerrains": [ "darkdimensionLand" ],
+						"zIndex": 100
 					},
-					"darkDimensionStone04" : {
-						"animation" : "DarkDimensionLand/decorations/stone/Stone2",
-						"mask" : [
-							"BB"
-						],
-						"allowedTerrains" : [
-							"darkdimensionLand"
-						]
+					"darkDimensionCrater04" : {
+						"animation" : "DarkDimensionLand/decorations/stone/crack05",
+						"mask" : [ "BBV","BBB" ],
+						"allowedTerrains": [ "darkdimensionLand" ],
+						"zIndex": 100
 					}
 				}
 			}

@@ -1,6 +1,6 @@
 {
 	"darkdimensionLand" : {
-		"text" : "Dark Dimension Land",
+		"text" : "Dark Dimension Lands",
 		"moveCost" : 100,
 		"minimapUnblocked" : [
 			46,
@@ -8,15 +8,16 @@
 			94
 		],
 		"minimapBlocked" : [
-			85,
-			72,
-			97
+			38,
+			0,
+			78
 		],
 		"music" : [
 			"DarkDimensionLand/DDLand.ogg"
 		],
 		"tiles" : "DarkDimensionLand/terrain/darkDimensionLand",
 		"shortIdentifier" : "dd",
+		"grailRumor" : "within a dark, twisted spatial rift.",
 		"battleFields" : [
 			"darkdimensionlandBattlefields"
 		],

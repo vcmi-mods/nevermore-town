@@ -2,8 +2,8 @@
 	"nn_madman" : {
 		"animation" : {
 			"battle" : {
-				"female" : "nevermore/classes/madman/battle.def",
-				"male" : "nevermore/classes/madman/battle.def"
+				"female" : "nevermore/classes/madman/battleFemale.def",
+				"male" : "nevermore/classes/madman/battleMale.def"
 			}
 		},
 		"mapObject" : {
@@ -14,7 +14,7 @@
 				}
 			}
 		},
-		"name" : "Madman",
+		"name" : "Eccentric",
 		"faction" : "nevermore",
 		"commander" : "n_cmd_entity",
 		"affinity" : "might",
@@ -64,7 +64,8 @@
 			"scholar" : 2,
 			"sorcery" : 2,
 			"fireMagic" : 1,
-			"necromancy" : 0
+			"necromancy" : 0,
+			"spirituality": 6
 		},
 		"defaultTavern" : 5,
 		"tavern" : {

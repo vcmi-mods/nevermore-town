@@ -1,0 +1,110 @@
+{
+	"n_RewindDark" : {
+		"type": "combat",
+		"name": "Dark Regeneration",
+		"school":
+		{
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"targetType": "CREATURE",
+		"level": 5,
+		"power": 25, //duration spellpower=turns
+		"defaultGainChance": 0, 
+		"gainChance" :
+		{
+			"necropolis" :  0 		
+		},
+		"animation":{
+			"affect":[{ "defName" : "nevermore/spells/darkRewind.def", "transparency" : 0.5}]
+		},
+		"flags" : 
+		{
+			"indifferent": true, 
+			"special": true,
+			"rising" : true
+		},
+		"targetCondition" : {
+			"anyOf" :
+			{
+				"nevermore:creature.n_1lvl_arlequin":"absolute",
+				"nevermore:creature.n_1lvl_arlequin_up":"absolute",
+				"nevermore:creature.n_2lvl_screamer":"absolute",
+				"nevermore:creature.n_2lvl_screamer_up":"absolute",
+				"nevermore:creature.n_3lvl_arm":"absolute",
+				"nevermore:creature.n_3lvl_arm_up":"absolute",
+				"nevermore:creature.n_4lvl_fantazm":"absolute",
+				"nevermore:creature.n_4lvl_fantazm_up":"absolute",
+				"nevermore:creature.n_5lvl_horror":"absolute",
+				"nevermore:creature.n_5lvl_horror_up":"absolute",
+				"nevermore:creature.n_5lvla_martyr":"absolute",
+				"nevermore:creature.n_5lvla_martyr_up":"absolute",
+				"nevermore:creature.n_6lvl_empat":"absolute",
+				"nevermore:creature.n_6lvl_empat_up":"absolute",
+				"nevermore:creature.n_7lvl_protei":"absolute",
+				"nevermore:creature.n_7lvl_protei_up":"absolute",
+			}
+		},
+		"sounds": {
+			"cast": "ANIMDEAD"
+		},
+		"graphics":
+		{
+			"iconBook": "nevermore/spells/darkRewindBook",
+			"iconScroll": "nevermore/spells/darkRewindScroll",
+			"iconScenarioBonus": "nevermore/spells/darkRewindBonus",
+			"iconEffect": "nevermore/spells/darkRewindEffect"
+		},
+		"levels" : {
+			"base":{
+				"range" : "X",
+				"targetModifier":{"smart":true},
+				"cost": 10, 
+				"description": "{Dark Regeneration}\r\n\r\nResurrect all Rift creatures. They are resurrected with (P×45)+100 Health.",
+				"power": 100,
+				"battleEffects":{
+					"heal":{
+						"type":"core:heal",
+						"healLevel":"resurrect",
+						"healPower":"permanent",
+						"minFullUnits" : 1
+					},
+					"cure":{
+						"type":"core:dispel",
+						"indirect": true,
+						"optional":true,
+						"dispelNegative":true,
+						"dispelNeutral":false,
+						"dispelPositive":false
+					}
+				}
+			},
+			"none":
+			{
+				"cost": 20, 
+				"description": "{Dark Regeneration}\r\n\r\nResurrect all Rift creatures. They are resurrected with (P×45)+100 Health.",
+				"power": 100
+			},
+			"basic":
+			{	 
+				"cost": 20, 
+				"description": "{Dark Regeneration}\r\n\r\nResurrect all Rift creatures. They are resurrected with (P×45)+100 Health.",
+				"power": 100
+			},
+			"advanced":
+			{	 
+				"cost": 20, 
+				"description": "{Dark Regeneration}\r\n\r\nResurrect all Rift creatures. They are resurrected with (P×45)+100 Health.",
+				"power": 100
+			},
+			"expert":
+			{	 
+				"cost": 20, 
+				"description": "{Dark Regeneration}\r\n\r\nResurrect all Rift creatures. They are resurrected with (P×45)+100 Health.",
+				"power": 100
+			}
+		}
+	}
+}

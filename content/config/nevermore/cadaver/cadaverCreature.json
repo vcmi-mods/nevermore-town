@@ -1,8 +1,8 @@
 {
 	"nn_cadaver" : {
 		"name" : {
-			"plural" : "Cadavers",
-			"singular" : "Cadaver"
+			"plural" : "Psychic Mortars",
+			"singular" : "Psychic Mortar"
 		},
 		"faction" : "nevermore",
 		"level" : 6,
@@ -19,9 +19,9 @@
 		"defense" : 10,
 		"fightValue" : 1345,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/gun_Cadaver.def",
-			"iconSmall" : "nevermore/creatures/icon/gun_Cadaver_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/gun_Cadaver.bmp",
+			"animation" : "nevermore/creatures/battle/psychicCannon.json",
+			"iconSmall" : "nevermore/creatures/icon/gun_Cadaver_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/gun_Cadaver.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 2.0,
@@ -29,8 +29,8 @@
 				"attack" : 3.0
 			},
 			"missile" : {
-				"projectile" : "nevermore/creatures/battle/missie/missieCadaver.def",
-				"attackClimaxFrame" : 4,
+				"projectile" : "nevermore/creatures/battle/missie/inv_shot.def",
+				"attackClimaxFrame" : 10,
 				"offset" : {
 					"lowerX" : 62,
 					"lowerY" : -93,
@@ -72,8 +72,22 @@
 			"shooter" : {
 				"type" : "SHOOTER"
 			},
-			"canShootWalls" : {
-				"type" : "CATAPULT"
+			"siegeMachine" :
+			{
+				"type" : "CATAPULT",
+				"subtype" : "spell.n_PsychicBlowUp"
+			},
+			"cpuControlled" :
+			{
+				"type" : "CPU_CONTROLLED",
+				"hidden": true
+			},
+			"heroAttackDamage" : { "type" : "BATTLE_EVENT_TRIGGER", "subtype" : "ballistaDamage", "val" : 1 },
+			"Emp" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "spell.n_PsychicBlowUp",
+				"icon": "nevermore/icons/bonuses/lvl6Bonus2",
+				"description" : "{Psionic Blast}\nDeals ranged area-of-effect damage to enemies and will not cause friendly fire.",
 			},
 			"noRetaliation" : {
 				"type" : "NO_RETALIATION",

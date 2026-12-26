@@ -1,5 +1,5 @@
 {
-	"nn_ktahun" : {
+	"nn04_mark" : {
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
@@ -7,9 +7,9 @@
 				"min" : 15
 			},
 			{
-				"creature" : "n_3lvl_arm",
-				"max" : 6,
-				"min" : 4
+				"creature" : "n_2lvl_screamer",
+				"max" : 9,
+				"min" : 7
 			},
 			{
 				"creature" : "n_3lvl_arm",
@@ -19,10 +19,10 @@
 		],
 		"class" : "nn_madman",
 		"images" : {
-			"large" : "nevermore/heroes/KTahun/KTahun.bmp",
-			"small" : "nevermore/heroes/KTahun/KTahun_s.bmp",
-			"specialtyLarge" : "nevermore/heroes/KTahun/KTahun_a.bmp",
-			"specialtySmall" : "nevermore/heroes/KTahun/KTahun_as.bmp"
+			"large" : "nevermore/heroes/KTahun/portLarge.png",
+			"small" : "nevermore/heroes/KTahun/portSmall.png",
+			"specialtyLarge" : "nevermore/heroes/KTahun/skillL",
+			"specialtySmall" : "nevermore/heroes/KTahun/skillS"
 		},
 		"skills" : [
 			{
@@ -31,19 +31,25 @@
 			},
 			{
 				"level" : "basic",
-				"skill" : "tactics"
+				"skill" : "learning"
 			}
 		],
 		"specialty" : {
-			"creature" : "n_7lvl_protei"
+			"bonuses" : {
+				"gold" : {
+					"subtype" : "resource.gold",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 350
+				}
+			}
 		},
 		"texts" : {
-			"biography" : "Protei are among the most dangerous inhabitants of the dark dimension. Their power is truly incredible, they have reached the highest point of evolution of their world, forcing every horror to bow before them. But few of these creatures can boast of the power of K'tahun.",
-			"name" : "K'Tahun",
+			"biography" : "Mark always looked listless, as if he hadn't slept well. Indeed, he seemed to never sleep well, because once he fell asleep, nightmares would plague him, preventing him from resting properly. But he wasn't just a simple insomniac; he was a powerful psychic who enhanced his spiritual power through dreams. He seemed to possess the ability to communicate with the unknown world through dreams.",
+			"name" : "Mark",
 			"specialty" : {
-				"description" : "{Proteas and Dark proteas}\r\n\r\nIncreases the Attack and Defense skills of any Proteas and Dark proteas she commands for each level attainded after 5th level.",
+				"description" : "Increases kingdom's income by 350 gold per day.",
 				"tooltip" : "Creature bonus: Proteas",
-				"name" : "Proteas"
+				"name" : "+350 Gold"
 			}
 		}
 	}

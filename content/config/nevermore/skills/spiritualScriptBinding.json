@@ -1,0 +1,14 @@
+{
+	"spiritual" : {
+		"implements" : "battleEvent",
+		"script" : "combat/spiritual.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+			},
+			"additionalProperties" : false
+		},
+		"priority" : 500,
+		"description" : ""
+	}
+}

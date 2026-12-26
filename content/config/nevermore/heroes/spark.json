@@ -1,13 +1,13 @@
 {
-	"nn_Spark" : {
+	"nn14_spark" : {
 		"class" : "nn_illusionist",
 		"female" : true,
 
 		"images" : {
-			"specialtySmall" : "nevermore/heroes/Spark/Spark_as.bmp",
-			"specialtyLarge" : "nevermore/heroes/Spark/Spark_a.bmp",
-			"large" : "nevermore/heroes/Spark/Spark.bmp",
-			"small" : "nevermore/heroes/Spark/Spark_s.bmp"
+			"specialtySmall" : "nevermore/heroes/Spark/skillS.png",
+			"specialtyLarge" : "nevermore/heroes/Spark/skillL.png",
+			"large" : "nevermore/heroes/Spark/portLarge.png",
+			"small" : "nevermore/heroes/Spark/portSmall.png"
 		},
 		"army" : [
 			{
@@ -17,47 +17,41 @@
 			},
 			{
 				"creature" : "n_2lvl_screamer",
-				"max" : 10,
-				"min" : 5
+				"max" : 9,
+				"min" : 7
 			},
 			{
 				"creature" : "n_3lvl_arm",
-				"max" : 7,
-				"min" : 5
+				"max" : 6,
+				"min" : 4
 			}
 		],
 		"spellbook" : [
-			"haste"
+			"inferno"
 		],
 		"skills" : [
 			{
-				"level" : "advanced",
-				"skill" : "sorcery"
+				"level" : "basic",
+				"skill" : "wisdom"
 			},
 			{
 				"level" : "basic",
-				"skill" : "mysticism"
+				"skill" : "fireMagic"
 			}
 		],
-		"specialty" : {
-			"bonuses" : {
-				"sorcery" : {
-					"targetSourceType" : "SECONDARY_SKILL",
-					"type" : "SPELL_DAMAGE",
-					"val" : 7,
-					"valueType" : "PERCENT_TO_BASE",
-					"updater" : "TIMES_HERO_LEVEL"
-				}
-			}
+		"specialty": 
+		{
+			"spellScalingPercentage": "inferno",
+			"spellScalingVal": 3
 		},
 
 		"texts" : {
 			"biography" : "Not everyone had a happy ending to the madness in the elementary dimensions. Spark got stuck in the Dimension-between-Dimensions and spent a long time looking for a way out. The alien world played with her, putting up illusory gates that disappeared before her nose. When despair finally broke Spark, the fire in her soul went out. All that remained was an endless void that had worked her.",
 			"name" : "Spark",
 			"specialty" : {
-				"description" : "Receives a 7% per level bonus to Sorcery skill.",
+				"description" : "Casts Inferno with damage increased by 3% for every N hero levels, where N is the level of the target creature.",
 				"tooltip" : "Receives a 7% per level bonus to Sorcery skill.",
-				"name" : "Sorcery"
+				"name" : "Inferno"
 			}
 		}
 	}

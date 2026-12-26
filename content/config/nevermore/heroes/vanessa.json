@@ -1,5 +1,5 @@
 {
-	"nn_vanessa" : {
+	"nn15_vanessa" : {
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
@@ -20,34 +20,34 @@
 		"female" : true,
 		"class" : "nn_illusionist",
 		"spellbook" : [
-			"cure"
+			"stoneSkin"
 		],
 		"images" : {
-			"large" : "nevermore/heroes/Vanessa/Vanessa.bmp",
-			"small" : "nevermore/heroes/Vanessa/Vanessa_s.bmp",
-			"specialtyLarge" : "nevermore/heroes/Vanessa/Vanessa_a.bmp",
-			"specialtySmall" : "nevermore/heroes/Vanessa/Vanessa_as.bmp"
+			"large" : "nevermore/heroes/Vanessa/portLarge.png",
+			"small" : "nevermore/heroes/Vanessa/portSmall.png",
+			"specialtyLarge" : "nevermore/heroes/Vanessa/skillL",
+			"specialtySmall" : "nevermore/heroes/Vanessa/skillS"
 		},
 		"skills" : [
 			{
 				"level" : "basic",
-				"skill" : "mysticism"
+				"skill" : "wisdom"
 			},
 			{
 				"level" : "basic",
-				"skill" : "tactics"
+				"skill" : "mysticism"
 			}
 		],
 		"specialty" : {
-			"creature" : "n_6lvl_empat"
+			"secondary" : "mysticism"
 		},
 		"texts" : {
-			"biography" : "Vanessa was a wandering minstrel. She set out on her travels because she felt that only such a way of life would give her freedom, since a settled life in the cities was boring and monotonous for her. One day, when she was walking through the forest, she was hit on the back of the head with a stone and robbed. Foresters found her and carried her to the nearest village. Vanessa was unconscious for several weeks, and when she came to, her views on freedom had changed somewhat.",
-			"name" : "Vanessa",
+			"biography" : "Venessa was born in the Homeland of Fairies and once possessed beautiful butterfly wings. She could have lived a carefree life, but after accidentally touching the sap of a poisonous flower, her body began to decay, and she lost her beautiful wings that allowed her to fly in the sky. But that was only the beginning of her tragic fate. She was eventually captured by the powerful force of the Rift in the Plane of Air, and from then on, her appearances were always accompanied by misfortune. The red sap constantly dripping from her body made her terrifying, and she was no longer a beautiful fairy.",
+			"name" : "Venessa",
 			"specialty" : {
-				"description" : "{Empaths and Psycho-empaths}\r\n\r\nIncreases Speed of any Empaths and Psycho-empaths by 1 and their Attack and Defense skills by 5% for every 3 levels (rounded up).",
+				"description" : "Receives a 5% per level bonus to Mysticism skill.",
 				"tooltip" : "Creature bonus: Empaths",
-				"name" : "Empaths"
+				"name" : "Mysticism"
 			}
 		}
 	}

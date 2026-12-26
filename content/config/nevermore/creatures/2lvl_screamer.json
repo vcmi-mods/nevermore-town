@@ -1,8 +1,8 @@
 {
 	"n_2lvl_screamer" : {
 		"name" : {
-			"singular" : "Screamer",
-			"plural" : "Screamers"
+			"singular" : "Redcap",
+			"plural" : "Redcaps"
 		},
 		"upgrades" : [
 			"n_2lvl_screamer_up"
@@ -11,18 +11,18 @@
 		"special" : false,
 		"faction" : "nevermore",
 		"cost" : {
-			"gold" : 120
+			"gold" : 100
 		},
 		"fightValue" : 145,
 		"aiValue" : 160,
 		"growth" : 9,
-		"attack" : 5,
-		"defense" : 4,
+		"attack" : 6,
+		"defense" : 5,
 		"hitPoints" : 15,
-		"speed" : 7,
+		"speed" : 5,
 		"damage" : {
 			"min" : 2,
-			"max" : 3
+			"max" : 4
 		},
 		"advMapAmount" : {
 			"max" : 32,
@@ -30,22 +30,28 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"relatation" : {
-				"type" : "NO_RETALIATION"
-			},
-			"threeArrack" : {
-				"type" : "THREE_HEADED_ATTACK"
-			},
-			"fly" : {
-				"type" : "FLYING"
+			"misfortuneAura" : {
+				"type" : "LUCK",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"val" : -1,
+				"limiters" : [
+					"allOf",
+					"OPPOSITE_SIDE",
+					{
+						"type" : "UNIT_ADJACENT",
+						"creature" : "n_2lvl_screamer"
+					}
+				],
+				"icon" : "nevermore/icons/bonuses/lvl2Bonus",
+				"description" : "{Misfortune Aura}\nReduces the luck of surrounding enemies by 1."
 			}
 		},
-		"hasDoubleWeek" : true,
 		"graphics" : {
-			"animation" : "nevermore/creatures/battle/2lvl_screamer.def",
-			"map" : "nevermore/creatures/adventure/2lvl_screamer_map.def",
-			"iconSmall" : "nevermore/creatures/icon/2lvl_screamer_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/2lvl_screamer.bmp",
+			"animation" : "nevermore/creatures/battle/2lvl_redcap.def",
+			"map" : "nevermore/creatures/adventure/2lvl_redcap_map.def",
+			"iconSmall" : "nevermore/creatures/icon/2lvl_redcap_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/2lvl_redcap.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -54,11 +60,11 @@
 			}
 		},
 		"sound" : {
-			"attack" : "nevermore/LVL2ATTK.wav",
-			"defend" : "GENIDFND.wav",
-			"killed" : "nevermore/LVL2KILL.wav",
-			"move" : "GENIMOVE.wav",
-			"wince" : "nevermore/LVL2WNCE.wav"
+			"attack" : "nevermore/LVL3ATTK.wav",
+			"defend" : "GBLNDFND.wav",
+			"killed" : "GHDRKILL.wav",
+			"move" : "ROGUMOVE.wav",
+			"wince" : "nevermore/RDCPWNCE.wav"
 		}
 	}
 }

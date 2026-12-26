@@ -1,0 +1,7 @@
+{
+	"PARADOXICAL_SHOTS" : {
+		"hidden" : false,
+		"description" : "Ranged damage increases with distance beyond 4 hexes, up to 150% damage.",
+		"creatureNature" : false
+	}
+}

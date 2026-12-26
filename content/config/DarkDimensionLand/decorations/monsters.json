@@ -1,26 +1,25 @@
 {
 	"ddmonsters" : {
 		"handler" : "static",
-		"name" : "Monster of the Dark Dimension",
+		"name" : "Tentacles",
 		"types" : {
 			"ddmonsters" : {
 				"templates" : {
 					"ddmonsters1" : {
-						"animation" : "DarkDimensionLand/decorations/monsters/BigWorm",
+						"animation" : "DarkDimensionLand/decorations/monsters/tentacle01",
 						"mask" : [
-							"VVVVV",
-							"VVVBV",
-							"VBBBB"
+							"VV",
+							"VB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
 						]
 					},
 					"ddmonsters2" : {
-						"animation" : "DarkDimensionLand/decorations/monsters/SmallWorm",
+						"animation" : "DarkDimensionLand/decorations/monsters/tentacle02",
 						"mask" : [
-							"VVV",
-							"VBB"
+							"VV",
+							"VB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"
@@ -37,10 +36,20 @@
 						]
 					},
 					"ddmonsters4" : {
-						"animation" : "DarkDimensionLand/decorations/monsters/Devourer",
+						"animation" : "DarkDimensionLand/decorations/monsters/tentacle03",
 						"mask" : [
-							"VB",
+							"VV",
 							"BB"
+						],
+						"allowedTerrains" : [
+							"darkdimensionLand"
+						]
+					},
+					"ddmonsters5" : {
+						"animation" : "DarkDimensionLand/decorations/monsters/tentacle04",
+						"mask" : [
+							"VV",
+							"VB"
 						],
 						"allowedTerrains" : [
 							"darkdimensionLand"

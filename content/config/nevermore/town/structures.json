@@ -44,9 +44,9 @@
 					"animation" : "nevermore/buildings/tavern",
 					"area" : "nevermore/town/area/tavern_a",
 					"border" : "nevermore/town/border/tavern_b",
-					"x" : 483,
-					"y" : 188,
-					"z" : 1
+					"x" : 453,
+					"y" : 135,
+					"z" : 2
 				},
 				"fort" : {
 					"animation" : "nevermore/buildings/fort",
@@ -124,25 +124,25 @@
 					"animation" : "nevermore/buildings/resourseSilo",
 					"area" : "nevermore/town/area/resourseSilo_a",
 					"border" : "nevermore/town/border/resourseSilo_b",
-					"x" : 625,
-					"y" : 291,
+					"x" : 544,
+					"y" : 304,
 					"z" : 3
 				},
 				"dwellingLvl1" : {
 					"animation" : "nevermore/buildings/lvl1",
 					"area" : "nevermore/town/area/lvl1_a",
 					"border" : "nevermore/town/border/lvl1_b",
-					"x" : 183,
-					"y" : 245,
-					"z" : 0
+					"x" : 270,
+					"y" : 159,
+					"z" : 3
 				},
 				"dwellingUpLvl1" : {
 					"animation" : "nevermore/buildings/lvl1up",
 					"area" : "nevermore/town/area/lvl1up_a",
 					"border" : "nevermore/town/border/lvl1up_b",
-					"x" : 183,
-					"y" : 245,
-					"z" : 0
+					"x" : 270,
+					"y" : 159,
+					"z" : 3
 				},
 				"horde6" : {
 					"animation" : "nevermore/buildings/horde2",
@@ -157,32 +157,32 @@
 					"animation" : "nevermore/buildings/lvl3",
 					"area" : "nevermore/town/area/lvl3_a",
 					"border" : "nevermore/town/border/lvl3_b",
-					"x" : 356,
-					"y" : 134,
-					"z" : 0
+					"x" : 504,
+					"y" : 183,
+					"z" : 2
 				},
 				"dwellingUpLvl3" : {
 					"animation" : "nevermore/buildings/lvl3up",
 					"area" : "nevermore/town/area/lvl3up_a",
 					"border" : "nevermore/town/border/lvl3up_b",
-					"x" : 356,
-					"y" : 134,
-					"z" : 0
+					"x" : 504,
+					"y" : 183,
+					"z" : 2
 				},
 				"dwellingLvl2" : {
 					"animation" : "nevermore/buildings/lvl2",
 					"area" : "nevermore/town/area/lvl2_a",
 					"border" : "nevermore/town/border/lvl2_b",
-					"x" : 504,
-					"y" : 183,
+					"x" : 106,
+					"y" : 258,
 					"z" : 2
 				},
 				"dwellingUpLvl2" : {
 					"animation" : "nevermore/buildings/lvl2up",
 					"area" : "nevermore/town/area/lvl2up_a",
 					"border" : "nevermore/town/border/lvl2up_b",
-					"x" : 504,
-					"y" : 183,
+					"x" : 106,
+					"y" : 258,
 					"z" : 2
 				},
 				"dwellingLvl6" : {
@@ -207,7 +207,7 @@
 					"border" : "nevermore/town/border/lvl5_b",
 					"x" : 365,
 					"y" : 238,
-					"z" : 0
+					"z" : 3
 				},
 				"dwellingUpLvl5" : {
 					"animation" : "nevermore/buildings/lvl5up",
@@ -215,54 +215,54 @@
 					"border" : "nevermore/town/border/lvl5up_b",
 					"x" : 365,
 					"y" : 238,
-					"z" : 0
+					"z" : 3
 				},
 				"dwellingLvl5B" : {
 					"animation" : "nevermore/buildings/lvl5a",
 					"area" : "nevermore/town/area/lvl5a_a",
 					"border" : "nevermore/town/border/lvl5a_b",
-					"x" : 386,
-					"y" : 223,
-					"z" : 0
+					"x" : 390,
+					"y" : 246,
+					"z" : 2
 				},
 				"dwellingUpLvl5B" : {
 					"animation" : "nevermore/buildings/lvl5aup",
 					"area" : "nevermore/town/area/lvl5aup_a",
 					"border" : "nevermore/town/border/lvl5aup_b",
-					"x" : 386,
-					"y" : 223,
-					"z" : 0
+					"x" : 372,
+					"y" : 240,
+					"z" : 2
 				},
 				"dwellingLvl4" : {
 					"animation" : "nevermore/buildings/lvl4",
 					"area" : "nevermore/town/area/lvl4_a",
 					"border" : "nevermore/town/border/lvl4_b",
-					"x" : 148,
-					"y" : 29,
+					"x" : 383,
+					"y" : 105,
 					"z" : 0
 				},
 				"dwellingUpLvl4" : {
 					"animation" : "nevermore/buildings/lvl4up",
 					"area" : "nevermore/town/area/lvl4up_a",
 					"border" : "nevermore/town/border/lvl4up_b",
-					"x" : 148,
-					"y" : 29,
+					"x" : 383,
+					"y" : 105,
 					"z" : 0
 				},
 				"dwellingLvl7" : {
 					"animation" : "nevermore/buildings/lvl7",
 					"area" : "nevermore/town/area/lvl7_a",
 					"border" : "nevermore/town/border/lvl7_b",
-					"x" : 297,
-					"y" : 204,
+					"x" : 148,
+					"y" : 29,
 					"z" : 0
 				},
 				"dwellingUpLvl7" : {
 					"animation" : "nevermore/buildings/lvl7up",
 					"area" : "nevermore/town/area/lvl7up_a",
 					"border" : "nevermore/town/border/lvl7up_b",
-					"x" : 297,
-					"y" : 204,
+					"x" : 148,
+					"y" : 29,
 					"z" : 0
 				},
 				"special1" : {
@@ -279,6 +279,14 @@
 					"border" : "nevermore/town/border/spec2_b",
 					"x" : 212,
 					"y" : 172,
+					"z" : 0
+				},
+				"special3" : {
+					"animation" : "nevermore/buildings/spec3",
+					"area" : "nevermore/town/area/spec3_a",
+					"border" : "nevermore/town/border/spec3_b",
+					"x" : 138,
+					"y" : 179,
 					"z" : 0
 				},
 				"grail" : {

@@ -37,18 +37,24 @@
 				"subtype" : "movementTeleporting"
 			},
 			"twoHex" : {
-				"type" : "TWO_HEX_ATTACK_BREATH"
+				"type" : "TWO_HEX_ATTACK_BREATH",
+				"icon": "nevermore/icons/bonuses/lvl7Bonus01",
+				"description" : "{Piercing Attack}\nPerform a piercing attack (2 hexes)."
 			},
-			"castsCount" : {
-				"type" : "GARGOYLE"
+			"longWeapon" : {
+				"type" : "LONG_WEAPON"
+			},
+			"expertSlayer" : { "type" : "KING", "val": 3 },
+			"MindImmunity" : {
+				"type" : "MIND_IMMUNITY"
 			}
 		},
 		"hasDoubleWeek" : false,
 		"graphics" : {
 			"animation" : "nevermore/creatures/battle/7lvl_protei.def",
 			"map" : "nevermore/creatures/adventure/7lvl_protei_map.def",
-			"iconSmall" : "nevermore/creatures/icon/7lvl_protei_s.bmp",
-			"iconLarge" : "nevermore/creatures/portrait/7lvl_protei.bmp",
+			"iconSmall" : "nevermore/creatures/icon/7lvl_protei_s.png",
+			"iconLarge" : "nevermore/creatures/portrait/7lvl_protei.png",
 			"timeBetweenFidgets" : 1.0,
 			"animationTime" : {
 				"walk" : 1,
@@ -57,7 +63,7 @@
 			}
 		},
 		"sound" : {
-			"attack" : "BIND.wav",
+			"attack" : "nevermore/LVL7ATTK.wav",
 			"defend" : "nevermore/LVL7DFND.wav",
 			"killed" : "nevermore/LVL7KILL.wav",
 			"wince" : "nevermore/LVL7WNCE.wav",
