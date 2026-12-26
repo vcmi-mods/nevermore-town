@@ -107,7 +107,7 @@
 		"config/nevermore/spells/n_Scream.json",
 		"config/nevermore/spells/n_DeathSight",
 		"config/nevermore/spells/n_mindControl",
-		//"config/nevermore/spells/n_Curse",
+		"config/nevermore/spells/n_Curse",
 		"config/nevermore/spells/summonSlime",
 		"config/nevermore/spells/slimeMelt"
 	],
