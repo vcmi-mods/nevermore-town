@@ -1,5 +1,6 @@
 {
 	"nn01_absorber" : {
+		"compatibilityIdentifiers" : [ "nn_absorber" ],
 		"class" : "nn_madman",
 		"female" : false,
 		"images" : {

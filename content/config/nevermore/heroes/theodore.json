@@ -1,5 +1,6 @@
 {
 	"nn07_theodore" : {
+		"compatibilityIdentifiers" : [ "nn_theodore" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",

@@ -1,5 +1,6 @@
 {
 	"nn04_mark" : {
+		"compatibilityIdentifiers" : [ "nn_ktahun" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",

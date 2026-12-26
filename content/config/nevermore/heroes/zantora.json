@@ -1,5 +1,6 @@
 {
 	"nn16_zantora" : {
+		"compatibilityIdentifiers" : [ "nn_zantora" ],
 		"class" : "nn_illusionist",
 		"female" : true,
 		"images" : {

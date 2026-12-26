@@ -1,5 +1,6 @@
 {
 	"nn12_jenny" : {
+		"compatibilityIdentifiers" : [ "nn_jenny" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",

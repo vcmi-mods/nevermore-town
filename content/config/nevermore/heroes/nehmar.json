@@ -1,5 +1,6 @@
 {
 	"nn06_ornella" : {
+		"compatibilityIdentifiers" : [ "nn_nehmar" ],
 		"class" : "nn_madman",
 		"female" : true,
 		"texts" : {

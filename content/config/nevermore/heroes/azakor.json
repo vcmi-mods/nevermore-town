@@ -1,5 +1,6 @@
 {
 	"nn09_aphelia" : {
+		"compatibilityIdentifiers" : [ "nn_azakor" ],
 		"class" : "nn_illusionist",
 		"female" : true,
 

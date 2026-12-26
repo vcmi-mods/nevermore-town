@@ -1,5 +1,6 @@
 {
 	"nn15_vanessa" : {
+		"compatibilityIdentifiers" : [ "nn_vanessa" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",

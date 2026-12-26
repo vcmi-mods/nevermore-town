@@ -1,5 +1,6 @@
 {
 	"nn10_cornelius" : {
+		"compatibilityIdentifiers" : [ "nn_cornelius" ],
 		"class" : "nn_illusionist",
 		"female" : false,
 

@@ -1,5 +1,6 @@
 {
 	"nn14_spark" : {
+		"compatibilityIdentifiers" : [ "nn_Spark" ],
 		"class" : "nn_illusionist",
 		"female" : true,
 

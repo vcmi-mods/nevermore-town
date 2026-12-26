@@ -1,5 +1,6 @@
 {
 	"nn11_jack" : {
+		"compatibilityIdentifiers" : [ "nn_jack" ],
 		"class" : "nn_illusionist",
 		"female" : false,
 		"texts" : {

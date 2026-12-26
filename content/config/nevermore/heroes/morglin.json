@@ -1,5 +1,6 @@
 {
 	"nn05_morglin" : {
+		"compatibilityIdentifiers" : [ "nn_morglin" ],
 		"class" : "nn_madman",
 		"female" : false,
 		"images" : {

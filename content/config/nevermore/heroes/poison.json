@@ -1,5 +1,6 @@
 {
 	"nn13_salvador" : {
+		"compatibilityIdentifiers" : [ "nn_poison" ],
 		"army" : [
 			{
 				"creature" : "n_1lvl_arlequin",
